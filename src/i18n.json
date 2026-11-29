@@ -290,7 +290,6 @@
   "廚房整面立面恢復；💡重點直接跳到該立面。": "Kitchen 'Full run' elevation restored; 💡 key points jump straight to it.",
   "廚房方案字母對調；電器櫃 68 → 60（內 55）；爐右加 20 拉籃；水槽櫃 71.9": "Kitchen scheme letters swapped; appliance cabinet 68 → 60 (55 inside); second 20 pull-out; sink cabinet 71.9",
   "廚房水槽選型": "Kitchen sink",
-  "廚房無把手平板門（縫 0.3）；淨水器主機櫃 59.5；鏡櫃深 19，衛浴 2 整面": "Handleless flat kitchen doors (0.3 gaps); purifier cabinet 59.5; mirror cabinets 19 deep, full wall in bath 2",
   "廚房立面拿掉「空間規劃」視圖；洗衣機／冰箱北牆改稱「正立面」。": "Kitchen elevations: 'Space plan' view removed; washer/fridge north wall now labelled 'Front elevation'.",
   "待確認": "TBC",
   "後牆": "Back wall",
@@ -424,7 +423,6 @@
   "活動書桌；前緣到床 69。": "Loose desk; front 69 to bed.",
   "淋浴間": "Shower",
   "淨寬 58.2，不做踢腳。": "58.2 clear W, no plinth.",
-  "淨水器主機櫃": "Purifier cab.",
   "淨空 49": "Clear 49",
   "淨高 31.6": "Clear H 31.6",
   "淨高 35": "Clear H 35",
@@ -1439,7 +1437,6 @@
   "UniFi 設定：家／IoT／訪客三個 Wi-Fi，AP 2.4 GHz 避開 M3 Zigbee 頻道": "UniFi set-up: Home / IoT / Guest Wi-Fi, AP 2.4 GHz channel clear of the M3 Zigbee channel",
   "買 Aqara Camera Hub G350 ×3＋20W USB-C 英規變壓器 ×3＋SanDisk High Endurance 512GB ×3（約 S$1,683）": "Buy Aqara Camera Hub G350 ×3 + 20W USB-C UK adapters ×3 + SanDisk High Endurance 512GB ×3 (≈ S$1,683)",
   "定電視櫃：三格 220": "Decide TV console: three bays, 220",
-  "買客房床架：淘寶 154 × 194（交給 Andrea）": "Buy the guest bed frame: Taobao 154 × 194 (Andrea)",
   "選鞦韆：淘寶實木單人兩點鞦韆（帶靠背、可拆護欄）": "Choose swing: Taobao solid-wood single two-point swing (back + removable guard)",
   "電磁爐已買：LG CI5Z2420BN": "Hob bought: LG CI5Z2420BN",
   "定女傭房風扇：吸頂無葉風扇燈": "Decide helper's room fan: bladeless ceiling fan light",
@@ -1493,7 +1490,6 @@
   "N-Believa 3 N-Shield BE 電動沙發": "N-Believa 3 N-Shield BE power sofa",
   "全站精簡：調研只留結論；智能家居、電點、立面、待辦刪掉施工細節與過程；主臥只留方案 A；水槽圖刪掉 50／60 對照；中樞改 HomePod mini；沙發記為 NITORI N-Believa 3 電動沙發": "Site-wide trim: research kept to conclusions; smart home, power points, elevations and to-dos stripped of construction detail and process; master scheme A only; sink 50/60 comparisons removed; hub = HomePod mini; sofa recorded as NITORI N-Believa 3 power sofa",
   "小孩房窗簾下床頭角加一個 double": "Kid room: add a double socket at the bed-head corner under the curtain",
-  "210 × 97 · NITORI N-Believa 3 電動（Kaidi 29V）；用電池包，不拉線": "210 × 97 · NITORI N-Believa 3 power sofa (Kaidi 29V); battery pack, no cable",
   "電視櫃三格 220 · 電動沙發用電池包": "TV console 3 bays 220 · power sofa on battery",
   "LG 電磁爐、Franke 水槽已買 · 櫃 Cashmere": "LG hob and Franke sink bought · cabinets Cashmere",
   "衣櫃到頂＋感應燈 · 牆貼壁布": "Full-height wardrobes + sensor lights · wallcovering",
@@ -1533,8 +1529,7 @@
   "廚房無把手平板門（縫 0.3）；飲水機主機櫃 59.5；鏡櫃深 19，衛浴 2 整面": "Handleless flat kitchen doors (0.3 gaps); water dispenser cabinet 59.5; mirror cabinets 19 deep, full wall in bath 2",
   "飲水機主機櫃": "Purifier cab.",
   "買客房床架：淘寶款式 8（軟包床頭＋三抽＋排骨架，1500 × 1900，高 32），抽屜在走道側（交給 Andrea）": "Buy guest bed frame: Taobao style 8 (upholstered headboard + 3 drawers + slats, 1500 × 1900, 32 high), drawers on the walkway side (Andrea to order)",
-  "淘寶款式 8：軟包床頭 90＋三抽＋排骨架，高 32；抽屜在走道側\n床墊 Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21": "Taobao style 8: upholstered headboard 90 + 3 drawers + slats, 32 high; drawers on the walkway side\nMattress Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21",
   "全站複查修正：智能家居頁只放自己的待辦；電點清單只在開 ⚡／📶 時出現；書房門只留平開；立面刪掉收邊、側板、層板孔等木作細節；新增曬衣架、女傭房風扇燈待辦；客房床畫上款式 8 抽屜": "Site review fixes: smart-home tab shows its own to-dos only; power list only with ⚡/📶 on; study door A only; elevations stripped of trims, side panels, shelf holes; new to-dos for drying rack and helper fan-light; guest bed style 8 drawers drawn",
-  "全拉約 60": "Fully out ≈60"
+  "淘寶款式 8：軟包床頭 90＋三抽＋排骨架，高 32\n抽屜前後兩箱相連，從走道側單邊拉出\n床墊 Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21": "Taobao style 8: upholstered headboard 90 + 3 drawers + slats, 32 high\nEach drawer is two linked boxes, pulled from the walkway side only\nMattress Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21"
  }
 }
