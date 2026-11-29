@@ -608,14 +608,16 @@ function extras(g, list, state = ST) {
       if (!e.glass) for (const k of [.22, .5, .78]) g.rect(e.x + e.w * k - 4, e.y + 1.2, 8, 1.6, {fill:C.dark, stroke:'none'});
       if (e.label) g.text(e.x + e.w / 2, e.y + 4.6, e.label, {'text-anchor':'middle', fill:C.line, 'font-size':g.f * .78});
     } else if (e.type === 'sink') {
-      const bowl = !e.bowlWhen || e.bowlWhen === state;
-      if (bowl) g.rect(e.x, e.y - e.depth, e.w, e.depth, {fill:'none', stroke:C.thin, 'stroke-width':.3, 'stroke-dasharray':'1.4 1'});
+      // e.under (R167): undermount — bowl hangs from the worktop underside (e.y − 3) and its flange (outer) sits under the stone, dashed.
+      const bowl = !e.bowlWhen || e.bowlWhen === state, top = e.under ? e.y - (e.drop ?? 3) : e.y;
+      if (bowl) g.rect(e.x, top - e.depth, e.w, e.depth, {fill:'none', stroke:C.thin, 'stroke-width':.3, 'stroke-dasharray':'1.4 1'});
       g.path(`M${e.x + e.w / 2} ${g.Y(e.y)}v-14h5v2`, {fill:'none', stroke:C.line, 'stroke-width':.6});
-      if (e.label && bowl) g.text(e.x + e.w / 2, e.y - e.depth / 2 - g.f * .3, e.label, {'text-anchor':'middle', fill:C.thin, 'font-size':g.f * .78});
-      // e.outer: sink body (rim) width — rim strip on the worktop + its dimension above the tap; open state also dims the bowl.
+      if (e.label && bowl) g.text(e.x + e.w / 2, top - e.depth / 2 - g.f * .3, e.label, {'text-anchor':'middle', fill:C.thin, 'font-size':g.f * .78});
+      // e.outer: sink body (rim) width — rim strip on the worktop (or flange under it) + its dimension above the tap; open state also dims the bowl.
       if (e.outer) {
         const ox = e.x + e.w / 2 - e.outer / 2, dy = e.y + (e.dimY ?? 6.5);
-        g.rect(ox, e.y, e.outer, .9, {fill:'#f3f1ea', stroke:C.line, 'stroke-width':.3});
+        if (e.under) g.rect(ox, top - .9, e.outer, .9, {fill:'#e4e6e2', stroke:C.line, 'stroke-width':.3, 'stroke-dasharray':'1.2 .8'});
+        else g.rect(ox, e.y, e.outer, .9, {fill:'#f3f1ea', stroke:C.line, 'stroke-width':.3});
         for (const xx of [ox, ox + e.outer]) g.line(xx, e.y + .9, xx, dy + 1.2, {stroke:C.dim, 'stroke-width':.18, 'stroke-dasharray':'1.2 1'});
         { const sd = {stroke:C.dim, 'stroke-width':.6}; g.line(ox, dy, ox + e.outer, dy, sd); g.line(ox, dy - 1.2, ox, dy + 1.2, sd); g.line(ox + e.outer, dy - 1.2, ox + e.outer, dy + 1.2, sd);
           g.text(ox + e.outer / 2, dy + .9, `${T('水槽本體')} ${fmt(e.outer)}`, {'text-anchor':'middle', fill:C.dim, 'font-size':g.f * .85, 'font-weight':600, stroke:'#fff', 'stroke-width':g.f * .35, 'paint-order':'stroke'}); }
