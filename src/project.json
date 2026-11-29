@@ -22238,7 +22238,8 @@
       "research": "audio-compare",
       "status": "open",
       "priority": 3,
-      "kind": "furn"
+      "kind": "furn",
+      "hidden": true
     },
     {
       "id": "todo-living-kc62",
@@ -22247,7 +22248,8 @@
       "research": "kef-audio",
       "status": "open",
       "priority": 3,
-      "kind": "furn"
+      "kind": "furn",
+      "hidden": true
     },
     {
       "id": "todo-living-av",
@@ -22282,16 +22284,17 @@
       "text": "選 100 × 50 電腦桌",
       "status": "open",
       "kind": "furn",
-      "priority": 3
+      "priority": 4
     },
     {
       "id": "todo-guest-furniture",
       "room": "guest",
-      "text": "買客房床架：交給 Andrea",
+      "text": "買客房床架（交給 Andrea）",
       "research": "guest-bedframe",
-      "status": "done",
+      "status": "open",
       "kind": "furn",
-      "priority": 3
+      "priority": 1,
+      "pin": true
     },
     {
       "id": "todo-helper-board",
@@ -22313,7 +22316,7 @@
     {
       "id": "todo-kitchen-hob",
       "room": "kitchen",
-      "text": "買爐具 Brandt BPI2638UB（3 口）",
+      "text": "買電磁爐 LG CI5Z2420BN（3 口）",
       "research": "brandt-hob",
       "status": "open",
       "kind": "reno",
@@ -22348,7 +22351,7 @@
     {
       "id": "todo-helper-door-hinge",
       "room": "helper",
-      "text": "去看女傭房門款式（百葉折門等），再定開向",
+      "text": "確認女傭房門款式",
       "research": "helper-door",
       "status": "open",
       "kind": "reno",
@@ -22373,14 +22376,6 @@
       "pin": true
     },
     {
-      "id": "todo-guest-chair",
-      "room": "guest",
-      "text": "買客房無輪書椅",
-      "status": "open",
-      "kind": "furn",
-      "priority": 3
-    },
-    {
       "id": "todo-floor-lighting-samples",
       "room": "floor",
       "text": "燈具下單前先買樣品現場試（嵌燈 A/B 型、雙頭洗牆燈俯仰 ≥ 55°）",
@@ -22392,9 +22387,9 @@
     {
       "id": "todo-study-door",
       "room": "study",
-      "text": "定書房門做法（見方案）",
+      "text": "定書房門做法（已確定）",
       "research": "study-door",
-      "status": "open",
+      "status": "done",
       "priority": 1,
       "kind": "reno"
     },
@@ -22451,7 +22446,7 @@
     {
       "id": "todo-kid-socket-window",
       "room": "kid",
-      "text": "小孩房：進門最左前方、窗簾下（日後床頭角）加 1 個 13A 雙孔？→ 建議加：最近的現有插座在衣櫃旁約 2 m，雲朵燈、夜燈要長插",
+      "text": "小孩房左前方（窗簾下、床頭角）加 1 個 13A 雙孔",
       "status": "open",
       "kind": "reno",
       "priority": 1
@@ -22459,16 +22454,7 @@
     {
       "id": "todo-living-dining-lights",
       "room": "living",
-      "text": "客廳：餐廳 4 顆嵌燈要不要往牆移 ≥ 10？→ 建議不移：最近兩顆離扇心 124、扇葉外 58，已過 30 安全線",
-      "research": "lighting-design",
-      "status": "open",
-      "kind": "reno",
-      "priority": 2
-    },
-    {
-      "id": "todo-living-fan-position",
-      "room": "living",
-      "text": "客廳：吊扇要不要往餐桌那面牆移？→ 建議不移：餐椅、沙發都在扇葉風圈邊；往牆移 10，餐桌嵌燈離扇心 124 → 114",
+      "text": "客廳：餐廳 4 顆嵌燈往牆移（吊扇是 56 吋）",
       "research": "lighting-design",
       "status": "open",
       "kind": "reno",

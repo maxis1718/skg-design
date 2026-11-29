@@ -21,6 +21,7 @@ function withLayout(p){
   return p;
 }
 let project=withLayout(localize(projectSource));
+if(project.todos)project.todos=project.todos.filter(x=>!x.hidden); // R164: hidden todos (owner: not now)
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const NS='http://www.w3.org/2000/svg';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
