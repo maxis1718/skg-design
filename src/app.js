@@ -472,7 +472,7 @@ const scrollTo=el=>el?.scrollIntoView({behavior:matchMedia('(prefers-reduced-mot
 // R96: todos may carry `priority` (1 = top); lower first, unset keep array order after the prioritised ones.
 const byPrio=(a,b)=>(a.priority??1e9)-(b.priority??1e9);
 const todosOf=id=>(project.todos||[]).filter(x=>x.room===id).sort(byPrio);
-const todoLi=x=>{const done=x.status==='done',r=x.research&&project.research?.[x.research];return `<li class="todo-item${done?' done':''}"><span class="todo-check" aria-hidden="true">${done?'✓':''}</span><span class="todo-text">${done?`<s>${esc(x.text)}</s>`:esc(x.text)}</span>${r?`<button type="button" class="research-link" data-research="${esc(x.research)}">${esc(t('調研 ↗'))}</button>`:''}</li>`;};
+const todoLi=x=>{const done=x.status==='done',r=x.research&&project.research?.[x.research];return `<li class="todo-item${done?' done':''}"><span class="todo-check" aria-hidden="true">${done?'✓':''}</span><span class="todo-text">${done?`<s>${esc(x.text)}</s>`:withLinks(esc(x.text))}</span>${r?`<button type="button" class="research-link" data-research="${esc(x.research)}">${esc(t('調研 ↗'))}</button>`:''}</li>`;};
 // Home: each room = name + 「待拍板 n · 注意 n」 + its first open decisions (plan.summary is never shown).
 function homeTop(){const L=(project.todos||[]).filter(x=>x.status!=='done'&&(x.pin||x.priority<=1)).sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||byPrio(a,b));if(!L.length)return'';
   const rn=id=>id===SMART?t('智能家居'):id==='floor'?t('全屋'):(room(id)?.name||id);

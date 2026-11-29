@@ -19157,7 +19157,7 @@
             "items": [
               {
                 "label": "床",
-                "value": "154 × 194 淘寶床架 · Tempur® Prima SmartCool™ Firm Mattress - Queen Size 150 × 190 × 21",
+                "value": "154 × 194 淘寶款式 8 · Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21",
                 "object": "guest-bed-lb"
               },
               {
@@ -21346,6 +21346,12 @@
     },
     "Tempur® Prima SmartCool™ Firm Mattress": {
       "url": "https://www.harveynorman.com.sg/bed-frames-and-mattresses/bedroom/mattresses-en/queen-en/tempur-prima-smartcool-firm-mattress-queen-size.html"
+    },
+    "淘寶款式 8": {
+      "url": "https://e.tb.cn/h.jKQNUezkDxSx1pW?tk=qwGo677gDzk"
+    },
+    "Taobao style 8": {
+      "url": "https://e.tb.cn/h.jKQNUezkDxSx1pW?tk=qwGo677gDzk"
     }
   },
   "sizeList": [
