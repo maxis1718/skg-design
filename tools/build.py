@@ -34,7 +34,7 @@ plan=read('plan-paths.svg')
 sink=re.findall(r'<path\b[^>]*data-source-path="(?:75[3-9]|76\d|77\d)"[^>]*/>',plan)
 hob=re.findall(r'<path\b[^>]*data-source-path="(?:78\d|79\d|80[0-6])"[^>]*/>',plan)
 assert len(sink)==27 and len(hob)==27
-# R134: the source hob symbol is dropped (not re-inserted); app.js drawHob() draws the Brandt BPI2638UB 3-zone hob from its object bounds.
+# R134: the source hob symbol is dropped (not re-inserted); app.js drawHob() draws the 3-zone hob (R164: LG CI5Z2420BN) from its object bounds.
 for fragment in sink+hob:plan=plan.replace(fragment,'')
 # R07 dining redraw: original table (543) and 8 chairs (519-591) replaced by src/furniture-living.svg.
 dining=re.findall(r'<path\b[^>]*data-source-path="(?:519|5[2-8]\d|59[01])"[^>]*/>',plan)

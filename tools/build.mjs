@@ -26,7 +26,7 @@ let plan=read('plan-paths.svg');
 const sink=[...plan.matchAll(/<path\b[^>]*data-source-path="(?:75[3-9]|76\d|77\d)"[^>]*\/>/g)].map(m=>m[0]);
 const hob=[...plan.matchAll(/<path\b[^>]*data-source-path="(?:78\d|79\d|80[0-6])"[^>]*\/>/g)].map(m=>m[0]);
 if(sink.length!==27||hob.length!==27)throw new Error('Kitchen source index changed');
-// R134: the source hob symbol is dropped (not re-inserted); app.js drawHob() draws the Brandt BPI2638UB 3-zone hob from its object bounds.
+// R134: the source hob symbol is dropped (not re-inserted); app.js drawHob() draws the 3-zone hob (R164: LG CI5Z2420BN) from its object bounds.
 for(const fragment of [...sink,...hob])plan=plan.replace(fragment,'');
 // R07 dining redraw: original 200×80 table (543) and 8 chairs (519–591) are replaced by src/furniture-living.svg.
 const dining=[...plan.matchAll(/<path\b[^>]*data-source-path="(?:519|5[2-8]\d|59[01])"[^>]*\/>/g)].map(m=>m[0]);
