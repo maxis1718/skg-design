@@ -24424,7 +24424,7 @@
     {
       "id": "todo-kitchen-sink",
       "room": "kitchen",
-      "text": "水槽已買：Franke Box BXX 210-54（不鏽鋼下嵌，盆 54 × 41 × 20）",
+      "text": "水槽已買：Franke Box BXX 210-54（不鏽鋼下嵌，盆 54 × 41 × 20），自取",
       "research": "kitchen-sink",
       "status": "done",
       "kind": "reno",
@@ -24476,9 +24476,9 @@
     {
       "id": "todo-kitchen-hob",
       "room": "kitchen",
-      "text": "買電磁爐 LG CI5Z2420BN（3 口）",
+      "text": "電磁爐已買：LG CI5Z2420BN，12/2 送到 CWT",
       "research": "hob",
-      "status": "open",
+      "status": "done",
       "kind": "reno",
       "priority": 1
     },
@@ -24657,7 +24657,7 @@
     {
       "id": "todo-kitchen-hob-delivery",
       "room": "kitchen",
-      "text": "電磁爐選好後先送到新家",
+      "text": "電磁爐 12/2 送到 CWT 後，帶到新家",
       "status": "open",
       "kind": "reno",
       "priority": 2
@@ -24665,7 +24665,7 @@
     {
       "id": "todo-kitchen-sink-delivery",
       "room": "kitchen",
-      "text": "水槽送到新家（檯面開孔前給石材廠量）",
+      "text": "水槽自取後帶到新家（檯面開孔前給石材廠量）",
       "status": "open",
       "kind": "reno",
       "priority": 2
