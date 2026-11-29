@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": {
     "name": "SKG 空間規劃",
-    "revision": "R171",
+    "revision": "R172",
     "unit": "cm",
     "date": "2026-11-03"
   },
@@ -1030,7 +1030,7 @@
           },
           {
             "label": "床墊",
-            "value": "三折 107 × 190 × 10"
+            "value": "三折，木作完成後量內寬再買（寬 = 內寬 − 2、厚 ≤ 12）"
           },
           {
             "label": "吸頂無葉風扇燈",
@@ -1063,13 +1063,9 @@
           }
         ],
         "build": [],
-        "watch": [
-          "床墊：木作完成後量內寬再買（寬 = 內寬 − 2、厚 ≤ 12）"
-        ]
+        "watch": []
       },
-      "research": [
-        "helper-fan"
-      ],
+      "research": [],
       "key": "收納床台＋吸頂無葉風扇燈"
     },
     {
@@ -1423,9 +1419,7 @@
       "number": "10",
       "focus": "收納櫃、曬衣架與鞦韆吊點",
       "plan": {
-        "watch": [
-          "曬衣架是室內款 → 機身避開雨線"
-        ],
+        "watch": [],
         "items": [
           {
             "label": "收納櫃",
@@ -1473,10 +1467,7 @@
         ],
         "build": []
       },
-      "research": [
-        "balcony-swing",
-        "balcony-grille"
-      ],
+      "research": [],
       "key": "隱形鐵窗、鞦韆、曬衣架"
     },
     {
@@ -1776,7 +1767,7 @@
       "uncertainty_cm": null,
       "notes": "YU HOME SMARTLUX LITE ceiling rack, 113 x 40 x 6.6 cm, one-piece hanging frame (no telescopic rods), no fan or heater. R121: long axis E-W (parallel to the glass doors), centred in depth (y144.04, 62 to the outer edge and to the glass wall), cabinet end 20 cm from the cabinet doors, east end 34 cm to the balcony fan blade tips; not over the Dreame dock. Overhead: dashed.",
       "name": "曬衣架",
-      "source_note": "一體框不伸縮，無風扇、無電熱",
+      "source_note": "型號待選",
       "dimensions": {
         "w": {
           "cm": 113,
@@ -1791,8 +1782,8 @@
         "w": 113,
         "d": 40,
         "h": 6.6,
-        "brand": "YU HOME",
-        "model": "SMARTLUX LITE"
+        "brand": null,
+        "model": null
       },
       "code": "LIV-06",
       "mount": "ceiling"
@@ -2681,7 +2672,7 @@
         "d": 60,
         "h": 84.5,
         "brand": "Samsung",
-        "model": "Bespoke AI Freestanding Dishwasher（SG：DW60CB750FAPSP，待確認）"
+        "model": "Bespoke AI Freestanding Dishwasher（SG：DW60CB750FAPSP）"
       },
       "source_note": "Samsung Bespoke AI 獨立式",
       "status": "user-design"
@@ -3047,7 +3038,7 @@
         "brand": "Tempur",
         "model": null
       },
-      "source_note": "床架 154 × 194（淘寶）\n床墊 Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21",
+      "source_note": "淘寶款式 8：軟包床頭 90＋三抽＋排骨架，高 32；抽屜在走道側\n床墊 Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21",
       "status": "user-design",
       "onlyLayout": [
         "layout-b"
@@ -4328,7 +4319,7 @@
     },
     {
       "id": "C13",
-      "text": "廚房無把手平板門（縫 0.3）；淨水器主機櫃 59.5；鏡櫃深 19，衛浴 2 整面"
+      "text": "廚房無把手平板門（縫 0.3）；飲水機主機櫃 59.5；鏡櫃深 19，衛浴 2 整面"
     },
     {
       "id": "C14",
@@ -4997,6 +4988,10 @@
     {
       "id": "C179",
       "text": "全屋頁重新設計：只放最重要待辦、各房間一句重點與待拍板數、材質；燈光、電點、網路細節不再堆在全屋頁，點房間看"
+    },
+    {
+      "id": "C180",
+      "text": "全站複查修正：智能家居頁只放自己的待辦；電點清單只在開 ⚡／📶 時出現；書房門只留平開；立面刪掉收邊、側板、層板孔等木作細節；新增曬衣架、女傭房風扇燈待辦；客房床畫上款式 8 抽屜"
     }
   ],
   "measurement_policy": {
@@ -5247,16 +5242,10 @@
             {
               "label": "床尾走道",
               "value": "70"
-            },
-            {
-              "label": "衣櫃門、外抽",
-              "value": "朝兩櫃間走道開，不碰床"
             }
           ],
           "build": [
-            "牆面貼壁布，不上漆",
-            "衣櫃層板底 LED＋人體感應",
-            "靠浴室那扇衣櫃門內貼全身鏡"
+            "牆面貼壁布，不上漆"
           ]
         }
       }
@@ -5399,7 +5388,7 @@
             },
             {
               "label": "沙發",
-              "value": "210 × 97 · NITORI N-Believa 3 電動（Kaidi 29V）；用電池包，不拉線",
+              "value": "210 × 97 · NITORI N-Believa 3 電動；用電池包，不拉線",
               "object": "sofa"
             },
             {
@@ -5419,24 +5408,12 @@
           ],
           "clearances": [
             {
-              "label": "喇叭腳架到電視櫃兩端",
-              "value": "各 5（左腳架離窗簾盒 2.4）"
-            },
-            {
               "label": "沙發背到餐椅背",
               "value": "100"
             },
             {
-              "label": "眼睛到螢幕",
-              "value": "208"
-            },
-            {
               "label": "電視中心離玻璃",
-              "value": "160（沙發中心 162.5）"
-            },
-            {
-              "label": "Tripp Trapp 拉出到窗簾盒",
-              "value": "10"
+              "value": "160"
             }
           ],
           "build": []
@@ -5462,11 +5439,6 @@
         }
       ],
       "spec": [
-        {
-          "zone": "天花收邊",
-          "h": "3",
-          "note": "237–240"
-        },
         {
           "zone": "上櫃 · 單門（鉸鏈在右）",
           "h": "72 · 底 165",
@@ -5501,9 +5473,6 @@
       "hardware": [
         "拉出板 Blum MOVENTO",
         "上櫃門鉸 CLIP top BLUMOTION"
-      ],
-      "rationale": [
-        "外寬 60，內淨 55"
       ],
       "sources": [
         "https://ea.blum.com/en/number-of-hinges/",
@@ -5931,11 +5900,6 @@
       },
       "spec": [
         {
-          "zone": "天花收邊",
-          "h": "8",
-          "note": "櫃頂 272"
-        },
-        {
           "zone": "上層收納盒",
           "h": "35.8",
           "note": "2 個 SKUBB 31×55×33（踩凳）"
@@ -5966,11 +5930,6 @@
           "note": "77.2–97.2，內高 13"
         },
         {
-          "zone": "褲架吊板",
-          "h": "1.8",
-          "note": "75.4–77.2"
-        },
-        {
           "zone": "頂裝側拉褲架 ×3",
           "h": "65.6",
           "note": "每排 9 勾；勾高 63.4"
@@ -5978,7 +5937,7 @@
         {
           "zone": "門片 · 落地雙開",
           "h": "264",
-          "note": "每扇 44.4 × 264（8–272）"
+          "note": ""
         },
         {
           "zone": "踢腳",
@@ -6545,11 +6504,6 @@
       },
       "spec": [
         {
-          "zone": "天花收邊",
-          "h": "8",
-          "note": "櫃頂 272"
-        },
-        {
           "zone": "上層收納盒",
           "h": "35.8",
           "note": "2 個 SKUBB 31×55×33（踩凳）"
@@ -6577,7 +6531,7 @@
         {
           "zone": "門片 · 雙開高門",
           "h": "196",
-          "note": "每扇 44.4 × 196（76–272）"
+          "note": ""
         },
         {
           "zone": "外抽屜 ×3",
@@ -7832,7 +7786,7 @@
         {
           "zone": "電磁爐",
           "h": "59 寬",
-          "note": "LG CI5Z2420BN；離門端 35.5，置中於爐下櫃"
+          "note": "LG CI5Z2420BN"
         },
         {
           "zone": "檯面",
@@ -7856,11 +7810,12 @@
         },
         {
           "zone": "踢腳",
-          "h": "10"
+          "h": "10",
+          "note": ""
         }
       ],
       "hardware": [
-        "兩側 3 層窄拉籃（如 Häfele 545.61.233）"
+        "兩側 3 層窄拉籃"
       ]
     },
     "spice-pullout": {
@@ -8307,11 +8262,6 @@
       ],
       "spec": [
         {
-          "zone": "天花收邊",
-          "h": "3",
-          "note": "櫃頂 237"
-        },
-        {
           "zone": "鏡門 ×3",
           "h": "115–237",
           "note": "58.5／70／66.2；中門 70 中心 95 對齊龍頭。"
@@ -8345,16 +8295,6 @@
           "zone": "最右門 · 牙刷",
           "h": "櫃內插座",
           "note": "櫃內插座給電動牙刷"
-        },
-        {
-          "zone": "兩端收邊",
-          "h": "1.5",
-          "note": "兩端各 1.5"
-        },
-        {
-          "zone": "櫃深",
-          "h": "19 · 內淨 15",
-          "note": ""
         },
         {
           "zone": "鏡櫃底 · LED 燈帶",
@@ -8629,11 +8569,6 @@
       },
       "spec": [
         {
-          "zone": "天花收邊",
-          "h": "3",
-          "note": "櫃頂 237"
-        },
-        {
           "zone": "鏡門 ×4",
           "h": "115–237 · 高 122",
           "note": "49.3／49.3／50／18.2；50 中心 125.1 對齊龍頭；全部左鉸鏈。"
@@ -8657,16 +8592,6 @@
           "zone": "牙刷門",
           "h": "寬 18.2",
           "note": ""
-        },
-        {
-          "zone": "兩端收邊",
-          "h": "1.5",
-          "note": "兩端各 1.5"
-        },
-        {
-          "zone": "櫃深",
-          "h": "19 · 內淨 15",
-          "note": "比矮台淺 3"
         },
         {
           "zone": "鏡櫃底 · LED 燈帶",
@@ -8956,19 +8881,9 @@
       ],
       "spec": [
         {
-          "zone": "檯面",
-          "h": "底 87",
-          "note": "岩板，面 90、厚 3"
-        },
-        {
           "zone": "洗碗機",
           "h": "60 寬開口",
           "note": "Samsung Bespoke DW60CB750FAPSP，白色原廠面板。"
-        },
-        {
-          "zone": "側板",
-          "h": "1.8 ×2",
-          "note": "兩側落地，整格 63.6"
         },
         {
           "zone": "開口高度",
@@ -9763,11 +9678,6 @@
           "note": "檯面開孔，盆後置中"
         },
         {
-          "zone": "檯面",
-          "h": "底 87",
-          "note": "岩板，面 90"
-        },
-        {
           "zone": "洗碗機",
           "h": "60 寬開口",
           "note": "Samsung Bespoke DW60CB750FAPSP，白色原廠面板。"
@@ -9812,7 +9722,7 @@
         },
         {
           "zone": "門板（全廚房一致）",
-          "h": "無把手 · 縫 0.3",
+          "h": "無把手",
           "note": "Ultra Matt Cashmere ES1-7011 UM；內部 MIDORI 1600 Light Grey"
         },
         {
@@ -9823,7 +9733,7 @@
         {
           "zone": "檯面",
           "h": "面 90 · 岩板",
-          "note": "岩板，底 87"
+          "note": "岩板"
         },
         {
           "zone": "備菜區",
@@ -9833,9 +9743,6 @@
       ],
       "hardware": [
         "吊櫃門鉸 CLIP top BLUMOTION"
-      ],
-      "rationale": [
-        "無把手：手扣槽，不用 TIP-ON／SERVO"
       ],
       "sources": [
         "https://ea.blum.com/en/number-of-hinges/",
@@ -9880,7 +9787,7 @@
             {
               "kind": "cabinet",
               "h": 77,
-              "label": "淨水器主機櫃",
+              "label": "飲水機主機櫃",
               "short": "主機櫃",
               "shelves": [
                 46
@@ -9914,7 +9821,7 @@
               "hinges": [
                 "L"
               ],
-              "label": "淨水器主機櫃"
+              "label": "飲水機主機櫃"
             }
           ]
         },
@@ -10839,12 +10746,7 @@
         {
           "zone": "飲水機",
           "h": "Wells The One 或 Happie Miracle",
-          "note": "龍頭中心離冰箱側 38、離玻璃 20"
-        },
-        {
-          "zone": "放鍋淨空",
-          "h": "49 寬",
-          "note": "Ø28 湯鍋可放龍頭前接水"
+          "note": "櫃下型"
         },
         {
           "zone": "檯面",
@@ -10852,7 +10754,7 @@
           "note": "同 Wet kitchen 岩板，深 65"
         },
         {
-          "zone": "淨水器主機櫃",
+          "zone": "飲水機主機櫃",
           "h": "59.5 · 單門",
           "note": "飲水機主機；層板放濾心"
         },
@@ -11075,11 +10977,6 @@
       ],
       "spec": [
         {
-          "zone": "天花收邊",
-          "h": "8",
-          "note": "櫃頂 272"
-        },
-        {
           "zone": "上層收納盒",
           "h": "35.8",
           "note": "SKUBB 31×55×33 ×2（踩凳）"
@@ -11107,7 +11004,7 @@
         {
           "zone": "門片 · 雙開高門",
           "h": "196",
-          "note": "每扇 34.4 × 196，76–272；右扇內貼全身鏡"
+          "note": "右扇內貼全身鏡"
         },
         {
           "zone": "外抽屜 ×3",
@@ -11442,11 +11339,6 @@
       },
       "spec": [
         {
-          "zone": "天花收邊",
-          "h": "8",
-          "note": "櫃頂 272"
-        },
-        {
           "zone": "上層收納盒",
           "h": "35.8",
           "note": "SKUBB 31×55×33 ×2（踩凳）"
@@ -11474,7 +11366,7 @@
         {
           "zone": "門片 · 雙開高門",
           "h": "182",
-          "note": "每扇 34.4 × 182，90–272；左扇內貼全身鏡"
+          "note": "左扇內貼全身鏡"
         },
         {
           "zone": "外抽屜 ×4",
@@ -12192,11 +12084,6 @@
           "note": "雙門、淺抽 NL 350、掛桿 195。"
         },
         {
-          "zone": "天花收邊",
-          "h": "8",
-          "note": "272–280"
-        },
-        {
           "zone": "上櫃",
           "h": "150–272",
           "note": "深 30，雙門，一片層板"
@@ -12220,11 +12107,6 @@
           "zone": "腳下空間",
           "h": "0–62.5",
           "note": "淨寬 58.2，不做踢腳。"
-        },
-        {
-          "zone": "側板",
-          "h": "0–272",
-          "note": "書桌外側到頂"
         },
         {
           "zone": "動線",
@@ -12959,11 +12841,6 @@
           "note": "63.3 × 107 ×3，從門側掀起"
         },
         {
-          "zone": "手扣槽",
-          "h": "2",
-          "note": "無把手"
-        },
-        {
           "zone": "收納格 ×3",
           "h": "32.4",
           "note": "內寬約 103、長 63.3；登機箱平放、收納箱、換季被。"
@@ -12974,9 +12851,7 @@
           "note": ""
         }
       ],
-      "hardware": [
-        "每片 2 支緩降氣壓撐桿"
-      ],
+      "hardware": [],
       "rationale": [
         "日常用品放床尾層架；床底三格放少用的（登機箱、換季被、收納箱）。",
         "床頭在離門遠的一端。"
@@ -14917,11 +14792,6 @@
       ],
       "spec": [
         {
-          "zone": "天花收邊",
-          "h": "3",
-          "note": "237–240"
-        },
-        {
           "zone": "上櫃 ×2",
           "h": "46.5 · 底 190.5",
           "note": "兩格各雙門，深 70"
@@ -14932,32 +14802,18 @@
           "note": "放洗衣精、洗衣球、烘衣紙"
         },
         {
-          "zone": "層板孔",
-          "h": "Ø5 · 間距 3.2",
-          "note": "可調 152–187.2"
-        },
-        {
           "zone": "洗烘衣機 LG WashTower",
           "h": "60 × 66 × 165.5",
-          "note": "格淨寬 70"
+          "note": ""
         },
         {
           "zone": "冰箱 HITACHI R-HW620RS",
           "h": "68.5 × 73.8 × 183.3",
-          "note": "格淨寬 77.6，頂留 7.2"
-        },
-        {
-          "zone": "側板",
-          "h": "1.8 ×3 · 深 70",
-          "note": "洗衣機格兩側、冰箱右側，到 237"
+          "note": ""
         }
       ],
       "hardware": [
-        "洗衣機插座、進水龍頭在層板上方，伸手可及",
-        "上櫃門鉸 CLIP top BLUMOTION"
-      ],
-      "rationale": [
-        "層板高度可調，換洗衣機不必改櫃"
+        "洗衣機插座、進水龍頭在層板上方，伸手可及"
       ],
       "risks": [],
       "sources": [
@@ -15941,12 +15797,8 @@
         {
           "zone": "床頭插座 S-13",
           "h": "60",
-          "note": "13A 雙孔＋USB-C"
+          "note": "雙孔＋USB-C"
         }
-      ],
-      "rationale": [
-        "吸頂無葉風扇燈全包覆、厚 ≤ 13：站床上頭頂淨空 14。",
-        "床尾牆只放層架，不掛壁扇。"
       ],
       "sources": [
         "https://www.ikea.com/sg/en/p/burhult-sibbhult-wall-shelf-white-white-s69325964"
@@ -18556,10 +18408,7 @@
         }
       ],
       "hardware": [],
-      "rationale": [],
-      "risks": [
-        "日後若換 LG G6 77 吋，220 的櫃子只比電視寬一點，比例略窄"
-      ]
+      "rationale": []
     },
     "study-door": {
       "wall": true,
@@ -18584,7 +18433,7 @@
         {
           "zone": "門片",
           "h": "laminate",
-          "note": "實心門＋門底自動落下密封條（同衛浴 2）"
+          "note": "實心門"
         },
         {
           "zone": "牆面",
@@ -19137,7 +18986,7 @@
             {
               "zone": "門片",
               "h": "laminate",
-              "note": "實心門＋門底自動落下密封條（同衛浴 2）"
+              "note": "實心門"
             },
             {
               "zone": "牆面",
@@ -19147,1663 +18996,6 @@
             {
               "zone": "外觀",
               "h": "無門楣盒",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "id": "b",
-          "name": "B 現況拉門",
-          "kind": "svg",
-          "viewBox": [
-            -30,
-            -168,
-            470,
-            476
-          ],
-          "items": [
-            {
-              "el": "rect",
-              "x": -30,
-              "y": -168,
-              "width": 470,
-              "height": 476,
-              "fill": "#ffffff"
-            },
-            {
-              "el": "rect",
-              "x": 99.9,
-              "y": -120.2,
-              "width": 340.1,
-              "height": 110.0,
-              "fill": "#f6f5f1"
-            },
-            {
-              "el": "rect",
-              "x": -30,
-              "y": -120.2,
-              "width": 129.9,
-              "height": 110.0,
-              "fill": "#f1f0eb"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 0.0,
-              "width": 250.2,
-              "height": 290.0,
-              "fill": "#eef3ea"
-            },
-            {
-              "el": "rect",
-              "x": 270.1,
-              "y": 0,
-              "width": 169.9,
-              "height": 300,
-              "fill": "#f3f3f0"
-            },
-            {
-              "el": "rect",
-              "x": -30,
-              "y": -130.0,
-              "width": 175.2,
-              "height": 9.8,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 145.2,
-              "y": -130.0,
-              "width": 5.1,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 240.0,
-              "y": -130.0,
-              "width": 5.1,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 245.1,
-              "y": -130.0,
-              "width": 30.1,
-              "height": 9.8,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 275.2,
-              "y": -130.0,
-              "width": 5.0,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 370.0,
-              "y": -130.0,
-              "width": 5.1,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 375.1,
-              "y": -130.0,
-              "width": 64.9,
-              "height": 9.8,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 250.2,
-              "y": -168,
-              "width": 19.9,
-              "height": 38.0,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": -19.9,
-              "y": -10.2,
-              "width": 165.1,
-              "height": 10.2,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 245.1,
-              "y": -10.2,
-              "width": 84.7,
-              "height": 10.2,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 329.8,
-              "y": -10.2,
-              "width": 4.6,
-              "height": 10.2,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 417.0,
-              "y": -10.2,
-              "width": 5.1,
-              "height": 10.2,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 422.1,
-              "y": -10.2,
-              "width": 17.9,
-              "height": 10.2,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 99.9,
-              "y": -19.9,
-              "width": 10.2,
-              "height": 9.7,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": -19.9,
-              "y": 0.0,
-              "width": 19.9,
-              "height": 300.0,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 250.2,
-              "y": 0.0,
-              "width": 19.9,
-              "height": 300.0,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 290,
-              "width": 250.2,
-              "height": 10,
-              "fill": "#dfe9ee",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "rect",
-              "x": 270.1,
-              "y": 0,
-              "width": 57.1,
-              "height": 27.5,
-              "fill": "#e6e3dc",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "path",
-              "d": "M270.1 0L327.2 27.5M327.2 0L270.1 27.5",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "path",
-              "d": "M99.9 -19.9V-110.1",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M99.9 -110.1A89.7 89.7 0 0 0 10.2 -19.9",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "path",
-              "d": "M240.0 -130.0V-219.7",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M240.0 -219.7A89.7 89.7 0 0 0 150.3 -130.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "path",
-              "d": "M280.2 -130.0V-219.7",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M280.2 -219.7A89.7 89.7 0 0 1 370.0 -130.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "path",
-              "d": "M417.0 0V82.60000000000002",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M334.4 0A82.60000000000002 82.60000000000002 0 0 0 417.0 82.60000000000002",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 95.0,
-              "width": 50.0,
-              "height": 100.0,
-              "fill": "#fbfbf8",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.7
-            },
-            {
-              "el": "rect",
-              "x": 7.2,
-              "y": 114.3,
-              "width": 4.0,
-              "height": 61.4,
-              "fill": "#d8dcd6",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "rect",
-              "x": 55.2,
-              "y": 120.0,
-              "width": 50.0,
-              "height": 50.0,
-              "fill": "#fbfbf8",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.6,
-              "rx": 4
-            },
-            {
-              "el": "path",
-              "d": "M101.2 124.0V166.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "rect",
-              "x": 10.0,
-              "y": 199.0,
-              "width": 127.0,
-              "height": 76.0,
-              "fill": "#fbfbf8",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.7,
-              "rx": 3
-            },
-            {
-              "el": "path",
-              "d": "M10.0 207.5H107.0M10.0 266.5H107.0M35.0 207.5V266.5M107.0 199.0V275.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "path",
-              "d": "M137.0 199.0H195.0V275.0H137.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.5,
-              "stroke-dasharray": "3 2"
-            },
-            {
-              "el": "path",
-              "d": "M2.0 282.0H248.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.5,
-              "stroke-dasharray": "5 2"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 102.7,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#c2410c"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 123.1,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#c2410c"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 145.0,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#0f766e"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 185.7,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#c2410c"
-            },
-            {
-              "el": "text",
-              "x": 160,
-              "y": 60,
-              "font-size": 11,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "書房"
-            },
-            {
-              "el": "text",
-              "x": 25,
-              "y": 150,
-              "font-size": 8,
-              "fill": "#4b5751",
-              "text-anchor": "middle",
-              "label": "書桌"
-            },
-            {
-              "el": "text",
-              "x": 73.5,
-              "y": 240,
-              "font-size": 8,
-              "fill": "#4b5751",
-              "text-anchor": "middle",
-              "label": "按摩椅"
-            },
-            {
-              "el": "text",
-              "x": 195,
-              "y": -146,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "小孩房"
-            },
-            {
-              "el": "text",
-              "x": 325,
-              "y": -146,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "客房"
-            },
-            {
-              "el": "text",
-              "x": 45,
-              "y": -60,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "主臥"
-            },
-            {
-              "el": "text",
-              "x": 375,
-              "y": 110,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "衛浴 2"
-            },
-            {
-              "el": "text",
-              "x": 178,
-              "y": -62,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "走廊"
-            },
-            {
-              "el": "path",
-              "d": "M127 -120.2V-10.2M124.5 -120.2H129.5M124.5 -10.2H129.5",
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 130,
-              "y": -62.7,
-              "font-size": 7,
-              "fill": "#6b7280",
-              "text-anchor": "start",
-              "label": "110"
-            },
-            {
-              "el": "rect",
-              "x": 42.7,
-              "y": 0,
-              "width": 105.0,
-              "height": 12,
-              "fill": "#e8b04a",
-              "fill-opacity": 0.2
-            },
-            {
-              "el": "rect",
-              "x": 0,
-              "y": 0,
-              "width": 250.2,
-              "height": 12,
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5,
-              "stroke-dasharray": "4 2"
-            },
-            {
-              "el": "rect",
-              "x": 142.7,
-              "y": 3,
-              "width": 105.0,
-              "height": 4,
-              "fill": "#b9b2a6",
-              "stroke": "#4b5751",
-              "stroke-width": 0.5,
-              "when": "closed"
-            },
-            {
-              "el": "rect",
-              "x": 42.7,
-              "y": 3,
-              "width": 105.0,
-              "height": 4,
-              "fill": "#b9b2a6",
-              "stroke": "#4b5751",
-              "stroke-width": 0.5,
-              "when": "open"
-            },
-            {
-              "el": "path",
-              "d": "M0 22H42.69999999999999M0 19.5V24.5M42.69999999999999 19.5V24.5",
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 21.349999999999994,
-              "y": 19.5,
-              "font-size": 7,
-              "fill": "#6b7280",
-              "text-anchor": "middle",
-              "label": "43"
-            },
-            {
-              "el": "path",
-              "d": "M147.7 -26H245.1M147.7 -28.5V-23.5M245.1 -28.5V-23.5",
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 196.39999999999998,
-              "y": -29,
-              "font-size": 7,
-              "fill": "#6b7280",
-              "text-anchor": "middle",
-              "label": "淨 97"
-            }
-          ],
-          "verdict": "不選：漏聲漏光，門片停放吃掉門旁牆面。",
-          "spec": [
-            {
-              "zone": "動線",
-              "h": "淨 97",
-              "note": ""
-            },
-            {
-              "zone": "隔音與隱私",
-              "h": "差",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "id": "c",
-          "name": "C 走廊側拉門",
-          "kind": "svg",
-          "viewBox": [
-            -30,
-            -168,
-            470,
-            476
-          ],
-          "items": [
-            {
-              "el": "rect",
-              "x": -30,
-              "y": -168,
-              "width": 470,
-              "height": 476,
-              "fill": "#ffffff"
-            },
-            {
-              "el": "rect",
-              "x": 99.9,
-              "y": -120.2,
-              "width": 340.1,
-              "height": 110.0,
-              "fill": "#f6f5f1"
-            },
-            {
-              "el": "rect",
-              "x": -30,
-              "y": -120.2,
-              "width": 129.9,
-              "height": 110.0,
-              "fill": "#f1f0eb"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 0.0,
-              "width": 250.2,
-              "height": 290.0,
-              "fill": "#eef3ea"
-            },
-            {
-              "el": "rect",
-              "x": 270.1,
-              "y": 0,
-              "width": 169.9,
-              "height": 300,
-              "fill": "#f3f3f0"
-            },
-            {
-              "el": "rect",
-              "x": -30,
-              "y": -130.0,
-              "width": 175.2,
-              "height": 9.8,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 145.2,
-              "y": -130.0,
-              "width": 5.1,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 240.0,
-              "y": -130.0,
-              "width": 5.1,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 245.1,
-              "y": -130.0,
-              "width": 30.1,
-              "height": 9.8,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 275.2,
-              "y": -130.0,
-              "width": 5.0,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 370.0,
-              "y": -130.0,
-              "width": 5.1,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 375.1,
-              "y": -130.0,
-              "width": 64.9,
-              "height": 9.8,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 250.2,
-              "y": -168,
-              "width": 19.9,
-              "height": 38.0,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": -19.9,
-              "y": -10.2,
-              "width": 165.1,
-              "height": 10.2,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 245.1,
-              "y": -10.2,
-              "width": 84.7,
-              "height": 10.2,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 329.8,
-              "y": -10.2,
-              "width": 4.6,
-              "height": 10.2,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 417.0,
-              "y": -10.2,
-              "width": 5.1,
-              "height": 10.2,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 422.1,
-              "y": -10.2,
-              "width": 17.9,
-              "height": 10.2,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 99.9,
-              "y": -19.9,
-              "width": 10.2,
-              "height": 9.7,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": -19.9,
-              "y": 0.0,
-              "width": 19.9,
-              "height": 300.0,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 250.2,
-              "y": 0.0,
-              "width": 19.9,
-              "height": 300.0,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 290,
-              "width": 250.2,
-              "height": 10,
-              "fill": "#dfe9ee",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "rect",
-              "x": 270.1,
-              "y": 0,
-              "width": 57.1,
-              "height": 27.5,
-              "fill": "#e6e3dc",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "path",
-              "d": "M270.1 0L327.2 27.5M327.2 0L270.1 27.5",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "path",
-              "d": "M99.9 -19.9V-110.1",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M99.9 -110.1A89.7 89.7 0 0 0 10.2 -19.9",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "path",
-              "d": "M240.0 -130.0V-219.7",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M240.0 -219.7A89.7 89.7 0 0 0 150.3 -130.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "path",
-              "d": "M280.2 -130.0V-219.7",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M280.2 -219.7A89.7 89.7 0 0 1 370.0 -130.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "path",
-              "d": "M417.0 0V82.60000000000002",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M334.4 0A82.60000000000002 82.60000000000002 0 0 0 417.0 82.60000000000002",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 95.0,
-              "width": 50.0,
-              "height": 100.0,
-              "fill": "#fbfbf8",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.7
-            },
-            {
-              "el": "rect",
-              "x": 7.2,
-              "y": 114.3,
-              "width": 4.0,
-              "height": 61.4,
-              "fill": "#d8dcd6",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "rect",
-              "x": 55.2,
-              "y": 120.0,
-              "width": 50.0,
-              "height": 50.0,
-              "fill": "#fbfbf8",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.6,
-              "rx": 4
-            },
-            {
-              "el": "path",
-              "d": "M101.2 124.0V166.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "rect",
-              "x": 10.0,
-              "y": 199.0,
-              "width": 127.0,
-              "height": 76.0,
-              "fill": "#fbfbf8",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.7,
-              "rx": 3
-            },
-            {
-              "el": "path",
-              "d": "M10.0 207.5H107.0M10.0 266.5H107.0M35.0 207.5V266.5M107.0 199.0V275.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "path",
-              "d": "M137.0 199.0H195.0V275.0H137.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.5,
-              "stroke-dasharray": "3 2"
-            },
-            {
-              "el": "path",
-              "d": "M2.0 282.0H248.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.5,
-              "stroke-dasharray": "5 2"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 102.7,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#c2410c"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 123.1,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#c2410c"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 145.0,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#0f766e"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 185.7,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#c2410c"
-            },
-            {
-              "el": "text",
-              "x": 160,
-              "y": 60,
-              "font-size": 11,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "書房"
-            },
-            {
-              "el": "text",
-              "x": 25,
-              "y": 150,
-              "font-size": 8,
-              "fill": "#4b5751",
-              "text-anchor": "middle",
-              "label": "書桌"
-            },
-            {
-              "el": "text",
-              "x": 73.5,
-              "y": 240,
-              "font-size": 8,
-              "fill": "#4b5751",
-              "text-anchor": "middle",
-              "label": "按摩椅"
-            },
-            {
-              "el": "text",
-              "x": 195,
-              "y": -146,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "小孩房"
-            },
-            {
-              "el": "text",
-              "x": 325,
-              "y": -146,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "客房"
-            },
-            {
-              "el": "text",
-              "x": 45,
-              "y": -60,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "主臥"
-            },
-            {
-              "el": "text",
-              "x": 375,
-              "y": 110,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "衛浴 2"
-            },
-            {
-              "el": "text",
-              "x": 178,
-              "y": -62,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "走廊"
-            },
-            {
-              "el": "path",
-              "d": "M127 -120.2V-10.2M124.5 -120.2H129.5M124.5 -10.2H129.5",
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 130,
-              "y": -62.7,
-              "font-size": 7,
-              "fill": "#6b7280",
-              "text-anchor": "start",
-              "label": "110"
-            },
-            {
-              "el": "rect",
-              "x": 224.8,
-              "y": -22.2,
-              "width": 105.0,
-              "height": 12.0,
-              "fill": "#e8b04a",
-              "fill-opacity": 0.22
-            },
-            {
-              "el": "rect",
-              "x": 142.7,
-              "y": -22.2,
-              "width": 187.1,
-              "height": 12.0,
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5,
-              "stroke-dasharray": "4 2"
-            },
-            {
-              "el": "rect",
-              "x": 142.7,
-              "y": -17.2,
-              "width": 105.0,
-              "height": 4.0,
-              "fill": "#b9b2a6",
-              "stroke": "#4b5751",
-              "stroke-width": 0.5,
-              "when": "closed"
-            },
-            {
-              "el": "rect",
-              "x": 224.8,
-              "y": -17.2,
-              "width": 105.0,
-              "height": 4.0,
-              "fill": "#b9b2a6",
-              "stroke": "#4b5751",
-              "stroke-width": 0.5,
-              "when": "open"
-            },
-            {
-              "el": "path",
-              "d": "M145.2 -40H224.8M145.2 -42.5V-37.5M224.8 -42.5V-37.5",
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 185.0,
-              "y": -43,
-              "font-size": 7,
-              "fill": "#6b7280",
-              "text-anchor": "middle",
-              "label": "淨 80"
-            },
-            {
-              "el": "path",
-              "d": "M290 -120.2V-22.2M287.5 -120.2H292.5M287.5 -22.2H292.5",
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 293,
-              "y": -68.7,
-              "font-size": 7,
-              "fill": "#6b7280",
-              "text-anchor": "start",
-              "label": "98"
-            }
-          ],
-          "verdict": "不選：開口變窄，走廊多一個門楣盒。",
-          "spec": [
-            {
-              "zone": "動線",
-              "h": "淨 80",
-              "note": ""
-            },
-            {
-              "zone": "隔音與隱私",
-              "h": "差",
-              "note": ""
-            }
-          ]
-        },
-        {
-          "id": "d",
-          "name": "D 暗袋門",
-          "kind": "svg",
-          "viewBox": [
-            -30,
-            -168,
-            470,
-            476
-          ],
-          "items": [
-            {
-              "el": "rect",
-              "x": -30,
-              "y": -168,
-              "width": 470,
-              "height": 476,
-              "fill": "#ffffff"
-            },
-            {
-              "el": "rect",
-              "x": 99.9,
-              "y": -120.2,
-              "width": 340.1,
-              "height": 110.0,
-              "fill": "#f6f5f1"
-            },
-            {
-              "el": "rect",
-              "x": -30,
-              "y": -120.2,
-              "width": 129.9,
-              "height": 110.0,
-              "fill": "#f1f0eb"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 0.0,
-              "width": 250.2,
-              "height": 290.0,
-              "fill": "#eef3ea"
-            },
-            {
-              "el": "rect",
-              "x": 270.1,
-              "y": 0,
-              "width": 169.9,
-              "height": 300,
-              "fill": "#f3f3f0"
-            },
-            {
-              "el": "rect",
-              "x": -30,
-              "y": -130.0,
-              "width": 175.2,
-              "height": 9.8,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 145.2,
-              "y": -130.0,
-              "width": 5.1,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 240.0,
-              "y": -130.0,
-              "width": 5.1,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 245.1,
-              "y": -130.0,
-              "width": 30.1,
-              "height": 9.8,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 275.2,
-              "y": -130.0,
-              "width": 5.0,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 370.0,
-              "y": -130.0,
-              "width": 5.1,
-              "height": 9.8,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 375.1,
-              "y": -130.0,
-              "width": 64.9,
-              "height": 9.8,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 250.2,
-              "y": -168,
-              "width": 19.9,
-              "height": 38.0,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": -19.9,
-              "y": -10.2,
-              "width": 165.1,
-              "height": 10.2,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 245.1,
-              "y": -10.2,
-              "width": 84.7,
-              "height": 10.2,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 329.8,
-              "y": -10.2,
-              "width": 4.6,
-              "height": 10.2,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 417.0,
-              "y": -10.2,
-              "width": 5.1,
-              "height": 10.2,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 422.1,
-              "y": -10.2,
-              "width": 17.9,
-              "height": 10.2,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 99.9,
-              "y": -19.9,
-              "width": 10.2,
-              "height": 9.7,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": -19.9,
-              "y": 0.0,
-              "width": 19.9,
-              "height": 300.0,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 250.2,
-              "y": 0.0,
-              "width": 19.9,
-              "height": 300.0,
-              "fill": "#56625b"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 290,
-              "width": 250.2,
-              "height": 10,
-              "fill": "#dfe9ee",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "rect",
-              "x": 270.1,
-              "y": 0,
-              "width": 57.1,
-              "height": 27.5,
-              "fill": "#e6e3dc",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "path",
-              "d": "M270.1 0L327.2 27.5M327.2 0L270.1 27.5",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "path",
-              "d": "M99.9 -19.9V-110.1",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M99.9 -110.1A89.7 89.7 0 0 0 10.2 -19.9",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "path",
-              "d": "M240.0 -130.0V-219.7",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M240.0 -219.7A89.7 89.7 0 0 0 150.3 -130.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "path",
-              "d": "M280.2 -130.0V-219.7",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M280.2 -219.7A89.7 89.7 0 0 1 370.0 -130.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "path",
-              "d": "M417.0 0V82.60000000000002",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 1.2
-            },
-            {
-              "el": "path",
-              "d": "M334.4 0A82.60000000000002 82.60000000000002 0 0 0 417.0 82.60000000000002",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4,
-              "stroke-dasharray": "2 1.5"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 95.0,
-              "width": 50.0,
-              "height": 100.0,
-              "fill": "#fbfbf8",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.7
-            },
-            {
-              "el": "rect",
-              "x": 7.2,
-              "y": 114.3,
-              "width": 4.0,
-              "height": 61.4,
-              "fill": "#d8dcd6",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "rect",
-              "x": 55.2,
-              "y": 120.0,
-              "width": 50.0,
-              "height": 50.0,
-              "fill": "#fbfbf8",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.6,
-              "rx": 4
-            },
-            {
-              "el": "path",
-              "d": "M101.2 124.0V166.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "rect",
-              "x": 10.0,
-              "y": 199.0,
-              "width": 127.0,
-              "height": 76.0,
-              "fill": "#fbfbf8",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.7,
-              "rx": 3
-            },
-            {
-              "el": "path",
-              "d": "M10.0 207.5H107.0M10.0 266.5H107.0M35.0 207.5V266.5M107.0 199.0V275.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "path",
-              "d": "M137.0 199.0H195.0V275.0H137.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.5,
-              "stroke-dasharray": "3 2"
-            },
-            {
-              "el": "path",
-              "d": "M2.0 282.0H248.0",
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.5,
-              "stroke-dasharray": "5 2"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 102.7,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#c2410c"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 123.1,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#c2410c"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 145.0,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#0f766e"
-            },
-            {
-              "el": "rect",
-              "x": 0.0,
-              "y": 185.7,
-              "width": 1.6,
-              "height": 8.6,
-              "fill": "#c2410c"
-            },
-            {
-              "el": "text",
-              "x": 160,
-              "y": 60,
-              "font-size": 11,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "書房"
-            },
-            {
-              "el": "text",
-              "x": 25,
-              "y": 150,
-              "font-size": 8,
-              "fill": "#4b5751",
-              "text-anchor": "middle",
-              "label": "書桌"
-            },
-            {
-              "el": "text",
-              "x": 73.5,
-              "y": 240,
-              "font-size": 8,
-              "fill": "#4b5751",
-              "text-anchor": "middle",
-              "label": "按摩椅"
-            },
-            {
-              "el": "text",
-              "x": 195,
-              "y": -146,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "小孩房"
-            },
-            {
-              "el": "text",
-              "x": 325,
-              "y": -146,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "客房"
-            },
-            {
-              "el": "text",
-              "x": 45,
-              "y": -60,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "主臥"
-            },
-            {
-              "el": "text",
-              "x": 375,
-              "y": 110,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "衛浴 2"
-            },
-            {
-              "el": "text",
-              "x": 178,
-              "y": -62,
-              "font-size": 9,
-              "fill": "#2f443c",
-              "text-anchor": "middle",
-              "label": "走廊"
-            },
-            {
-              "el": "path",
-              "d": "M127 -120.2V-10.2M124.5 -120.2H129.5M124.5 -10.2H129.5",
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 130,
-              "y": -62.7,
-              "font-size": 7,
-              "fill": "#6b7280",
-              "text-anchor": "start",
-              "label": "110"
-            },
-            {
-              "el": "rect",
-              "x": 53.6,
-              "y": -10.2,
-              "width": 94.6,
-              "height": 10.2,
-              "fill": "#efe7d6",
-              "stroke": "#c98a00",
-              "stroke-width": 0.6,
-              "stroke-dasharray": "3 2"
-            },
-            {
-              "el": "rect",
-              "x": 145.2,
-              "y": -10.2,
-              "width": 3.0,
-              "height": 10.2,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 240.8,
-              "y": -10.2,
-              "width": 4.3,
-              "height": 10.2,
-              "fill": "#cfc9bd"
-            },
-            {
-              "el": "rect",
-              "x": 148.2,
-              "y": -7.1,
-              "width": 92.6,
-              "height": 4.0,
-              "fill": "#b9b2a6",
-              "stroke": "#4b5751",
-              "stroke-width": 0.5,
-              "when": "closed"
-            },
-            {
-              "el": "rect",
-              "x": 55.6,
-              "y": -7.1,
-              "width": 92.6,
-              "height": 4.0,
-              "fill": "#b9b2a6",
-              "stroke": "#4b5751",
-              "stroke-width": 0.5,
-              "when": "open"
-            },
-            {
-              "el": "circle",
-              "cx": 105.0,
-              "cy": -14.2,
-              "r": 9,
-              "fill": "none",
-              "stroke": "#c0392b",
-              "stroke-width": 0.9
-            },
-            {
-              "el": "path",
-              "d": "M53.599999999999994 22H148.2M53.599999999999994 19.5V24.5M148.2 19.5V24.5",
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 100.89999999999999,
-              "y": 19.5,
-              "font-size": 7,
-              "fill": "#6b7280",
-              "text-anchor": "middle",
-              "label": "暗袋 95"
-            },
-            {
-              "el": "path",
-              "d": "M148.2 -40H240.79999999999998M148.2 -42.5V-37.5M240.79999999999998 -42.5V-37.5",
-              "fill": "none",
-              "stroke": "#6b7280",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 194.5,
-              "y": -43,
-              "font-size": 7,
-              "fill": "#6b7280",
-              "text-anchor": "middle",
-              "label": "淨 89"
-            }
-          ],
-          "verdict": "不選：要拆牆重做，動到主臥門框。",
-          "spec": [
-            {
-              "zone": "動線",
-              "h": "淨 89",
-              "note": ""
-            },
-            {
-              "zone": "費用工期",
-              "h": "≈ S$1,800–3,000",
               "note": ""
             }
           ]
@@ -20930,26 +19122,6 @@
               {
                 "label": "進門走道（書椅到側牆）",
                 "value": "145"
-              },
-              {
-                "label": "書桌到門牆",
-                "value": "95"
-              },
-              {
-                "label": "椅背到牆",
-                "value": "10"
-              },
-              {
-                "label": "直立時椅前到側牆",
-                "value": "113"
-              },
-              {
-                "label": "躺平到側牆",
-                "value": "55"
-              },
-              {
-                "label": "椅側到書桌尾",
-                "value": "4"
               }
             ],
             "build": []
@@ -21023,9 +19195,7 @@
                 "value": "53"
               }
             ],
-            "build": [
-              "衣櫃層板底 LED＋人體感應"
-            ]
+            "build": []
           }
         }
       ]
@@ -21033,7 +19203,7 @@
   ],
   "electrical": {
     "title": "電與網路",
-    "summary": "・網路：弱電箱 光纖 ONT＋UCG Ultra＋TL-SG1005P；U7 Lite ×3（走道口 190 櫃、走廊、主臥門）PoE；電視櫃 5 口交換器；Wi-Fi 家／家電／訪客；約 S$801\n・攝影機：Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房）吸頂，走 Wi-Fi，錄到 microSD，用 Aqara App；約 S$1,683\n・家居中樞：Apple TV 4K 有線版（電視櫃）\n・大門內場景按鈕：Aqara H1 雙鍵",
+    "summary": "・網路：弱電箱 光纖 ONT＋UCG Ultra＋TL-SG1005P；U7 Lite ×3（走道口 190 櫃、走廊、主臥門）PoE；電視櫃 5 口交換器；Wi-Fi 家／家電／訪客；約 S$801\n・攝影機：Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房）吸頂，走 Wi-Fi，錄到 microSD，用 Aqara App；約 S$1,683\n・家居中樞：HomePod mini\n・大門內場景按鈕：Aqara H1 雙鍵",
     "sources": [
       {
         "label": "Aqara Camera Hub G350",
@@ -22011,7 +20181,7 @@
               ]
             ]
           },
-          "text": "・弱電箱：光纖 ONT → UCG Ultra → TL-SG1005P → AP1／2／3（PoE）\n・UCG Ultra LAN：PoE 交換器、電視櫃 D-01、客房 D-02、書房 D-03\n・電視櫃 5 口交換器：電視、PS5 Pro、Hub M3、Apple TV；KEF、Switch 2 走 Wi-Fi\n・Wi-Fi：家、家電（IoT 相容模式）、訪客（helper 用，獨立網段）\n・StarHub 附的 TP-Link HB615 不用，收好（合約結束可能要還）\n・購買：UI Store SG",
+          "text": "・弱電箱：光纖 ONT → UCG Ultra → TL-SG1005P → AP1／2／3（PoE）\n・UCG Ultra LAN：PoE 交換器、電視櫃 D-01、客房 D-02、書房 D-03\n・電視櫃 5 口交換器：電視、PS5 Pro、Hub M3；KEF、Switch 2 走 Wi-Fi\n・Wi-Fi：家、家電（IoT 相容模式）、訪客（helper 用，獨立網段）\n・StarHub 附的 TP-Link HB615 不用，收好（合約結束可能要還）\n・購買：UI Store SG",
           "sources": [
             {
               "label": "UniFi U7 Lite",
@@ -22190,7 +20360,7 @@
         "kinds": [
           "socket"
         ],
-        "pick": "TP-Link Tapo P110M（英規 13A、Matter）",
+        "pick": "TP-Link Tapo P110M（Matter）",
         "options": [
           {
             "name": "TP-Link Tapo P110M",
@@ -22300,18 +20470,9 @@
       "priority": 3
     },
     {
-      "id": "todo-smart-g350-test",
-      "room": "smart",
-      "status": "open",
-      "kind": "furn",
-      "research": "cctv-wifi",
-      "text": "G350 裝好後試：隱私模式、供電、預設點",
-      "priority": 4
-    },
-    {
       "id": "todo-smart-all-off",
       "room": "smart",
-      "text": "選大門場景按鈕：建議 Aqara Wireless Remote Switch H1 (Double Rocker)，S$45",
+      "text": "買 Aqara Wireless Remote Switch H1 (Double Rocker)",
       "status": "open",
       "kind": "furn",
       "priority": 3
@@ -22319,30 +20480,10 @@
     {
       "id": "todo-smart-switches",
       "room": "smart",
-      "text": "定開關型號（等 Patrick 出開關位置）",
+      "text": "定開關型號",
       "status": "open",
       "kind": "furn",
       "priority": 1
-    },
-    {
-      "id": "todo-living-kef",
-      "room": "living",
-      "text": "買 KEF LS50 Wireless II＋S2 落地腳架（Mineral White）",
-      "research": "audio-compare",
-      "status": "open",
-      "priority": 3,
-      "kind": "furn",
-      "hidden": true
-    },
-    {
-      "id": "todo-living-kc62",
-      "room": "living",
-      "text": "買 KEF KC62 重低音（Mineral White）",
-      "research": "kef-audio",
-      "status": "open",
-      "priority": 3,
-      "kind": "furn",
-      "hidden": true
     },
     {
       "id": "todo-living-av",
@@ -22381,7 +20522,7 @@
     {
       "id": "todo-guest-furniture",
       "room": "guest",
-      "text": "買客房床架：淘寶 154 × 194（交給 Andrea）",
+      "text": "買客房床架：淘寶款式 8（軟包床頭＋三抽＋排骨架，1500 × 1900，高 32），抽屜在走道側（交給 Andrea）",
       "research": "guest-bedframe",
       "status": "open",
       "kind": "furn",
@@ -22580,7 +20721,7 @@
     {
       "id": "todo-smart-aqara-showroom",
       "room": "smart",
-      "text": "去看 Aqara 開關實品（時間未定）",
+      "text": "去看 Aqara 開關實品",
       "status": "open",
       "kind": "furn",
       "priority": 2
@@ -22612,10 +20753,48 @@
     {
       "id": "todo-living-sofa-battery",
       "room": "living",
-      "text": "買沙發電池包：Ponkor 2500mAh（2 pin，Amazon.sg）；不合用再拉線經餐桌下接 S-02",
+      "text": "買沙發電池包：Ponkor 2500mAh（Amazon.sg）",
       "status": "open",
       "kind": "furn",
       "priority": 3
+    },
+    {
+      "id": "todo-living-kef",
+      "room": "living",
+      "text": "買 KEF LS50 Wireless II＋S2 落地腳架（Mineral White）",
+      "research": "audio-compare",
+      "status": "open",
+      "priority": 3,
+      "kind": "furn",
+      "hidden": true
+    },
+    {
+      "id": "todo-living-kc62",
+      "room": "living",
+      "text": "買 KEF KC62 重低音（Mineral White）",
+      "research": "kef-audio",
+      "status": "open",
+      "priority": 3,
+      "kind": "furn",
+      "hidden": true
+    },
+    {
+      "id": "todo-helper-fan-model",
+      "room": "helper",
+      "text": "選吸頂無葉風扇燈：建議風生 風影 標準款（50 × 50 × 13）",
+      "status": "open",
+      "kind": "furn",
+      "priority": 3,
+      "research": "helper-fan"
+    },
+    {
+      "id": "todo-balcony-drying-rack",
+      "room": "living-balcony",
+      "text": "選曬衣架：室內款，機身避開雨線，燈夠亮、有暖色",
+      "status": "open",
+      "kind": "furn",
+      "priority": 3,
+      "research": "drying-rack"
     }
   ],
   "research": {
@@ -22727,45 +20906,6 @@
         }
       ]
     },
-    "helper-fan-light": {
-      "title": "女傭房風扇與燈",
-      "updated": "2026-11-29",
-      "summary": "風扇與吸頂燈改為吸頂無葉風扇燈（見吊扇調研）；閱讀燈：IKEA NYMÅNE 接線式＋SOLHETTA GU10。",
-      "body": "## 結論\n- **風扇與燈**：吸頂無葉風扇燈，全包覆、厚 ≤ 13，型號未定，見「女傭房吸頂風扇比較」。\n- **閱讀燈：IKEA NYMÅNE Wall/reading lamp, wired-in inst**（S$25.90，[IKEA SG](https://www.ikea.com/sg/en/p/nymane-wall-reading-lamp-wired-in-inst-white-90356963/)）＋SOLHETTA GU10 345 lm 2700K（S$4.90）。",
-      "sources": [
-        {
-          "title": "IKEA NYMÅNE wall/reading lamp, wired-in – IKEA SG",
-          "url": "https://www.ikea.com/sg/en/p/nymane-wall-reading-lamp-wired-in-inst-white-90356963/"
-        }
-      ]
-    },
-    "kef-audio": {
-      "title": "電視牆喇叭與重低音配置",
-      "updated": "2026-11-29",
-      "summary": "KEF LS50 Wireless II ×2 上 KEF S2 Floor Stand，放電視櫃兩端外側；重低音 KEF KC62 放右腳架外側。",
-      "body": "## 結論\n- **喇叭：KEF LS50 Wireless II ×2＋KEF S2 Floor Stand**（Mineral White），放電視櫃 220 兩端外側，主喇叭在右；放腳架讓高音到耳朵高度，不放櫃上。\n- **重低音：KEF KC62**（Mineral White），放右腳架外側 — 補 LS50 Wireless II 45 Hz 以下，看電影必要。\n- 選型理由見「音響方案比較」。",
-      "sources": [
-        {
-          "title": "KEF LS50 Wireless II — specifications (KEF US)",
-          "url": "https://us.kef.com/products/ls50-wireless-2"
-        },
-        {
-          "title": "KEF S2 Floor Stand (657 mm, 226 × 308 mm)",
-          "url": "https://us.kef.com/products/kef-s2-floor-stand"
-        },
-        {
-          "title": "KEF KC62 subwoofer — specifications",
-          "url": "https://international.kef.com/products/kc62-subwoofer"
-        }
-      ]
-    },
-    "brandt-hob": {
-      "title": "電磁爐：Brandt BPI2638UB（3 口）· 已改選 LG",
-      "updated": "2026-11-29",
-      "summary": "已改選 LG CI5Z2420BN，見「電磁爐：LG CI5Z2420BN」。",
-      "body": "",
-      "sources": []
-    },
     "tv-xiaomi": {
       "title": "電視：Xiaomi TV S Pro Mini LED 75 2026",
       "updated": "2026-11-29",
@@ -22827,82 +20967,6 @@
         {
           "title": "Blum Singapore LEGRABOX",
           "url": "https://www.blum.com/sg/en/products/boxsystems/legrabox/downloads-videos/"
-        }
-      ]
-    },
-    "usb-fan": {
-      "title": "電視櫃 USB 排風扇",
-      "updated": "2026-11-29",
-      "summary": "Noctua NF-A14 5V PWM（USB 供電）＋USB 線中開關，裝電視櫃左側板，把 PS5 Pro 熱風往外排。",
-      "body": "## 結論\n- **選：Noctua NF-A14 5V PWM**（140 × 25，82.5 CFM，USB 供電）— PS5 Pro 遊戲約 230 W，要約 40 CFM 才壓得住櫃內溫升；隔格柵後 140 扇餘量最大。\n- **開關**：屋主自備 USB 線中開關；要調速可串 Noctua NA-FC1。\n- 買：[Noctua 官方經銷（Amazon SG）](https://www.noctua.at/en/products/nf-a14-5v-pwm/buy)。",
-      "sources": [
-        {
-          "title": "Noctua NF-A14 5V PWM — specifications (Noctua)",
-          "url": "https://www.noctua.at/cn/products/nf-a14-5v-pwm/specifications"
-        },
-        {
-          "title": "Noctua NF-A14 5V PWM — where to buy (lists amazon.sg)",
-          "url": "https://www.noctua.at/en/products/nf-a14-5v-pwm/buy"
-        },
-        {
-          "title": "Noctua FAQ — NA-FC1 with 5V USB fans",
-          "url": "https://www.noctua.at/en/support/faqs/can-i-use-the-na-fc1-with-5v-usb-12v-and-24v-fans"
-        },
-        {
-          "title": "Noctua NA-FC1 — specifications",
-          "url": "https://www.noctua.at/en/products/na-fc1/specifications"
-        }
-      ]
-    },
-    "audio-compare": {
-      "title": "電視音響方案比較：KEF LS50 Wireless II + KC62 vs Soundbar／HomePod",
-      "updated": "2026-11-29",
-      "summary": "選 KEF LS50 Wireless II＋KC62，不選 soundbar／HomePod：音樂與對白質感最好、左右分得開；代價是只有雙聲道、沒有 Atmos。",
-      "body": "## 結論\n- **選：KEF LS50 Wireless II＋KC62**\n  - 音質：What Hi-Fi 5／5；兩支喇叭中心距 252.6，立體聲比任何 soundbar 寬。\n  - KC62 一起買：LS50 Wireless II 只到約 45 Hz，電影低頻靠 KC62 補到 11 Hz。\n  - 代價：只收 PCM 2.0，沒有中置、環繞、Atmos。\n- **不選**：KEF XIO（寬 121、音樂細節較弱）；Samsung HW-S801D（包圍感好，音樂質感差）；Sennheiser AMBEO Soundbar Plus（人聲含糊、清倉機種）；HomePod（要經 Apple TV、不能加超低音）。",
-      "sources": [
-        {
-          "title": "KEF LS50 Wireless II — specifications (KEF Canada): 45 Hz–28 kHz ±3 dB, 40 Hz −6 dB, 108 dB",
-          "url": "https://ca.kef.com/products/ls50-wireless-2"
-        },
-        {
-          "title": "Erin's Audio Corner — KEF LS50 Wireless II review (output, bass below 50 Hz)",
-          "url": "https://erinsaudiocorner.com/loudspeakers/kef_wireless_ii/"
-        },
-        {
-          "title": "Sound & Vision — KEF LS50 Wireless II review (bass to ~45 Hz, pair with KC62)",
-          "url": "https://www.soundandvision.com/content/kef-ls50-wireless-ii-powered-speakers-review"
-        },
-        {
-          "title": "What Hi-Fi — KEF LS50 Wireless II review (sound 5/5)",
-          "url": "https://www.whathifi.com/reviews/kef-ls50-wireless-ii"
-        },
-        {
-          "title": "KEF Sound Lab — LS50 Wireless II listen, watch & play (TV: PCM 2.0 only, 192 kHz/24 bit, CEC volume)",
-          "url": "https://soundlab.kef.com/connect/wireless-speakers/ls50-wireless-2/listen-watch-play/"
-        },
-        {
-          "title": "KEF — Tips for integrating a subwoofer with LS Wireless (KC62 preset HPF 70 / LPF 45, bass extension)",
-          "url": "https://us.kef.com/blogs/news/tips-for-integrating-a-subwoofer-with-your-ls-wireless-products"
-        },
-        {
-          "title": "Sound & Vision — KEF KC62 subwoofer review",
-          "url": "https://soundandvision.com/node/120905"
-        },
-        {
-          "title": "Expert Reviews — Samsung HW-S800D review (S801D white twin)",
-          "url": "https://www.expertreviews.co.uk/soundbars/samsung-hw-s800d-review"
-        },
-        {
-          "title": "Sound & Vision — Apple HomePod (2nd gen) review",
-          "url": "https://www.soundandvision.com/content/apple-homepod-generation-2-review"
-        },
-        {
-          "title": "What Hi-Fi — KEF XIO review (sound 5/5, no HDMI passthrough, KW2)",
-          "url": "https://www.whathifi.com/tv-home-cinema/soundbars/kef-xio"
-        },
-        {
-          "title": "What Hi-Fi — Sennheiser AMBEO Soundbar Plus review",
-          "url": "https://www.whathifi.com/reviews/sennheiser-ambeo-soundbar-plus"
         }
       ]
     },
@@ -23185,6 +21249,78 @@
         {
           "title": "Mega Discount Store — LG CI5Z2420BN",
           "url": "https://megadiscountstore.com.sg/products/ci5z2420bn-60cm-3-zone-induction-hob"
+        }
+      ]
+    },
+    "kef-audio": {
+      "title": "電視牆喇叭與重低音配置",
+      "updated": "2026-11-29",
+      "summary": "KEF LS50 Wireless II ×2 上 KEF S2 Floor Stand，放電視櫃兩端外側；重低音 KEF KC62 放右腳架外側。",
+      "body": "## 結論\n- **喇叭：KEF LS50 Wireless II ×2＋KEF S2 Floor Stand**（Mineral White），放電視櫃 220 兩端外側，主喇叭在右；放腳架讓高音到耳朵高度，不放櫃上。\n- **重低音：KEF KC62**（Mineral White），放右腳架外側 — 補 LS50 Wireless II 45 Hz 以下，看電影必要。\n- 選型理由見「音響方案比較」。",
+      "sources": [
+        {
+          "title": "KEF LS50 Wireless II — specifications (KEF US)",
+          "url": "https://us.kef.com/products/ls50-wireless-2"
+        },
+        {
+          "title": "KEF S2 Floor Stand (657 mm, 226 × 308 mm)",
+          "url": "https://us.kef.com/products/kef-s2-floor-stand"
+        },
+        {
+          "title": "KEF KC62 subwoofer — specifications",
+          "url": "https://international.kef.com/products/kc62-subwoofer"
+        }
+      ]
+    },
+    "audio-compare": {
+      "title": "電視音響方案比較：KEF LS50 Wireless II + KC62 vs Soundbar／HomePod",
+      "updated": "2026-11-29",
+      "summary": "選 KEF LS50 Wireless II＋KC62，不選 soundbar／HomePod：音樂與對白質感最好、左右分得開；代價是只有雙聲道、沒有 Atmos。",
+      "body": "## 結論\n- **選：KEF LS50 Wireless II＋KC62**\n  - 音質：What Hi-Fi 5／5；兩支喇叭中心距 252.6，立體聲比任何 soundbar 寬。\n  - KC62 一起買：LS50 Wireless II 只到約 45 Hz，電影低頻靠 KC62 補到 11 Hz。\n  - 代價：只收 PCM 2.0，沒有中置、環繞、Atmos。\n- **不選**：KEF XIO（寬 121、音樂細節較弱）；Samsung HW-S801D（包圍感好，音樂質感差）；Sennheiser AMBEO Soundbar Plus（人聲含糊、清倉機種）；HomePod（要經 Apple TV、不能加超低音）。",
+      "sources": [
+        {
+          "title": "KEF LS50 Wireless II — specifications (KEF Canada): 45 Hz–28 kHz ±3 dB, 40 Hz −6 dB, 108 dB",
+          "url": "https://ca.kef.com/products/ls50-wireless-2"
+        },
+        {
+          "title": "Erin's Audio Corner — KEF LS50 Wireless II review (output, bass below 50 Hz)",
+          "url": "https://erinsaudiocorner.com/loudspeakers/kef_wireless_ii/"
+        },
+        {
+          "title": "Sound & Vision — KEF LS50 Wireless II review (bass to ~45 Hz, pair with KC62)",
+          "url": "https://www.soundandvision.com/content/kef-ls50-wireless-ii-powered-speakers-review"
+        },
+        {
+          "title": "What Hi-Fi — KEF LS50 Wireless II review (sound 5/5)",
+          "url": "https://www.whathifi.com/reviews/kef-ls50-wireless-ii"
+        },
+        {
+          "title": "KEF Sound Lab — LS50 Wireless II listen, watch & play (TV: PCM 2.0 only, 192 kHz/24 bit, CEC volume)",
+          "url": "https://soundlab.kef.com/connect/wireless-speakers/ls50-wireless-2/listen-watch-play/"
+        },
+        {
+          "title": "KEF — Tips for integrating a subwoofer with LS Wireless (KC62 preset HPF 70 / LPF 45, bass extension)",
+          "url": "https://us.kef.com/blogs/news/tips-for-integrating-a-subwoofer-with-your-ls-wireless-products"
+        },
+        {
+          "title": "Sound & Vision — KEF KC62 subwoofer review",
+          "url": "https://soundandvision.com/node/120905"
+        },
+        {
+          "title": "Expert Reviews — Samsung HW-S800D review (S801D white twin)",
+          "url": "https://www.expertreviews.co.uk/soundbars/samsung-hw-s800d-review"
+        },
+        {
+          "title": "Sound & Vision — Apple HomePod (2nd gen) review",
+          "url": "https://www.soundandvision.com/content/apple-homepod-generation-2-review"
+        },
+        {
+          "title": "What Hi-Fi — KEF XIO review (sound 5/5, no HDMI passthrough, KW2)",
+          "url": "https://www.whathifi.com/tv-home-cinema/soundbars/kef-xio"
+        },
+        {
+          "title": "What Hi-Fi — Sennheiser AMBEO Soundbar Plus review",
+          "url": "https://www.whathifi.com/reviews/sennheiser-ambeo-soundbar-plus"
         }
       ]
     }

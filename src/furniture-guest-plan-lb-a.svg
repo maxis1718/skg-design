@@ -8,4 +8,10 @@
 <path data-layout="lb-guest-a-wardrobe-hanger" class="furnishing" d="M404.07 215.06V227.53" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
 <path data-layout="lb-guest-a-wardrobe-hanger" class="furnishing" d="M408.04 215.06V227.53" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
 <path data-layout="lb-guest-a-wardrobe-hanger" class="furnishing" d="M412.0 215.06V227.53" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path data-layout="lb-guest-a-wardrobe-hanger" class="furnishing" d="M415.97 215.06V227.53" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path data-layout="lb-guest-a-wardrobe-hanger" class="furnishing" d="M415.97 215.06V227.53" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/><!-- R172: guest bed = Taobao style 8 (upholstered headboard 90, 3 drawers + slats, 154 × 194, 32 high). Headboard band 4 at the east (head) end; 3 drawers on the walkway (south) side, the middle one drawn pulled out ≈40 (dashed). -->
+<g data-layout="lb-guest-bed-style8" class="furnishing" fill="none" stroke="currentColor" stroke-linejoin="round">
+<path d="M418.81 149.01V192.68" stroke-width="0.24"/>
+<path d="M382.87 191.78V192.68M400.84 191.78V192.68" stroke-width="0.12"/>
+<path d="M382.87 192.68H400.84V204.02H382.87Z" stroke-width="0.14" stroke-dasharray="0.9 0.6"/>
+<text x="391.86" y="199.35" font-size="2.6" fill="currentColor" stroke="none" text-anchor="middle">抽屜拉出約 40</text>
+</g>
