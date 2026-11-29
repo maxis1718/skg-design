@@ -1481,11 +1481,13 @@
         "build": [
           "鞦韆吊環錨進結構樓板，每點額定 ≥ 200 kg；吊環面南北向",
           "曬衣架鎖混凝土天花，長邊平行玻璃門",
-          "吊扇鎖樓板，葉片離地 ≥ 220"
+          "吊扇鎖樓板，葉片離地 ≥ 220",
+          "隱形鐵窗：316 鋼索 2.5 mm、直向、5 cm 間距、地到天花全高，裝在欄杆內側；曬衣架、吊扇、鞦韆吊環和燈先裝"
         ]
       },
       "research": [
-        "balcony-swing"
+        "balcony-swing",
+        "balcony-grille"
       ]
     },
     {
@@ -1557,8 +1559,13 @@
         "watch": [],
         "items": [],
         "clearances": [],
-        "build": []
-      }
+        "build": [
+          "隱形鐵窗：316 鋼索 2.5 mm、直向、5 cm 間距、地到天花全高，裝在欄杆內側"
+        ]
+      },
+      "research": [
+        "balcony-grille"
+      ]
     }
   ],
   "objects": [
@@ -22368,8 +22375,8 @@
     {
       "id": "todo-balcony-grille",
       "room": "living-balcony",
-      "text": "兩個陽台 invisible grille：找 Endo、Diamond、CSA 報價，確認 MCST 規定",
-      "research": "invisible-grille",
+      "text": "兩個陽台 invisible grille：照調研清單向 Endo、Diamond Grille Systems、Legate 報價，送 MCST 申請",
+      "research": "balcony-grille",
       "status": "open",
       "kind": "reno",
       "priority": 1,
@@ -23320,82 +23327,6 @@
         }
       ]
     },
-    "invisible-grille": {
-      "title": "陽台隱形鐵窗",
-      "updated": "2026-11-06",
-      "summary": "兩個陽台都裝全高、橫向、5 cm 間距的 316 鋼索隱形鐵窗：7×7、芯徑 2.5 mm、包覆；鋁軌烤漆配窗框；鋼索防鏽保固 ≥ 10 年、施工 ≥ 5 年，含免費回拉緊。找 Endo Grilles、Diamond Grille System、CSA 報價。BCA 規定隱形鐵窗不算安全護欄；MCST 不能拒絕兒童安全裝置，但可以定外觀。",
-      "body": "## 結論\n- **兩個陽台都裝、全高（地到天花）、橫向、5 cm 間距的 316 鋼索隱形鐵窗。** 全高封住開口，孩子爬了也翻不過去，這比「可不可爬」更重要。\n- **給廠商的規格一行：**「316 不鏽鋼 7×7 鋼索，芯徑 2.5 mm、尼龍或鐵氟龍包覆（報外徑）；橫向 5 cm 中心距，地到天花全高；鋁 6063 粉體烤漆軌道，顏色配窗框；不鏽鋼螺絲鎖進混凝土；附該鋼索的 SETSCO／SGS 拉力報告；保固：鋼索防鏽 ≥ 10 年、施工 ≥ 5 年（含免費回拉緊）；由廠商代送 MCST 申請。」\n- **找三家報價：** Endo Grilles、Diamond Grille System、CSA Invisible Grille（理由見「廠商」）。\n- **法律面：** MCST 不能拒絕兒童安全裝置，但可以定外觀（顏色、方向、間距）。先拿 Sengkang Grand 的 by-law／裝修指引。\n- **BCA 明講：** 屋主加裝的隱形鐵窗「不算安全護欄」。原本 1.0 m 護欄不能拆、不能改。\n- **兒童房窗：** 可開啟的窗也建議裝（窗型和開啟幅度待確認）。\n\n## 規格差異\n| 項目 | 選項 | 差異 | 建議 |\n|---|---|---|---|\n| 鋼種 | 304／316(L) | 316 含鉬，抗氯化物點蝕；304 適合內陸並勤保養 | 316 |\n| 芯徑 | 2／2.5／3 mm | 越粗越強、越顯眼；常見 2 mm | 2.5 mm |\n| 結構 | 1×19／7×7／7×19 | 1×19 最硬、7×7 中間、7×19 最軟（伸長較大） | 7×7 |\n| 包覆 | 尼龍／鐵氟龍／裸線 | 包覆防磨防 UV，但會老化；裸單芯線張力較高 | 包覆，報外徑 |\n| 軌道 | 鋁／不鏽鋼 | 常見鋁 6063-T6；要直接鎖混凝土 | 鋁，烤漆配窗框 |\n| 間距 | 5／7.5／10 cm | 新加坡沒有隱形鐵窗間距法規 | 5 cm |\n\n- **破斷負載（皆為廠商或網路說法，不同家差很大）：**\n  - 316、2.5 mm、包尼龍到 3.5 mm：最低破斷 388 kg（英國供應商規格）。\n  - 部落格表：2.0 mm 150–200 kg、2.5 mm 250–300 kg、3.0 mm 350–400+ kg。\n  - Diamond Grille 自稱每條 1,000 kg。\n  - 都要以實際鋼索的測試報告為準。\n- **間距依據：**\n  - BCA 對護欄的要求是 100 mm 球不能通過。隱形鐵窗不是法定護欄，但 5 cm 遠小於這個值。\n  - 5 cm 和 6 cm 沒有法規差別。5 cm 是本地常見的最密間距（約 2 吋），用多一點鋼索換更小的縫。\n- **橫向或直向：**\n  - BCA 把間距 > 30 mm 的橫向構件算成「可攀爬腳點」，所以橫線理論上可以攀爬。\n  - 全高安裝時爬上去也出不去，所以照本地主流用橫向。\n  - 直向可以避開腳點問題，但地面要有軌道。報價時可以兩種都問。\n- **壽命：** 沒有可靠的年數資料。用保固年限當下限參考。\n\n## 常見問題\n- **鬆弛：** 裝好後 30–90 天鋼索會「坐位」變鬆，熱脹冷縮也會影響張力 → 合約寫明首次免費回拉緊。\n- **茶鏽：** 鹽分和鐵屑會破壞不鏽鋼表面的保護膜，出現褐斑。用清水擦、不要用漂白水或鋼刷，必要時用檸檬酸鈍化。\n- **包覆老化：** 尼龍或鐵氟龍日曬會老化（年限待確認），鐵氟龍抗 UV 較好但較貴。\n- **軌道：** 鋁軌配不鏽鋼螺絲有電位腐蝕風險。問廠商用什麼隔離墊片。\n- **施工：** 有屋主遇過鐵窗擋住冷氣室外機、整個陽台重做 → 先確認冷氣維修和窗戶清潔的動線。\n\n## 廠商\n| 廠商 | 已知資訊 | 保固 | 價格 |\n|---|---|---|---|\n| Endo Grilles | 論壇屋主推薦，現場報價；All Weather 用 316 芯 | Premium Nylon 5 年；All Weather 7＋3 年；Diamond Rod 15 年 | 部落格：定型 $4.90 psf 起 |\n| Diamond Grille System | 單芯裸線（無包覆）、張力較高 | 防鏽 15 年 | 待確認 |\n| CSA Invisible Grille | 316、常見 2 mm、間距可訂 | 待確認 | $10–18 psf |\n\n- **市場價（2025–2026，皆來自廠商或部落格）：** $8–10 psf、$10–18 psf、$12–18 psf 都有人寫；標準陽台約 $900–1,800。以實際報價為準。\n- **保固慣例：** 3–5 年到 10–15 年都有。\n- **其他廠商：** Elelaurels（5 年、自稱 SETSCO）、Invisible Grille Concept、Meridian、Secret Furnishing（自稱 10 年、$8.80 psf 起）。\n- **報價要寫清楚：**\n  - 鋼種、芯徑和外徑、股數結構\n  - 間距（中心距）、方向\n  - 軌道材料、顏色、固定方式\n  - 每條張力或破斷值，附測試報告\n  - 防鏽和施工分開的保固年限，以及回拉緊次數\n  - 面積怎麼算（psf 或每呎）、是否含 MCST 申請\n  - 拆除和重裝冷氣、曬衣架的費用\n\n## 外觀與配置\n- **能見度：**\n  - 從室內看，鋼索主要在逆光或近看時才明顯；越粗、包覆越亮越顯眼。\n  - 顏色有黑、銀、白。黑色從外面看較隱形，銀色和窗框較一致（相對效果待確認）。\n  - 軌道顏色配窗框；SKG 窗框顏色待確認。\n- **客廳陽台（約 560 寬）：**\n  - 曬衣架鎖在混凝土天花，要能降下來。鐵窗上軌貼外緣，不要和曬衣架的平面重疊。\n  - 鞦韆往東西方向擺，平行立面。擺動範圍內的座椅、鏈條不能碰到鋼索；鋼索受力會內凹，距離要現場量（待確認）。\n- **主臥陽台：** 同規格，全高。\n- **清潔：** 用軟布加清水或中性清潔劑，擦乾。外側玻璃清潔要問 MCST 怎麼安排。\n\n## 公寓規定與逃生\n- **MCST：**\n  - BCA 指出分層地契的工程可能需要 MCST 同意。\n  - STB 判例（Zou Xiong 案）：兒童安全是最優先考量，MCST 不能沒有理由就拒絕；MCST 應該提供設計準則，沒有準則就逐案審。\n- **「公寓只准裝隱形鐵窗」：** 是常見做法，但不是法規。實際以 Sengkang Grand 的 by-law 為準（待確認）。\n- **消防：**\n  - MHA 說住宅防火靠防火區劃和樓梯疏散；陽台和窗戶不是法定逃生口。\n  - 本研究沒有找到 SCDF 要求住宅鐵窗必須可開啟的條文（待確認）。\n  - 消防員可以用工具剪斷鋼索。\n  - 如果想要能從陽台出入，可以考慮在一段做可開啟的隱形鐵窗（價格較高）。\n\n## 待確認\n- Sengkang Grand by-law：鐵窗方向、顏色、間距、押金、施工時段\n- 兒童房窗型（上懸或平開）和可開啟幅度\n- 窗框顏色\n- 各廠商實際鋼索的測試報告和報價",
-      "sources": [
-        {
-          "title": "BCA BPM 年度分享會 2022（S/N 15：屋主加裝的隱形鐵窗不算安全護欄）",
-          "url": "https://www1.bca.gov.sg/docs/default-source/docs-corp-news-and-publications/circulars/bca_bpm_annual_sharing_session_2022---finalfe39b8755ae7413fabb6d9f1511be945.pdf"
-        },
-        {
-          "title": "BCA《Understanding the Approved Document》v3.0（H 條款：100 mm 球、可攀爬腳點）",
-          "url": "https://www1.bca.gov.sg/docs/default-source/docs-corp-regulatory/building-control/understanding-the-approved-document-v3-0.pdf"
-        },
-        {
-          "title": "BCA：不需送審的建築工程（分層地契可能需 MCST 同意）",
-          "url": "https://www1.bca.gov.sg/guidelines-and-requirements/building-works-not-requiring-approval/"
-        },
-        {
-          "title": "Lee & Lee：19 Shelford 案（STB 命令 MCST 准裝隱形鐵窗）",
-          "url": "https://www.leenlee.com.sg/wp-content/uploads/2017/04/19-Shelford-Case-Update.pdf"
-        },
-        {
-          "title": "PropertyGuru：Fighting over fixtures（2017）",
-          "url": "https://www.propertyguru.com.sg/property-management-news/2017/6/154327/fighting-over-fixtures"
-        },
-        {
-          "title": "MHA：新加坡住宅防火做法",
-          "url": "https://www.mha.gov.sg/media-room/newsroom/singapores-approach-towards-fire-safety-for-residential-buildings/"
-        },
-        {
-          "title": "Sakysteel：不鏽鋼鋼索結構 1×19／7×7／7×19",
-          "url": "https://www.sakysteel.com/news/stainless-steel-wire-rope-construction-guide-1x19-vs-7x7-vs-7x19"
-        },
-        {
-          "title": "Senmit：鋼索欄杆防鏽與鬆弛保養",
-          "url": "https://senmit.com/blogs/deck-design-guide/maintain-cable-railing-preventing-rust-tension-loss"
-        },
-        {
-          "title": "GS Products：316 鋼索 2.5 mm 包尼龍至 3.5 mm（破斷 388 kg）",
-          "url": "https://gsproducts.co.uk/2-5mm-3-5mm-7x7-clear-nylon-stainless-steel-wire"
-        },
-        {
-          "title": "The Site Supervisor's Desk：隱形鐵窗指南（線徑與破斷負載）",
-          "url": "https://thesitesupervisorsdesk.blogspot.com/2026/05/the-ultimate-guide-to-invisible-grills.html"
-        },
-        {
-          "title": "CSA Invisible Grille：為何適合新加坡（2 mm、$10–18 psf）",
-          "url": "https://csagroup.substack.com/p/why-are-invisible-grilles-great-for"
-        },
-        {
-          "title": "Vocal：新加坡隱形鐵窗價格（2025）",
-          "url": "https://vocal.media/lifehack/invisible-grilles-in-singapore-prices-affordability-and-practicality-for-balconies-and-windows"
-        },
-        {
-          "title": "Secret Furnishing：2026 價格指南（廠商自述）",
-          "url": "https://secretfurnishing.co/invisible-grille-price-in-singapore-hdb-balcony-cost-guide-2026/"
-        },
-        {
-          "title": "Secret Furnishing：與其他品牌比較（廠商自述）",
-          "url": "https://secretfurnishing.co/invisible-grille-comparison-singapore/"
-        },
-        {
-          "title": "weelookang：新加坡鐵窗廠商比較（2025）",
-          "url": "https://weelookang.blogspot.com/2025/04/a-comparative-analysis-of-window.html?m=1"
-        },
-        {
-          "title": "Uchify：隱形鐵窗指南（廠商、鬆弛與生鏽）",
-          "url": "https://uchify.com/guide-to-invisible-grilles/"
-        },
-        {
-          "title": "HardwareZone：invisible grilles / diamond grilles 討論串",
-          "url": "https://forums.hardwarezone.com.sg/threads/invisible-grilles-diamond-grilles.6597971/"
-        }
-      ]
-    },
     "helper-door": {
       "title": "女傭房門：百葉折疊門",
       "updated": "2026-11-12",
@@ -23859,6 +23790,107 @@
         {
           "title": "Lazada SG 搜尋：indoor swing",
           "url": "https://www.lazada.sg/catalog/?q=indoor%20swing"
+        }
+      ]
+    },
+    "balcony-grille": {
+      "title": "陽台隱形鐵窗",
+      "short": "隱形鐵窗調研",
+      "updated": "2026-11-29",
+      "summary": "選 Endo Grilles 的 All Weather Cables：316 鋼芯、2.5 mm、直向、5 cm 間距、地到天花全高，兩個陽台一起做。鋼索終身保固生鏽與鬆弛，S$9.50 psf 起，兩個陽台約 250–320 sq ft，估 S$2,350–3,020。要最強：Diamond Grille Systems 單芯硬線（每條破斷 ≥ 1,000 kg、15 年防鏽，價錢約兩倍）。要評價最多：Legate（Google 4.9／7,879 則）。三家都要報價，要求附拉力報告，並代送 MCST 申請。",
+      "body": "## 結論\n\n- **選：Endo Grilles「All Weather Cables™」，兩個陽台都做直向、5 cm 間距、地到天花全高。**\n  - 規格：316 不鏽鋼芯，2.5 mm（陽台、大跨度用），多層包覆膜。鋼索**終身保固生鏽和鬆弛**，包覆膜 3 年；前 3 年工料全包。[Endo All Weather](https://endogrilles.com/all-weather-cables)\n  - 價格：S$9.50 psf 起，公寓陽台 S$600 起，含安裝。[Endo 價目（2026-11-28 更新）](https://endogrilles.com/invisible-grilles-pricing-in-singapore-3)\n  - 口碑：Google 4.8（410 則）；HardwareZone 屋主說隔天就來量、當場報價，All Weather 用了 3 年仍像新的。\n  - 為什麼選它：隱形鐵窗壞，多半是**生鏽和鬆弛**。這兩項 Endo 終身保，價錢又是中段，CP 值最高。\n- **備選一：Diamond Grille Systems（DGS）**。單芯實心瑞士線，不包膜。每條最低破斷 1,000 kg（廠商自述），線 15 年防鏽，框和軌道 3 年。Google 5.0（146 則）。\n  - 不公開價格，同類單芯產品（Endo Swiss Diamond Rods）是 S$18–22 psf，約兩倍價。\n  - 適合要最硬、最不會鬆的情況。缺點是貴，而且水平線單跨最長 3 m。\n- **備選二：Legate**。Google 4.9（7,879 則），評價數最多。SETSCO 測試 > 200 kg，S$6.94（促銷）–12.94 psf，促銷時保固寫終身。\n  - 缺點：線種多、不好比較。HardwareZone 有屋主說報價要追三次，也有人因為建議不周，鐵窗擋到冷氣機要重做。\n- **不選 Endo 基本尼龍線**（S$4.90–6.80 psf）：Endo 自己寫明不建議用在露天陽台。\n- **買法**：只能找本地廠商，要現場量、安裝和保固，沒有淘寶選項。\n\n## 我們的兩個陽台\n\n天花高以 280 計（陽台沒有假天花），全高安裝；寬度依圖面比例估算，最後以廠商現場量為準。\n\n| 陽台 | 要封的開口 | 面積 | Endo AW 估價 |\n|---|---|---|---|\n| 客廳陽台 | 外緣 550；西端短邊約 75（圖面看是欄杆時才算） | 166–189 sq ft | S$1,575–1,795 |\n| 主臥陽台 | 外緣 270；西側 158（圖面看是欄杆時才算） | 81–129 sq ft | S$770–1,225 |\n| **合計** | | **247–318 sq ft** | **S$2,350–3,020** |\n\n- 其他廠商同面積：Legate 約 S$1,715–4,115；DGS 估 S$4,450–7,000；市場行情 S$8–18 psf，約 S$1,975–5,720。\n- 價格是否含 9% GST 待確認，報價時問清楚。\n\n## 規格怎麼選\n\n| 項目 | 選 | 為什麼 |\n|---|---|---|\n| 鋼種 | 316 | 含鉬，抗氯化物點蝕；304 在戶外容易出茶鏽 |\n| 粗細 | 2.5 mm | Endo 建議陽台、大跨度用 2.5；2.0 是窗戶用 |\n| 股數 | 7×7（或單芯） | 1×19 最硬，7×19 最軟、最會伸長；7×7 居中 |\n| 破斷力 | 每條 ≥ 200 kg，附報告 | 市面 2.0 mm 約 200 kg，2.5 mm 包膜約 388 kg |\n| 包覆 | 抗 UV 多層膜或鐵氟龍 | 尼龍日曬會老化；單芯線不包膜 |\n| 間距 | 5 cm 中心距 | Legate：7 歲以下用 2 吋 |\n| 方向 | 直向 | 沒有可踩的橫線；550 跨距不用加中柱 |\n| 軌道 | 鋁 6063 烤漆，配窗框色 | 不鏽鋼螺絲鎖進混凝土，加絕緣墊防電位腐蝕 |\n| 保固 | 線防鏽和防鬆弛 ≥ 10 年 | 含首次免費回拉緊（裝好 1–3 個月） |\n\n- **拉力數字多半是廠商自述**，DGS 的 1,000 kg 和 SkyGrilles 2 mm 測到 202 kg 斷都沒有公開報告。合約要附實際鋼索的 SETSCO 或 TÜV 報告。\n- **為什麼直向**：BCA 把間距 > 30 mm 的橫向構件視為可攀爬的腳點。橫線全高雖然翻不出去，但言言爬上 1–2 m 再摔回陽台也危險。直向沒有腳點；水平線單跨超過 3 m 還要加中柱。\n- **如果 MCST 規定橫向**：照規定做，維持全高和 5 cm 間距，客廳陽台中間加一支柱。\n\n## 小孩安全\n\n- **全高**：從地到天花，裝在原有欄杆內側。欄杆和鐵窗之間不留空隙，椅子、鞦韆座推過去也翻不出去。\n- **5 cm**：3 歲小孩的頭和身體都過不去。BCA 護欄標準是 100 mm 球不能通過，5 cm 只有一半。\n- **原有欄杆不能拆**：BCA 明講，屋主自己加裝的隱形鐵窗不算法定安全護欄。\n- **鞦韆和曬衣架**：鞦韆東西向擺，座緣離外緣約 57；曬衣架、吊扇、鞦韆吊環先裝，上軌貼外緣，不和它們打架。\n- **不做可開扇**：冷氣室外機在另外的 A/C 平台，不在陽台，維修不經過這裡。可開扇每 psf 貴約一倍，還多一個要上鎖的地方。\n\n## 公寓規定與 MCST 申請\n\n- **法律面**：\n  - 分層地契的規定 by-law 寫明，不能阻止住戶裝防止小孩受傷的設施（BCA 2016 年回應 19 Shelford 案）。\n  - STB 2017 年判 19 Shelford 的 MCST 要准裝；MCST 可以定外觀準則，像顏色、方向、間距。\n  - 2026 年 East Palm 案：裝在公共產業上的框架，由管委會逐案審。\n  - 例：Ris Grandeur 規定隱形鐵窗必須直向，間距 1／2／3／4 吋。\n- **消防**：MHA 說住宅防火靠防火分區和樓梯疏散，陽台不是法定逃生口。本研究沒有找到 SCDF 要求住宅鐵窗必須可開啟的條文；消防員可以剪斷鋼索。\n- **申請步驟**：\n  1. 向 Sengkang Grand 管理處要裝修指引和「核准的隱形鐵窗規格」（方向、顏色、間距、裝在欄杆內側的位置）。\n  2. 選定廠商，請他出圖：立面、位置、軌道顏色和鋼索規格，並附公司登記和公共責任險（常見要求 ≥ S$1M）。\n  3. 送裝修申請表和押金（常見 S$500–3,000；手續費約 S$100–500），施工前 1–2 週送，審核約 2–4 週。\n  4. 在核准時段施工（每個陽台約半天），完工由管理處驗收，退押金。\n\n## 什麼時候裝\n\n- **順序**：天花和牆面油漆 → 曬衣架、吊扇、鞦韆吊環、陽台燈 → 隱形鐵窗 → 入住。鐵窗最後裝，免得油漆和搬運弄髒、刮到鋼索。\n- **時程**：現場量完到安裝約 1–2 週；MCST 審核 2–4 週，和量尺寸同步進行。\n- **裝好 1–3 個月**：鋼索會「坐位」變鬆，約廠商回來免費拉緊一次。\n\n## 報價清單（照這張問三家）\n\n- 地點：Sengkang Grand Residences 公寓，兩個陽台，外緣約 550 和 270，地到天花約 280，側邊短邊請現場判斷要不要封。\n- 鋼索：鋼種、芯徑和外徑、股數結構（或單芯），包覆材料和顏色。\n- 每條破斷力，附 SETSCO 或 TÜV 測試報告。\n- 直向、5 cm 中心距、全高；另報橫向價格做比較，並說明要不要加中柱。\n- 軌道：鋁合金牌號和厚度、烤漆顏色（配窗框）、錨栓材質；地軌怎麼處理防水（打膠封孔）。\n- 保固：鋼索防鏽、防鬆弛、包覆膜、軌道各幾年；免費回拉緊幾次。\n- 價格：每 psf、面積怎麼算、最低收費、是否含 GST、高樓層加價。\n- MCST：是否代為出圖和送件，費用是否包含。\n- 交期、施工時間，以及日後拆裝和更換單條鋼索的費用。\n\n## 其他廠商\n\n| 廠商 | 口碑 | 規格／保固 | 價格 |\n|---|---|---|---|\n| I-HSING | Google 5.0（212） | 316 線、鋁框；保固未公開 | 報價 |\n| Encompass Homes | Google 4.9（175） | 316 包膜，間距 1.5 吋起 | S$150–250／窗 |\n| SkyGrilles | Google 4.7（162） | 316、2 mm（自測 202 kg 斷） | 報價；有回拉緊的差評 |\n| CSA Invisible Grille | 未見大量評價 | 316，常見 2 mm | S$10–18 psf |\n\n- 委託清單裡的 Grille Factory、Aluminium Pro、Invisible Grille SG、GrillePro、Kentec、Mr Grille、Hup Seng：在本次查到的評比、論壇和廠商名單裡都沒有出現，不列入。\n- Secret Furnishing、Meridian、Invisible Grille Concept、Elelaurels 有網站和少量評價，但規格或保固資料不足，不列為首選。\n- Reddit r/singapore 和 r/askSingapore 沒有找到可引用的討論串；口碑以 Google 評分和 HardwareZone 為準。\n",
+      "sources": [
+        {
+          "title": "Endo Grilles：2026 價目（各線種 psf、保固、公寓陽台起價）",
+          "url": "https://endogrilles.com/invisible-grilles-pricing-in-singapore-3"
+        },
+        {
+          "title": "Endo Grilles：All Weather Cables（316 芯、2.0／2.5 mm、終身防鏽防鬆）",
+          "url": "https://endogrilles.com/all-weather-cables"
+        },
+        {
+          "title": "Endo Grilles：尼龍／鐵氟龍線（不建議露天陽台）",
+          "url": "https://endogrilles.com/nylon-coated-invisible-grilles-cables"
+        },
+        {
+          "title": "Endo Grilles：Swiss Diamond Rods（2 mm 單芯、S$18–22 psf、15 年）",
+          "url": "https://endogrilles.com/invisible-grilles-swiss-diamond-rods"
+        },
+        {
+          "title": "Diamond Grille Systems：首頁（1,000 kg、15 年防鏽、框軌 3 年）",
+          "url": "https://www.dgs.com.sg/"
+        },
+        {
+          "title": "Diamond Grille Systems：產品（固定式單跨 ≤ 3 m、可開式）",
+          "url": "https://www.dgs.com.sg/products"
+        },
+        {
+          "title": "Legate：隱形鐵窗（線種、間距與年齡建議、軌道）",
+          "url": "https://legate.com.sg/products/invisible-grilles/"
+        },
+        {
+          "title": "morebetter.sg：2026 八大隱形鐵窗廠商（Google 評分、價格、保固）",
+          "url": "https://morebetter.sg/blog/invisible-grille-singapore"
+        },
+        {
+          "title": "FindIt.sg：2026 鐵窗廠商（Legate SETSCO > 200 kg、價格）",
+          "url": "https://findit.sg/best-window-grilles-invisible-grilles-singapore/"
+        },
+        {
+          "title": "HardwareZone：invisible grilles / diamond grilles 討論串（Endo、Legate、Invisys）",
+          "url": "https://forums.hardwarezone.com.sg/threads/invisible-grilles-diamond-grilles.6597971/"
+        },
+        {
+          "title": "weelookang：新加坡鐵窗廠商比較（2025）",
+          "url": "https://weelookang.blogspot.com/2025/04/a-comparative-analysis-of-window.html?m=1"
+        },
+        {
+          "title": "Uchify：隱形鐵窗指南（廠商、鬆弛與生鏽）",
+          "url": "https://uchify.com/guide-to-invisible-grilles/"
+        },
+        {
+          "title": "Home & Decor：19 Shelford 案（BCA：不能阻止防兒童受傷設施，2016）",
+          "url": "https://www.homeanddecor.com.sg/design/news/unbelievable-this-condo-management-chose-aesthetics-over-child-safety/"
+        },
+        {
+          "title": "Lee & Lee：19 Shelford 案（STB 命令 MCST 准裝隱形鐵窗）",
+          "url": "https://www.leenlee.com.sg/wp-content/uploads/2017/04/19-Shelford-Case-Update.pdf"
+        },
+        {
+          "title": "STB：East Palm 判決（2026，公共產業上的鐵窗框架逐案審）",
+          "url": "https://isomer-user-content.by.gov.sg/369/86a00fdf-c6e1-4ced-ae9e-7cacf2a3914c/Grounds%20of%20Decision%20-%20East%20Palm%20(redacted).pdf"
+        },
+        {
+          "title": "Ris Grandeur 住戶守則（隱形鐵窗須直向、間距 1–4 吋）",
+          "url": "https://www.risgrandeur.com.sg/houserules"
+        },
+        {
+          "title": "FixFirst：公寓隱形鐵窗 MCST 申請指南（文件、押金、時程）",
+          "url": "https://fixfirst.sg/service-blog/invisible-grille-condo-mcst-approval-guide/"
+        },
+        {
+          "title": "CSA：HDB 與公寓隱形鐵窗規定（核准設計、顏色）",
+          "url": "https://csagroup.com.sg/hdb-vs-condo-invisible-grilles-understanding-singapores-installation-rules/"
+        },
+        {
+          "title": "BCA BPM 年度分享會 2022（S/N 15：屋主加裝的隱形鐵窗不算安全護欄）",
+          "url": "https://www1.bca.gov.sg/docs/default-source/docs-corp-news-and-publications/circulars/bca_bpm_annual_sharing_session_2022---finalfe39b8755ae7413fabb6d9f1511be945.pdf"
+        },
+        {
+          "title": "BCA《Understanding the Approved Document》v3.0（H 條款：100 mm 球、可攀爬腳點）",
+          "url": "https://www1.bca.gov.sg/docs/default-source/docs-corp-regulatory/building-control/understanding-the-approved-document-v3-0.pdf"
+        },
+        {
+          "title": "MHA：新加坡住宅防火做法",
+          "url": "https://www.mha.gov.sg/media-room/newsroom/singapores-approach-towards-fire-safety-for-residential-buildings/"
+        },
+        {
+          "title": "Sakysteel：不鏽鋼鋼索結構 1×19／7×7／7×19",
+          "url": "https://www.sakysteel.com/news/stainless-steel-wire-rope-construction-guide-1x19-vs-7x7-vs-7x19"
+        },
+        {
+          "title": "GS Products：316 鋼索 2.5 mm 包尼龍至 3.5 mm（破斷 388 kg）",
+          "url": "https://gsproducts.co.uk/2-5mm-3-5mm-7x7-clear-nylon-stainless-steel-wire"
         }
       ]
     }
