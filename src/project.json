@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": {
     "name": "SKG 空間規劃",
-    "revision": "R162",
+    "revision": "R163",
     "unit": "cm",
     "date": "2026-11-03"
   },
@@ -5018,6 +5018,10 @@
     {
       "id": "C170",
       "text": "小孩房試放 Natty 床（167 × 90）：左上角靠窗、橫放、離窗 15"
+    },
+    {
+      "id": "C171",
+      "text": "重點清單：電磁爐與水槽定案、熱水器開關用 Aqara H1 20A；水槽改不鏽鋼（品牌待定）；面板標題改「重點」"
     }
   ],
   "measurement_policy": {
@@ -22146,13 +22150,25 @@
       "go": []
     },
     {
-      "text": "📌 電磁爐預留 32A 專用迴路",
+      "text": "📌 電磁爐確定 Brandt BPI2638UB：開孔 56 × 49，32A 專用迴路",
       "go": [
         {
           "point": "iso-hob",
           "label": "廚房"
         }
       ]
+    },
+    {
+      "text": "📌 水槽確定不鏽鋼下嵌（品牌待定）",
+      "go": [
+        {
+          "room": "kitchen"
+        }
+      ]
+    },
+    {
+      "text": "📌 兩台熱水器開關用 Aqara H1 20A（屋主提供）",
+      "go": []
     }
   ],
   "todos": [
@@ -22245,7 +22261,7 @@
     {
       "id": "todo-kitchen-sink",
       "room": "kitchen",
-      "text": "選下嵌式水槽：建議 BLANCO SUBLINE 500-U（SILGRANIT 53 × 46，white／soft white）",
+      "text": "選不鏽鋼下嵌水槽（品牌待定）",
       "research": "kitchen-sink",
       "status": "open",
       "kind": "reno",
@@ -22461,7 +22477,7 @@
     {
       "id": "todo-smart-heater-switch",
       "room": "smart",
-      "text": "買 Aqara H1 20A 熱水器開關 ×2（每個 S$67），跟其他開關一起接 M3，再進 Apple Home；Aqara 新加坡只賣這款熱水器開關，H2 沒有 20A 版",
+      "text": "熱水器開關用 Aqara H1 20A ×2（每個 S$67），跟其他開關一起接 M3，再進 Apple Home；Aqara 新加坡只賣這款，H2 沒有 20A 版",
       "status": "open",
       "kind": "furn",
       "priority": 2

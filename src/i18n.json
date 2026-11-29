@@ -597,7 +597,6 @@
   "清淨機 Electrolux UltimateHome 300": "Air purifier Electrolux UltimateHome 300",
   "清淨機": "Air purifier",
   "清潔劑": "Detergent",
-  "溝通重點": "Key points",
   "滿拉": "Full ext.",
   "漱口杯": "Cup",
   "烤箱移到最下加餐具抽屜；吊櫃 5 扇等寬門＋薄型排油煙機；水槽櫃加層板": "Oven to the bottom with a cutlery drawer; 5 equal wall-cabinet doors + slim hood; shelf in the sink cabinet",
@@ -1233,7 +1232,6 @@
   "客房掛桿降到 185；主浴鏡櫃加化妝燈；鋼琴加插座；喇叭腳架加防倒帶；女傭房 45° 透視圖改正方向；新增研究「隱形鐵窗」與待拍板。": "Guest rail lowered to 185; make-up lights on the master bath mirror cabinet; piano socket; anti-tip straps for speaker stands; helper 45° view handedness fixed; new invisible-grille research and decision.",
   "BLANCO SUBLINE 500-U 53 × 46，下嵌式": "BLANCO SUBLINE 500-U 53 × 46, undermount",
   "櫃 71.9 · BLANCO SUBLINE 500-U 下嵌": "Cab. 71.9 · BLANCO SUBLINE 500-U undermount",
-  "選下嵌式水槽：建議 BLANCO SUBLINE 500-U（SILGRANIT 53 × 46，white／soft white）": "Undermount sink: suggest BLANCO SUBLINE 500-U (SILGRANIT 53 × 46, white / soft white)",
   "已改下嵌式：建議 BLANCO SUBLINE 500-U。建議 BLANCO PLEON 6（white 521683）。因為盆內 54.5 × 40、深 22，Ø28 湯鍋放得進；檯上式，盆緣蓋住岩板切口；後緣整條龍頭平台自帶龍頭孔。原建議 Franke Box 54 改為備選。": "Now undermount: suggest BLANCO SUBLINE 500-U. BLANCO PLEON 6 (white 521683): bowl 54.5 × 40 × 22 takes a Ø28 pot; inset rim covers the stone cut-out; tap ledge with its own tap hole. Franke Box 54 now the alternative.",
   "裝修": "Reno",
   "家具": "Furniture",
@@ -1893,7 +1891,6 @@
   "最重要": "Most important",
   "全屋頁最上方列出最重要的待辦（置頂＋優先 1），點了直接跳到該房間": "Home tab now lists the most important open todos (pinned + priority 1) at the top; tap one to jump to its room",
   "重點清單：拆除項目都已確認、拿掉；改列給 Patrick 確認的差異（AP 網路線 ×3、主臥陽台側雙孔、弱電箱插座數）；上方三個按鈕改成互斥切換": "Key points: hacking items confirmed and removed; now lists the changes for Patrick to confirm (3 AP Cat6 runs, master balcony-side double socket, DB-box socket count); the three header buttons are now mutually exclusive toggles",
-  "📌 電磁爐預留 32A 專用迴路": "📌 Induction hob: dedicated 32A circuit",
   "玄關：原本 3 盞嵌燈拿掉；現有 skylight ×3（已裝，屋主 2026-11-25 現場確認）：3 盞頭尾相連成一排，從大門那端沿玄關走道一路到廚房盡頭，廚房側整段都有；末端離廚房隔間（走道盡頭）約 30，靠門那端離大門牆約 44；寬 30，中心離右側實牆 65、離廚房側 45": "Foyer: the 3 downlights are removed; existing skylights ×3 (installed; confirmed on site by the owner 2026-11-25): the 3 units butt end to end in one run from the main-door end along the foyer passage to the far end of the kitchen, so the whole kitchen side is lit; the far end is ≈30 from the kitchen partition (end of the passage), the door end ≈44 from the main-door wall; 30 wide, centres 65 from the solid right-hand wall, 45 from the kitchen side",
   "長度：3 盞連成一排要從門口排到廚房盡頭，每盞約 120 長 → 照 datasheet 30120W（119.4）畫，一排 358；先前照標示畫的 30 × 60 排不到廚房。型號、版本仍未確認；廚房內照明照舊（嵌燈 B ×2、吊櫃下燈帶）": "Length: for 3 butted units to run from the door to the far end of the kitchen each must be ≈120 long → drawn per datasheet 30120W (119.4), 358 for the run; the earlier 30 × 60 drawn from the marks does not reach the kitchen. Model and version still unconfirmed; kitchen lighting unchanged (downlights B ×2, under-cabinet strip)",
   "離扇心 124": "124 from fan centre",
@@ -1989,6 +1986,12 @@
   "言言的床 · Natty Bedside Bed": "Yan Yan's bed · Natty Bedside Bed",
   "167 × 90 × 68.5，床墊 160 × 79；靠左上角、長邊沿窗、離窗 15 留窗簾；可拆側護欄（虛線）": "167 × 90 × 68.5, mattress 160 × 79; top-left corner, long side along the window, 15 off the window for the curtain; removable side guard (dashed)",
   "小孩房試放 Natty 床（167 × 90）：左上角靠窗、橫放、離窗 15": "Kid room trial: Natty bed (167 × 90) in the top-left corner, along the window, 15 off it",
-  "買 Aqara H1 20A 熱水器開關 ×2（每個 S$67），跟其他開關一起接 M3，再進 Apple Home；Aqara 新加坡只賣這款熱水器開關，H2 沒有 20A 版": "Buy Aqara H1 20A water-heater switch ×2 (S$67 each); pair to the M3 with the other switches, then into Apple Home. It is the only Aqara water-heater switch sold in Singapore; H2 has no 20A version"
+  "選不鏽鋼下嵌水槽（品牌待定）": "Pick a stainless-steel undermount sink (brand TBC)",
+  "熱水器開關用 Aqara H1 20A ×2（每個 S$67），跟其他開關一起接 M3，再進 Apple Home；Aqara 新加坡只賣這款，H2 沒有 20A 版": "Water-heater switches: Aqara H1 20A ×2 (S$67 each), paired to the M3 with the other switches, then into Apple Home; the only Aqara water-heater switch sold in Singapore (no 20A H2)",
+  "📌 電磁爐確定 Brandt BPI2638UB：開孔 56 × 49，32A 專用迴路": "📌 Induction hob confirmed: Brandt BPI2638UB, cut-out 56 × 49, dedicated 32A circuit",
+  "📌 水槽確定不鏽鋼下嵌（品牌待定）": "📌 Sink confirmed: stainless-steel undermount (brand TBC)",
+  "📌 兩台熱水器開關用 Aqara H1 20A（屋主提供）": "📌 Both water-heater switches: Aqara H1 20A (owner supplies)",
+  "重點清單：電磁爐與水槽定案、熱水器開關用 Aqara H1 20A；水槽改不鏽鋼（品牌待定）；面板標題改「重點」": "Key points: hob and sink confirmed, water-heater switches Aqara H1 20A; sink now stainless steel (brand TBC); panel title now \"Key points\"",
+  "重點": "Key points"
  }
 }
