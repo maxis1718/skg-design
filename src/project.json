@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": {
     "name": "SKG 空間規劃",
-    "revision": "R168",
+    "revision": "R169",
     "unit": "cm",
     "date": "2026-11-03"
   },
@@ -834,9 +834,7 @@
       "number": "04",
       "focus": "床位待規劃 · 原衣櫃 120 × 60",
       "plan": {
-        "watch": [
-          "床離窗至少 15，留給窗簾盒"
-        ],
+        "watch": [],
         "items": [
           {
             "label": "衣櫃",
@@ -845,7 +843,7 @@
           },
           {
             "label": "床",
-            "value": "靠窗角：床頭靠主臥那面牆、離窗 15；尺寸待定"
+            "value": "167 × 90 · Natty Bedside Bed（試放）"
           },
           {
             "label": "風扇清淨機",
@@ -854,11 +852,7 @@
           }
         ],
         "clearances": [],
-        "build": [
-          "天花：不做假天花，原有燈位明裝 IKEA 白色軌道燈",
-          "窗簾盒深 15，單軌遮光簾",
-          "插座：靠窗清淨機旁雙孔 S-12、衣櫃旁單孔 S-49；窗簾下 S-35 待定"
-        ]
+        "build": []
       }
     },
     {
@@ -1062,17 +1056,9 @@
             "value": "14"
           }
         ],
-        "build": [
-          "床台牆到牆，床頭固定段 15",
-          "三片上掀蓋鉸鍊在靠牆側，緩降撐桿；手扣槽開蓋，不裝把手",
-          "床尾牆靠門側裝 IKEA 層架 ×2，板面 155／185",
-          "床側牆是掀蓋翻轉範圍，牆上不裝任何東西",
-          "床頭牆離地 100 留閱讀壁燈出線，獨立一路",
-          "窗做框內捲簾，不做窗簾盒；門下留 1.5 通風縫",
-          "冷氣外機不要正對女傭房窗",
-          "床墊木作完成後再買：寬 = 實測內寬 − 2（內寬 ≥ 109 用 SS 107 × 190），厚 ≤ 12",
-          "原吸頂燈位留一個天花出線點（開孔＋電源）給 4–5 kg 吸頂無葉風扇燈，之後再裝：鎖結構樓板；有假天花就用吊筋到樓板或內加夾板補強，不能只鎖石膏板；電源獨立一路、常開；床尾牆不做插座",
-          "開關位置與鍵數：由 Patrick 規劃；燈依下方燈光迴路分組"
+        "build": [],
+        "watch": [
+          "床墊等木作完成後量內寬再買（寬 = 內寬 − 2、厚 ≤ 12）"
         ]
       },
       "research": [
@@ -1188,9 +1174,7 @@
             "value": "30"
           }
         ],
-        "build": [
-          "浴室迴路 30 mA RCD"
-        ]
+        "build": []
       }
     },
     {
@@ -1309,6 +1293,10 @@
           {
             "label": "臉盆",
             "value": "尺寸與位置待定"
+          },
+          {
+            "label": "門",
+            "value": "laminate 實心平開門，向浴室內開"
           }
         ],
         "clearances": [
@@ -1321,10 +1309,7 @@
             "value": "15"
           }
         ],
-        "build": [
-          "門做 laminate 實心平開門，向浴室內開",
-          "浴室迴路 30 mA RCD"
-        ]
+        "build": []
       }
     },
     {
@@ -1430,7 +1415,6 @@
       "focus": "收納櫃、曬衣架與鞦韆吊點",
       "plan": {
         "watch": [
-          "端牆淨長約 105，與收納櫃同寬，零餘裕",
           "曬衣架是室內款 → 機身避開雨線"
         ],
         "items": [
@@ -1446,7 +1430,7 @@
           },
           {
             "label": "曬衣架",
-            "value": "YU HOME SMARTLUX LITE 113 × 40 · 重選中",
+            "value": "113 × 40 · 型號重選中",
             "object": "drying-rack"
           },
           {
@@ -1478,12 +1462,7 @@
             "value": "±60（15°）· 背後離牆 32"
           }
         ],
-        "build": [
-          "鞦韆吊環錨進結構樓板，每點額定 ≥ 200 kg；吊環面南北向",
-          "曬衣架鎖混凝土天花，長邊平行玻璃門",
-          "吊扇鎖樓板，葉片離地 ≥ 220",
-          "隱形鐵窗：316 鋼索 2.5 mm、直向、5 cm 間距、地到天花全高，裝在欄杆內側；曬衣架、吊扇、鞦韆吊環和燈先裝"
-        ]
+        "build": []
       },
       "research": [
         "balcony-swing",
@@ -1559,9 +1538,7 @@
         "watch": [],
         "items": [],
         "clearances": [],
-        "build": [
-          "隱形鐵窗：316 鋼索 2.5 mm、直向、5 cm 間距、地到天花全高，裝在欄杆內側"
-        ]
+        "build": []
       },
       "research": [
         "balcony-grille"
@@ -1588,7 +1565,7 @@
       "uncertainty_cm": null,
       "notes": "Length190cm annotated; depth60cm scaled. Crossed cabinet symbol, actual function/material not given.",
       "name": "走道口 190 櫃",
-      "source_note": "正中最上格放 Wi-Fi AP-01（UniFi U7 Lite，直立鎖在背板），PoE 由弱電箱一條 Cat6 供電，格內只留網路孔\n門片木作／laminate，不用金屬、鏡面、鋁箔背板；留通風縫",
+      "source_note": "正中最上格放 Wi-Fi AP-01（U7 Lite）\n門片不用金屬、鏡面",
       "dimensions": {
         "w": {
           "cm": 190,
@@ -2625,7 +2602,7 @@
         "model": "Box BXX 210-54"
       },
       "status": "scaled-symbol",
-      "source_note": "Franke Box BXX 210-54 不鏽鋼單槽 · 下嵌 · 2026-11-29 已買 S$486\n盆 54 × 41 × 深 20 · 外框 58 × 45 · Franke 最小櫃 60（水槽櫃 71.9，內淨 68.3，外框兩側各 5.15）\nFastfix 固定件；無龍頭孔，龍頭在盆後另開檯面孔\n3½\" 排水，手動排水組＋存水彎隨附 · 預拉絲 N4"
+      "source_note": "Franke Box BXX 210-54 不鏽鋼單槽 · 下嵌 · 已買\n盆 54 × 41 × 深 20 · 外框 58 × 45"
     },
     {
       "id": "kitchen-oven",
@@ -2686,7 +2663,7 @@
         "brand": "LG",
         "model": "CI5Z2420BN"
       },
-      "source_note": "LG CI5Z2420BN · 59 × 52 × 5.6 · 開孔 56 × 48\n3 口：左前 15 cm（1.4→2.0 kW）、左後 21 cm（2.3→3.3 kW）、右中 28 cm 雙圈（2.8→3.7 kW）；總 7.4 kW\n32A 專用迴路（32A 斷路器、6 mm² 線）＋32A 雙極隔離開關 S-42，直接接線",
+      "source_note": "LG CI5Z2420BN · 59 × 52 · 開孔 56 × 48\n3 口：左前 15、左後 21、右中 28 雙圈；總 7.4 kW · 32A",
       "status": "scaled-symbol"
     },
     {
@@ -2981,7 +2958,7 @@
         "brand": null,
         "model": null
       },
-      "source_note": "・IKEA MALM 高床架＋2 收納箱\n・床墊 Queen 150 × 200，外框 209 × 166",
+      "source_note": "床架 154 × 194（淘寶）· 床墊 Tempur Queen 150 × 190",
       "status": "user-design",
       "onlyGuest": [
         "guest-a"
@@ -3635,7 +3612,7 @@
         "brand": null,
         "model": null
       },
-      "source_note": "・IKEA MALM 高床架＋2 收納箱\n・床墊 Queen 150 × 200，外框 209 × 166",
+      "source_note": "床架 154 × 194（淘寶）· 床墊 Tempur Queen 150 × 190",
       "status": "user-design",
       "onlyGuest": [
         "guest-b"
@@ -3813,7 +3790,7 @@
       "status": "user-design",
       "uncertainty_cm": null,
       "notes": "KEF LS50 Wireless II primary (right channel = KEF default) on a KEF S2 Floor Stand. Centre 286.3 cm from the glass (TV axis 160 + 126.3, mirror of the left stand), base 275-297.6 = 5 clear of the console south end (270); rear 8 cm from the feature-wall face (stand base ends 27.4 before the wall end at 325) (R89, see the left stand), front 5.9 behind the console front, stand square to the wall. Inputs: HDMI eARC from the TV (HDMI 2), Wi-Fi (Home network; the console switch has no free port), inter-speaker cable to the left speaker in the Ø32 conduit, RCA sub out to the KC62. Power S-18.",
-      "source_note": "背離牆 8；KEF Connect 離牆距離選 < 10 cm"
+      "source_note": "背離牆 8"
     },
     {
       "id": "kef-sub",
@@ -3848,7 +3825,7 @@
       "status": "user-design",
       "uncertainty_cm": null,
       "notes": "KEF KC62 246 H x 256 W x 248 D mm (with feet and rear panel), 14 kg, 11-200 Hz ±3 dB, side-firing force-cancelling pair. On the floor, back 6 cm from the feature-wall face (R89: moved 4 toward the wall; KC62 is sealed and side-firing - KEF only asks for >= 77 mm between each driver and a wall, the back needs room just for the IEC and RCA plugs; rear EQ preset Wall), 306.3-331.9 cm from the glass, 8.7 from the primary stand base; 92.9 to the entry-passage corner, 87.4 to the purifier in the piano alcove; the side driver facing the right stand base is 8.7 from it (KEF: >= 7.7). Wired RCA from the LS50 Wireless II sub out (≈1 m, no KW1 needed). Placement EQ: Wall (or Apartment if neighbours complain). Power S-18 (double shared with the right speaker); R108: the feature wall ends 325 from the glass (entrance ceiling step), so the last 6.9 of the KC62 sits in front of the plain wall, 11 behind its back there (position unchanged; KEF needs no rear clearance).",
-      "source_note": "背離牆 6，背板 EQ 設 Wall；RCA 接主喇叭 Sub Out"
+      "source_note": "背離牆 6"
     },
     {
       "id": "living-curtain",
@@ -5050,6 +5027,10 @@
     {
       "id": "C176",
       "text": "laminate 與油漆定案：衣櫃 EDL Itaca Kin ELS 8120D、廚房櫃外 Ultra Matt Cashmere ES1-7011 UM／內 MIDORI 1600 Light Grey、鏡櫃內 MIDORI 8118 Roman Woven、全屋 Nippon Wall Arte NP N 1865 P；點櫃子或房間看色號，🖼 看樣板照片"
+    },
+    {
+      "id": "C177",
+      "text": "重點與全站減法：刪掉已過的日期、施工細節與待確認問題（交給 Patrick），只留屋主要決定、Patrick 會問的事；電磁爐、水槽可點進型錄"
     }
   ],
   "measurement_policy": {
@@ -5088,7 +5069,7 @@
                 "status": "design"
               }
             },
-            "source_note": "Franke Box BXX 210-54 不鏽鋼單槽 · 下嵌 · 2026-11-29 已買 S$486\n盆 54 × 41 × 深 20 · 外框 58 × 45 · Franke 最小櫃 60（水槽櫃 71.9，內淨 68.3，外框兩側各 5.15）\nFastfix 固定件；無龍頭孔，龍頭在盆後另開檯面孔\n3½\" 排水，手動排水組＋存水彎隨附 · 預拉絲 N4"
+            "source_note": "Franke Box BXX 210-54 不鏽鋼單槽 · 下嵌 · 已買\n盆 54 × 41 × 深 20 · 外框 58 × 45"
           },
           "kitchen-hob": {
             "bounds_pt": [
@@ -5107,7 +5088,7 @@
                 "status": "design"
               }
             },
-            "source_note": "LG CI5Z2420BN · 59 × 52 × 5.6 · 開孔 56 × 48\n3 口：左前 15 cm（1.4→2.0 kW）、左後 21 cm（2.3→3.3 kW）、右中 28 cm 雙圈（2.8→3.7 kW）；總 7.4 kW\n32A 專用迴路（32A 斷路器、6 mm² 線）＋32A 雙極隔離開關 S-42，直接接線"
+            "source_note": "LG CI5Z2420BN · 59 × 52 · 開孔 56 × 48\n3 口：左前 15、左後 21、右中 28 雙圈；總 7.4 kW · 32A"
           },
           "appliance-tower": {
             "bounds_pt": [
@@ -5132,7 +5113,7 @@
             },
             {
               "label": "爐具",
-              "value": "59 × 52 · LG CI5Z2420BN · 3 口",
+              "value": "59 × 52 · LG CI5Z2420BN · 3 口 · 32A",
               "object": "kitchen-hob"
             },
             {
@@ -5152,7 +5133,7 @@
             },
             {
               "label": "水槽",
-              "value": "櫃 71.9 · Franke Box BXX 210-54 下嵌",
+              "value": "櫃 71.9 · Franke Box BXX 210-54 不鏽鋼下嵌 · 已買",
               "object": "kitchen-sink"
             },
             {
@@ -5182,23 +5163,7 @@
               "value": "103.05"
             }
           ],
-          "build": [
-            "下櫃門端起：收邊 5 · 拉籃 20 · 爐下 80 · 拉籃 20 · 洗碗機 63.6 · 水槽 71.9 · 電器櫃 60",
-            "吊櫃門 55 × 2＋41.25 × 2，側開，CLIP top BLUMOTION",
-            "電器櫃上櫃單門，鉸鏈在右",
-            "吊櫃與電器櫃上櫃 165–237＋收邊 3（假天花暫以 240 計）",
-            "岩板 12 mm，前緣斜接成 3 厚，底 87",
-            "爐具 LG CI5Z2420BN 7.4 kW：32A 專用迴路（32A 斷路器、6 mm² 線）＋32A 雙極隔離開關 S-42（爐左側後牆 @110），直接接線；岩板開孔 56 × 48（容差 +0.2）、離門端 37、置中於爐下櫃 80，四角 R 角；開孔四周到牆 ≥ 5（手冊）",
-            "爐下餐具抽屜：爐體底在檯面下 6.1（官方開孔高），抽屜箱頂離爐底 ≥ 2、上方加隔熱板（LG 手冊）",
-            "洗碗機插座與進水角閥設在旁邊水槽櫃內，不放機身後",
-            "水槽 Franke Box BXX 210-54 下嵌在岩板下：Franke Fastfix 固定件鎖在岩板底面，盆緣打中性矽利康；石材廠照 Franke 原廠樣板開下嵌孔（盆內 54 × 41），盆後置中另鑽龍頭孔（中心離牆 4）",
-            "水槽櫃 71.9 內淨 68.3 ≥ Franke 最小櫃 60 ✓（外框 58，兩側各 5.15）；盆置中，中心離門端 224.55；3½\" 手動排水組＋存水彎隨附，洗碗機排水接存水彎",
-            "排油煙機薄型 90，底 160，置中於爐上",
-            "電器櫃拉出板 Blum MOVENTO 全拉、耐熱面材，每層後方 13A 單孔（S-38／39／40）",
-            "Dry kitchen 主機櫃另拉給排水；玻璃隔間到天花",
-            "洗衣機、冰箱上櫃底 190.5、深 70",
-            "廚房天花 240 洗烘塔與女傭房牆角落（離女傭房牆 25、離上櫃門 43，在櫃門開門範圍外）：P-08 13A＋Apple 20W USB-C 變壓器（CAM-04 G350，走 Wi-Fi）"
-          ]
+          "build": []
         }
       }
     ],
@@ -5281,10 +5246,7 @@
         },
         "plan": {
           "watch": [
-            "陽台側 55–60 做不到：房深 275 − 床寬 200 = 75，床每往衣櫃移 1，床尾角到右衣櫃角（去主浴的唯一路）就少約 1；取 30／45，保住去主浴 46",
-            "陽台門只能從床尾進，可用玻璃約 35 → 側身進出",
-            "陽台側 30（窗簾 15＋15）只夠插充電、整床；下床走衣櫃側 45 或床尾",
-            "插座離地 70 以床墊頂約 55 估；量完床墊高度再定（床墊頂＋15）"
+            "陽台門只能從床尾進，可用玻璃約 35 → 側身進出"
           ],
           "items": [
             {
@@ -5326,16 +5288,9 @@
             }
           ],
           "build": [
-            "天花：睡眠區不做假天花，原有燈位明裝 IKEA 白色軌道燈；入口凹位接走廊假天花 260",
             "牆面貼壁布，不上漆",
-            "兩衣櫃到頂 272",
-            "層板底 24 V LED＋PIR 感應，櫃後留低位插座",
-            "靠浴室那扇門內貼全身鏡",
-            "陽台門窗簾盒深 15，單軌遮光簾",
-            "AP-03 吸頂在主臥門開門扇範圍正上方的假天花（U7 Lite；離門牆 38、離兩側牆 ≥ 48），Cat6 AP3 從弱電箱經走廊假天花穿門頂牆，不走明線",
-            "床頭插座照方案 A：床頭牆兩側各一個 13A 雙孔，在床寬外、不被床擋；S-03 靠陽台（離陽台牆 22.5，窗簾 15 與床緣之間）、S-04 靠衣櫃（離床緣 21），離地 70（床墊頂＋15，量床墊後再定）",
-            "開關位置與鍵數：由 Patrick 規劃；燈依下方燈光迴路分組",
-            "現場（11/25）：床頭兩側雙孔已留；床尾（進門右邊）另有雙孔 S-47＋網路孔 D-04；AP3 Cat6 已留在門中間"
+            "衣櫃層板底 LED＋人體感應",
+            "靠浴室那扇衣櫃門內貼全身鏡"
           ]
         }
       },
@@ -5345,8 +5300,7 @@
         "layout": "master-b",
         "plan": {
           "watch": [
-            "陽台門只能從床尾進，可用玻璃約 35 → 側身進出",
-            "床頭板高 ≤ 90：兩側插座都在床頭板上方 100"
+            "陽台門只能從床尾進，可用玻璃約 35 → 側身進出"
           ],
           "items": [
             {
@@ -5381,16 +5335,9 @@
             }
           ],
           "build": [
-            "天花：睡眠區不做假天花，原有燈位明裝 IKEA 白色軌道燈；入口凹位接走廊假天花 260",
             "牆面貼壁布，不上漆",
-            "兩衣櫃到頂 272",
-            "層板底 24 V LED＋PIR 感應，櫃後留低位插座",
-            "靠浴室那扇門內貼全身鏡",
-            "陽台門窗簾盒深 15，單軌遮光簾",
-            "AP-03 吸頂在主臥門開門扇範圍正上方的假天花（U7 Lite；離門牆 38、離兩側牆 ≥ 48），Cat6 AP3 從弱電箱經走廊假天花穿門頂牆，不走明線",
-            "插座照方案 A 施工；改定方案 B 才用本方案的 S-03 單孔／S-04 雙孔（床頭板上方 100）",
-            "開關位置與鍵數：由 Patrick 規劃；燈依下方燈光迴路分組",
-            "現場（11/25）：床頭兩側雙孔已留；床尾（進門右邊）另有雙孔 S-47＋網路孔 D-04；AP3 Cat6 已留在門中間"
+            "衣櫃層板底 LED＋人體感應",
+            "靠浴室那扇衣櫃門內貼全身鏡"
           ]
         }
       }
@@ -5578,26 +5525,7 @@
               "value": "10"
             }
           ],
-          "build": [
-            "電視線（牆內）：電視電源線＋HDMI 從電視背後下到電視櫃內後方；喇叭線在牆內連兩個喇叭腳架",
-            "電視牆：離陽台玻璃 0–325，到玄關天花降低處止；木作底板厚 5＋淡灰壁紙到天花，壁掛處補強",
-            "喇叭腳架各用防倒帶固定到電視牆，木作底板在腳架後離地 50–75 加夾板",
-            "電視櫃底部內縮，裝暖光燈條（電視櫃底燈，獨立一路）",
-            "中格抽屜做短，後方走線；插座裝在櫃面隱藏式蓋板 60 × 10 正下方（對準電視）；隔板後方留過線口通到左格",
-            "天花：整片假天花 260（窗簾盒雙軌、嵌燈、電視牆洗牆燈槽）；吊扇在餐桌與沙發之間，吊桿穿過假天花鎖樓板補強點；玄關、鋼琴上方 ≈ 240",
-            "餐廳 4 顆嵌燈：照圖一起往餐廳牆移 10（兩排間距 94 不變）；牆邊 2 顆離牆 27、可調角度往牆偏 10–15°；餐桌上 2 顆離吊扇吊點 133.5、沿桌長離桌中心各 37.5；任何燈孔離吊扇吊點都要 ≥ 101",
-            "電視牆雙頭洗牆燈（天花 260）：離電視牆面 60、對準電視中線（離玻璃 160）；開孔依實品（雙頭約 160 × 85），驅動放開孔旁假天花內、可從開孔取出；電視牆洗牆燈獨立一路切換火線到燈位，不接調光器；裝好後兩頭各往外 40°、俯 55°，光斑下緣在螢幕上緣以上",
-            "鋼琴：天花 240 只開 1 個嵌燈孔，在鋼琴正中（離背牆約 31），7 W；接客廳燈迴路",
-            "左側風扇：Noctua NF-A14 5V PWM（USB），左格插座含一個 USB",
-            "插座：電視櫃中格蓋板下、左格各 13A 雙孔 × 2（左格其一帶 USB）；右喇叭與重低音共用一個 13A 雙孔",
-            "網路：電視櫃 D-01 用電視牆原有網路孔（標 TV）；左格 PS5 下方托盤後半放 5 口交換器＋Hub M3，短跳線接電視、PS5 Pro、Hub M3、Apple TV，托盤前半空著；交換器與 M3 變壓器插 S-22",
-            "走道口 190 櫃（Wi-Fi AP-01）：正中最上格淨寬、淨高 ≥ 20，U7 Lite 用附的 Lite Mount 直立鎖在背板、盤面朝客廳；Cat6 AP1 從弱電箱經假天花進櫃頂，格內只留網路孔、不用插座；門片只用木作／laminate，不用金屬、鏡面、鋁箔背板；頂板或背板留 ≥ 2 通風縫",
-            "攝影機 P-01／03／08：天花 13A 插座給 Apple 20W 變壓器；攝影機走 Wi-Fi，不拉 Cat6",
-            "弱電箱（大門左側 DB 凹位）：現場已有 4 個插座（S-46）、隔板、排風扇，ONT 已在箱內；UCG Ultra、TL-SG1005P 與 ONT 平放層板、不疊放，不放進配電盤本體；不用另做百葉或通風縫",
-            "新拉 Cat6 只有三條：從弱電箱經假天花各自拉到 AP1（190 櫃）、AP2（走廊）、AP3（主臥門內），PoE、不串接、不走明線（AP3 主臥那條已留好），兩端貼標籤 AP1／AP2／AP3，接 TL-SG1005P PoE 埠 1–3",
-            "原有網路孔：電視牆 D-01、客房 D-02、書房 D-03 發展商已預埋到弱電箱配線架（FORTEQ D1–D13＋SP），不用新拉、圖上不畫；D1 貼 TV、study room 那格在 D11／D12、客房那格測線找，跳線接 UCG Ultra LAN 2–4，通線測試",
-            "開關位置與鍵數：由 Patrick 規劃；燈依下方燈光迴路分組"
-          ]
+          "build": []
         }
       }
     ]
@@ -5657,18 +5585,12 @@
         }
       ],
       "hardware": [
-        "拉出板：Blum MOVENTO 全拉 40 kg＋層板鎖；耐熱面材，4 cm 擋邊。",
-        "上櫃門：CLIP top BLUMOTION 緩衝鉸鍊 ×2。",
-        "每層後牆右上角一個 13A 單孔（S-38 電鍋層離地 88、S-39 電子鍋層 123、S-40 微波爐層 158），線留 ≥ 60；建議獨立迴路"
+        "拉出板：Blum MOVENTO 全拉 40 kg，耐熱面材",
+        "上櫃門：CLIP top BLUMOTION 緩衝鉸鍊",
+        "每層後方一個 13A 單孔"
       ],
       "rationale": [
-        "外寬 60（側板 2.5，內淨 55），層板 1.8。"
-      ],
-      "open_questions": [
-        "假天花高度、檢修口位置",
-        "現有微波爐的尺寸與散熱要求",
-        "大同電鍋 15 人份的深度",
-        "櫃深 65 是否和下櫃門面齊平"
+        "外寬 60，內淨 55"
       ],
       "sources": [
         "https://ea.blum.com/en/number-of-hinges/",
@@ -6152,17 +6074,13 @@
         }
       ],
       "hardware": [
-        "內抽 Blum MOVENTO 760H5000S（NL 500、40 kg、BLUMOTION S）；褲架 Hettich 9162284 ×3（9 勾、15 kg、全拉、Silent System）",
-        "門鉸 CLIP top BLUMOTION 110° 每扇 6 支＋門片矯正器；兩側牆 2.5 墊條，內抽與褲架避開鉸鍊。",
-        "全身鏡 5 mm 安全鏡 34.4 × 162（78–240）在靠浴室扇；LED 約 8 W"
+        "內抽 Blum MOVENTO（BLUMOTION）；褲架 Hettich 9162284 ×3",
+        "門鉸 CLIP top BLUMOTION 110°",
+        "靠浴室扇內貼全身鏡"
       ],
       "rationale": [
         "掛桿 195：太太伸手約 199",
         "褲勾 63.4、底板 9.8：褲長約 104 以內對摺可掛；更長的掛右櫃（淨高 117.2）"
-      ],
-      "open_questions": [
-        "天花淨高 280 或 275",
-        "Hettich 9162284 勾長"
       ],
       "sources": [
         "Vertical grip reach / stature percentiles: https://personal.cityu.edu.hk/meachan/Online%20Anthropometry/Chapter2/Ch2-34_36.htm , https://personal.cityu.edu.hk/meachan/Online%20Anthropometry/Chapter2/Ch2-1.htm",
@@ -6761,15 +6679,12 @@
         }
       ],
       "hardware": [
-        "抽屜 Blum LEGRABOX 全拉緩衝 NL 500；門鉸 CLIP top 110°，每扇 5 支。",
-        "全身鏡 5 mm 安全鏡 34.4 × 162（高 78–240），貼靠浴室扇內側。",
-        "LED 約 8 W、CRI ≥ 90；櫃後留低位插座"
+        "抽屜 Blum LEGRABOX 全拉緩衝；門鉸 CLIP top 110°",
+        "靠浴室扇內貼全身鏡",
+        "LED 感應燈；櫃後留低位插座"
       ],
       "rationale": [
         "掛桿 195：太太伸手約 199"
-      ],
-      "open_questions": [
-        "天花淨高 280 或 275"
       ],
       "sources": [
         "Vertical grip reach / stature percentiles: https://personal.cityu.edu.hk/meachan/Online%20Anthropometry/Chapter2/Ch2-34_36.htm , https://personal.cityu.edu.hk/meachan/Online%20Anthropometry/Chapter2/Ch2-1.htm",
@@ -8040,16 +7955,7 @@
         }
       ],
       "hardware": [
-        "3 層窄拉籃（如 Häfele 545.61.233）或木作框＋MOVENTO。",
-        "烤箱需強制散熱，櫃底後留風口；插座在右拉籃後方，離地 ≥45。",
-        "排油煙機機身占 55 ×2 吊櫃內下段約 25，不可放物。",
-        "爐具 32A 雙極隔離開關 S-42：爐左側（門端）後牆，離地 110，離爐緣 13.2；不必伸手越過爐面。"
-      ],
-      "open_questions": [
-        "現有烤箱的嵌入尺寸",
-        "烤箱電源位置",
-        "排油煙機排風方式與面板間隙",
-        "岩板開孔補強"
+        "兩側 3 層窄拉籃（如 Häfele 545.61.233）或木作框＋MOVENTO"
       ]
     },
     "spice-pullout": {
@@ -8557,16 +8463,12 @@
         }
       ],
       "hardware": [
-        "鏡門 4 mm 銀鏡＋18 mm 防潮板；Blum CLIP top 110° 每扇 3 支，70 門 4 支，下緣手扣。",
-        "入口端那扇加開角限位，開到 90° 停，不撞牆。",
-        "燈帶、除霧片、化妝燈電源由 LEW 配"
+        "鏡門 4 mm 銀鏡；Blum CLIP top 110°，下緣手扣",
+        "入口端那扇開到 90° 停，不撞牆"
       ],
       "rationale": [
         "兩端門寬吸收現場差值",
         "Dyson 官方 stand 深 27.5 放不下，所以櫃內吊掛；用後放涼再收"
-      ],
-      "open_questions": [
-        "吹風機型號"
       ],
       "sources": [
         "Dyson Supersonic tech spec: https://www.dyson.com/content/dam/dyson/for-business/business-refresh/docs/us/hair-care/supersonic-tech-spec-us.pdf",
@@ -8877,16 +8779,11 @@
         }
       ],
       "hardware": [
-        "鏡門 4 mm 銀鏡＋18 mm 防潮板；Blum CLIP top 110° 每扇 3 支，下緣手扣。",
-        "馬桶端那扇加開角限位，開到 90° 停，不撞牆。",
-        "燈帶、除霧片電源由 LEW 配"
+        "鏡門 4 mm 銀鏡；Blum CLIP top 110°，下緣手扣",
+        "馬桶端那扇開到 90° 停，不撞牆"
       ],
       "rationale": [
         "全部左鉸鏈：相鄰門可同時全開，牆垛端是開口邊"
-      ],
-      "open_questions": [
-        "檯面與矮台高度",
-        "浴室天花與檢修口"
       ],
       "sources": [
         "Geberit Duofix frame heights: https://catalog.international.geberit.com/en-ZA/systems/CH2_100901/products"
@@ -9192,15 +9089,10 @@
         }
       ],
       "hardware": [
-        "原廠白色面板、無把手；洗程結束自動開門 10 cm 乾燥。",
-        "管線經右側板進水槽櫃；插座在水槽櫃背板上段，離地 ≥45。",
-        "水槽櫃層板用防水板材，前緣加擋條。"
+        "原廠白色面板、無把手；洗完自動開門 10 cm 乾燥"
       ],
       "rationale": [
         "走道 110，開門後仍可通行"
-      ],
-      "open_questions": [
-        "SG 型號手冊：嵌入、管線、排水高度"
       ],
       "sources": [
         "https://www.samsung.com/sg/dishwashers/freestanding/dw7700-dw60cb750fapsp-bespoke-dishwasher-14-place-settings-silver-dw60cb750fapsp/"
@@ -11261,7 +11153,7 @@
               "label": "夾具每側約 2 · 虛線 = 下嵌外框（在檯面下）· 50／60 外框以盆內 + 4 估"
             }
           ],
-          "verdict": "已定 Franke Box BXX 210-54（2026-11-29 已買）：盆 54 × 41 × 深 20、外框 58 × 45，置中於 71.9 水槽櫃，外框兩側各 5.15；備菜 103.05，Ø28 湯鍋連耳 38 放進去旁邊還有 16 可沖。",
+          "verdict": "Franke Box BXX 210-54（已買）：盆 54 × 41 × 深 20、外框 58 × 45，置中於 71.9 水槽櫃；Ø28 湯鍋連耳 38 放進去旁邊還有 16。",
           "spec": [
             {
               "zone": "已定 54",
@@ -11326,13 +11218,6 @@
           "note": "Samsung Bespoke DW60CB750FAPSP，白色原廠面板。"
         }
       ],
-      "hardware": [
-        "Franke Fastfix 固定件鎖岩板底面，盆緣打中性矽利康。",
-        "3½\" 排水：手動排水組＋存水彎隨附。",
-        "管線經洗碗機右側板進水槽櫃；插座在水槽櫃背板上段，離地 ≥45。",
-        "水槽櫃層板用防水板材，前緣加擋條。"
-      ],
-      "open_questions": [],
       "sources": [
         "https://shop.franke.sg/products/franke-box-kitchen-sink-stainless-steel-single-bowl-bwx-210-54",
         "https://www.franke.com/sg/en/home-solutions/products/maris/product-detail-page.html/127.0677.190.html"
@@ -11392,15 +11277,10 @@
         }
       ],
       "hardware": [
-        "吊櫃門：CLIP top BLUMOTION 緩衝鉸鍊每扇 2 支；雙面貼皮防翹。"
+        "吊櫃門：CLIP top BLUMOTION 緩衝鉸鍊"
       ],
       "rationale": [
         "手扣槽不用 TIP-ON／SERVO：不誤觸、不需電；槽內要順手擦。"
-      ],
-      "open_questions": [
-        "假天花高度、檢修口位置",
-        "外窗的窗台高度",
-        "岩板品牌色號"
       ],
       "sources": [
         "https://ea.blum.com/en/number-of-hinges/",
@@ -12433,18 +12313,10 @@
         }
       ],
       "hardware": [
-        "抽屜 LEGRABOX＋BLUMOTION；面板 14／21／42 用 N／K／F 側板。",
-        "Wells 需進水＋排水，另拉到主機櫃。",
-        "櫃內 2×13A：Wells 專用（2800 W）＋咖啡機；建議獨立迴路。"
+        "抽屜 Blum LEGRABOX＋BLUMOTION"
       ],
       "rationale": [
         "咖啡、接水、放鍋都在主機櫃上方，水不滴到抽屜。"
-      ],
-      "open_questions": [
-        "淨水器出水口實際高度與安裝圖",
-        "Dry kitchen 給水、排水接點",
-        "玻璃隔間分格與框料",
-        "咖啡機實購型號"
       ],
       "focus": [
         "dry-filler",
@@ -12459,7 +12331,6 @@
       "title": "客房衣櫃 · 格局 B 方案 A",
       "status": "design-proposal",
       "ceiling_cm": 280,
-      "ceiling_note": "天花暫以 280 計，待現場確認。",
       "states": [
         {
           "id": "closed",
@@ -12697,22 +12568,9 @@
         }
       ],
       "hardware": [
-        "Blum LEGRABOX NL 350 全拉緩衝；CLIP top 110° 鉸鏈每扇 ×5。",
-        "全身鏡 5 mm 安全鏡 24.4 × 162，高 78–240。",
-        "LED CRI ≥ 90；櫃後預留低位插座。"
-      ],
-      "rationale": [
-        "各高度同主臥右櫃",
-        "內寬 66.4 放不下 69 寬收納箱，低層改 SKUBB 44。",
-        "到床只有 49：NL 500 全拉 50 會撞床，改 NL 350。",
-        "門底 76 高於床面，開門不受床影響"
-      ],
-      "open_questions": [
-        "天花淨高 280 或 275",
-        "客人掛桿高度，可降至 185",
-        "床架高度",
-        "門片色號",
-        "全身鏡放哪一扇"
+        "Blum LEGRABOX 全拉緩衝；CLIP top 110°",
+        "全身鏡在門內",
+        "LED 感應燈；櫃後留低位插座"
       ],
       "sources": [
         "IKEA SKUBB 31x55x33: https://www.ikea.com/sg/en/p/skubb-box-white-40290371",
@@ -13077,16 +12935,12 @@
         }
       ],
       "hardware": [
-        "Blum LEGRABOX pure K NL 450 全拉緩衝 ×4；CLIP top 110° 鉸鏈每扇 ×5＋開角限位。",
-        "全身鏡 5 mm 安全鏡 24.4 × 148，高 92–240。",
-        "LED CRI ≥ 90；櫃後預留低位插座。"
+        "Blum LEGRABOX pure 全拉緩衝 ×4；CLIP top 110°＋開角限位",
+        "全身鏡在門內",
+        "LED 感應燈；櫃後留低位插座"
       ],
       "rationale": [
-        "四抽 20.5 而非三抽加高：摺疊衣物平放一層看得到，多一格分類，單抽不重；K 高面板最小 19。",
-        "到床 71：NL 500 全拉 50 只剩 21，用 NL 450 留 26。"
-      ],
-      "open_questions": [
-        "天花淨高 280 或 275"
+        "四抽 20.5 而非三抽加高：摺疊衣物平放一層看得到，多一格分類，單抽不重；K 高面板最小 19。"
       ],
       "sources": [
         "IKEA SKUBB 31x55x33: https://www.ikea.com/sg/en/p/skubb-box-white-40290371",
@@ -13204,7 +13058,6 @@
       "wall": true,
       "status": "design-proposal",
       "ceiling_cm": 280,
-      "ceiling_note": "天花暫以 280 計，待現場確認。",
       "states": [
         {
           "id": "closed",
@@ -13217,7 +13070,6 @@
       ],
       "hardware": [],
       "rationale": [],
-      "open_questions": [],
       "sources": [],
       "title": "格局 B 客房方案 A · 牆面",
       "units": {
@@ -13485,7 +13337,6 @@
       "wall": true,
       "status": "design-proposal",
       "ceiling_cm": 280,
-      "ceiling_note": "天花暫以 280 計，待現場確認。",
       "states": [
         {
           "id": "closed",
@@ -13498,7 +13349,6 @@
       ],
       "hardware": [],
       "rationale": [],
-      "open_questions": [],
       "sources": [],
       "title": "格局 B 客房方案 B · 牆面",
       "units": {
@@ -14221,7 +14071,6 @@
       ],
       "hardware": [],
       "rationale": [],
-      "open_questions": [],
       "sources": [],
       "title": "客房 · 牆面",
       "units": {
@@ -14575,18 +14424,13 @@
         }
       ],
       "hardware": [
-        "每片 2 支緩降氣壓撐桿，任意角度停，不會落下夾手；力道依蓋重配，約 7 kg／片。",
-        "每片靠牆側 3 個鉸鏈或 1 支長鉸鏈；蓋下加橫肋，跪坐不下陷。"
+        "每片 2 支緩降氣壓撐桿，任意角度停、不夾手"
       ],
       "rationale": [
         "日常用品放床尾牆的開放層架，一伸手就拿到；床底三格只放少用的（登機箱、換季被、收納箱）。",
         "床頭維持在離門遠的一端：離門洞 80（另一端只有 45），看不到床頭；窗在床尾；S-13 不用動。",
         "三片上掀：每片獨立開，三折床墊只折一段。",
-        "不做整片掀床：107 × 190 連床墊太重，撐桿力大且開起來擋窗。",
-        "床頭固定段 15 吸收 205 − 190。"
-      ],
-      "open_questions": [
-        "窗台高度"
+        "不做整片掀床：107 × 190 連床墊太重，撐桿力大且開起來擋窗。"
       ],
       "views": [
         {
@@ -16560,19 +16404,14 @@
         }
       ],
       "hardware": [
-        "層板粒：金屬圓柱 Ø5 ×4（鍍鎳），孔深約 1.2，32 mm 系統排鑽。",
-        "洗衣機插座＋進水龍頭：背牆約 178，層板上方，伸手可關水、拔插頭。",
-        "冰箱插座：背牆約 200，在上櫃內。",
-        "上櫃門：CLIP top BLUMOTION 緩衝鉸鍊每扇 2 支。"
+        "層板高度可調，換洗衣機不必改櫃",
+        "洗衣機插座＋進水龍頭在層板上方，伸手可關水、拔插頭",
+        "上櫃門：CLIP top BLUMOTION 緩衝鉸鍊"
       ],
       "rationale": [
         "換洗衣機時移動層板粒即可調高低，不必改櫃。"
       ],
       "risks": [],
-      "open_questions": [
-        "假天花高度 240",
-        "上櫃深 70 是否改淺"
-      ],
       "sources": [
         "https://www.hitachi-homeappliances.com.hk/filemanager/common/UM/Multi_Door/(WEB)Instruction%20manual_R-HW620RH_R-HW540RH_A.pdf",
         "https://www.lg.com/sg/appliances/installation-guide/washing-machine/"
@@ -17561,12 +17400,7 @@
       "rationale": [
         "天花 240：站在床上頭頂約 213、舉手約 260，整片天花都摸得到 → 只用全包覆、厚 ≤ 13 的吸頂無葉風扇燈：機身底 227，頭頂淨空 14。",
         "一個天花點同時給風和光：床尾牆不掛壁扇、不裝插座，只留層架。",
-        "風扇燈電源常開，風速與燈用遙控；牆上一關，風扇也停。",
-        "層板 155／185：床尾蓋翻到 75° 最高約 131，托架底 135.5 不撞；坐在床尾頭頂約 133，到板底 20。"
-      ],
-      "open_questions": [
-        "窗台高度與窗扇開法",
-        "有無假天花"
+        "風扇燈電源常開，風速與燈用遙控；牆上一關，風扇也停。"
       ],
       "sources": [
         "https://www.ikea.com/sg/en/p/burhult-sibbhult-wall-shelf-white-white-s69325964"
@@ -20177,9 +20011,6 @@
       ],
       "hardware": [],
       "rationale": [],
-      "open_questions": [
-        "電視電源線能不能拔下"
-      ],
       "risks": [
         "日後若換 LG G6 77 吋，220 的櫃子只比電視寬一點，比例略窄"
       ]
@@ -20234,16 +20065,6 @@
           "h": "折門／外開",
           "note": "折門縫多、不隔音，這裡平開已放得下；向走廊開會擋住 110 走廊和對面小孩房門。"
         }
-      ],
-      "rationale": [
-        "圖面量：門洞牆到牆 100、牆厚 10；門洞一側到牆角 145，另一側到側牆只有 5；書桌在對面牆、離門牆 95；走廊 110；走廊牆往衛浴 2 門框 85、往主臥門只有 35，拉門不能往那邊滑。",
-        "現況（交屋照片）：明裝拉門裝在房內；從房內面向門洞，門片往左滑、停在 145 牆上（往牆角那側），門楣盒頂到門上方的冷氣箱。",
-        "平開門鉸鏈放側牆那邊：開門貼側牆空牆，門旁 145 牆不被擋；鉸鏈放另一側會擋住 145 牆。"
-      ],
-      "open_questions": [
-        "現有拉門門片寬（估 105）",
-        "冷氣箱底離地高度（平開門框頂要在它下方）",
-        "門牆是混凝土還是輕隔間（D 才需要）"
       ],
       "views": [
         {
@@ -22675,12 +22496,7 @@
                 "value": "4"
               }
             ],
-            "build": [
-              "天花：不做假天花，原有燈位明裝 IKEA 白色軌道燈",
-              "門：現有明裝拉門裝在房內，開門時停在門旁 145 牆上；做法待拍板（見方案）",
-              "窗簾盒深 15，單軌遮光簾",
-              "插座：雙孔 ×3（門旁低位 S-50、靠窗兩側 S-51／S-52）；按摩椅插 S-51，書桌用延長線"
-            ]
+            "build": []
           },
           "elevation": "study-door"
         }
@@ -22708,7 +22524,6 @@
           ],
           "plan": {
             "watch": [
-              "衣櫃抽屜全拉後離床 26 → 用 NL 450，側身取物",
               "床架床頭板高 ≤ 90：靠窗側插座在床頭板上方 100"
             ],
             "items": [
@@ -22753,12 +22568,7 @@
               }
             ],
             "build": [
-              "天花：不做假天花，原有燈位明裝 IKEA 白色軌道燈",
-              "窗簾盒深 15，單軌遮光簾，簾收在床尾端",
-              "衣櫃到頂 272",
-              "衣櫃層板底 LED＋PIR 感應，櫃後留低位插座",
-              "兩扇衣櫃門加 90° 限位",
-              "插座現場（11/25）：書桌下 S-11、床尾靠窗單孔 S-10、床尾中間雙孔 S-48；床頭 S-29／S-34 現場紀錄未提"
+              "衣櫃層板底 LED＋PIR 感應，櫃後留低位插座"
             ]
           }
         }
@@ -24303,36 +24113,36 @@
   },
   "briefing": [
     {
-      "text": "📅 11/24–11/26 電工＋燈具",
-      "go": []
-    },
-    {
-      "text": "📅 11/26 假天花",
-      "go": []
-    },
-    {
-      "text": "📅 12 月初 木工開始製作（預計）",
-      "go": []
-    },
-    {
-      "text": "📌 電磁爐確定 LG CI5Z2420BN：開孔 56 × 48，32A 專用迴路",
+      "text": "📌 電磁爐：LG CI5Z2420BN（開孔 56 × 48、32A）",
       "go": [
         {
-          "point": "iso-hob",
+          "object": "kitchen-hob",
+          "room": "kitchen",
           "label": "廚房"
         }
       ]
     },
     {
-      "text": "📌 水槽：Franke Box BXX 210-54 下嵌（盆 54 × 41 × 20、外框 58 × 45；龍頭另開孔在檯面）",
+      "text": "📌 水槽：Franke Box BXX 210-54 不鏽鋼下嵌",
       "go": [
         {
-          "room": "kitchen"
+          "object": "kitchen-sink",
+          "room": "kitchen",
+          "label": "廚房"
         }
       ]
     },
     {
-      "text": "📌 兩台熱水器開關用 Aqara H1 20A（屋主提供）",
+      "text": "📌 laminate、油漆色號",
+      "go": [
+        {
+          "room": "floor",
+          "label": "全屋"
+        }
+      ]
+    },
+    {
+      "text": "📌 熱水器開關：Aqara H1 20A × 2（屋主提供）",
       "go": []
     }
   ],
@@ -24668,7 +24478,7 @@
     {
       "id": "todo-kitchen-sink-delivery",
       "room": "kitchen",
-      "text": "水槽自取後帶到新家（檯面開孔前給石材廠量）",
+      "text": "水槽自取後帶到新家",
       "status": "open",
       "kind": "reno",
       "priority": 2
@@ -26086,6 +25896,12 @@
   "links": {
     "Knape & Vogt 8070PEZ-16": {
       "youtube": "https://www.youtube.com/watch?v=Pctzar1EpA8"
+    },
+    "LG CI5Z2420BN": {
+      "url": "https://www.lg.com/sg/cooking-appliances/induction-hobs/ci5z2420bn/"
+    },
+    "Franke Box BXX 210-54": {
+      "url": "https://shop.franke.sg/products/franke-box-kitchen-sink-stainless-steel-single-bowl-bwx-210-54"
     }
   },
   "sizeList": [
