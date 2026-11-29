@@ -22597,7 +22597,7 @@
     {
       "id": "todo-living-sofa-battery",
       "room": "living",
-      "text": "買沙發電池包：Kaidi KDLi26A（29V 2 pin）；不合用再拉線經餐桌下接 S-02",
+      "text": "買沙發電池包：Ponkor 2500mAh（2 pin，Amazon.sg）；不合用再拉線經餐桌下接 S-02",
       "status": "open",
       "kind": "furn",
       "priority": 3
@@ -23190,8 +23190,8 @@
     "N-Believa 3 N-Shield BE": {
       "url": "https://www.nitori.com.sg/products/3p-electric-sofa-n-believa-3-n-shield-be"
     },
-    "Kaidi KDLi26A": {
-      "url": "https://www.ebay.com/itm/277686298929"
+    "Ponkor 2500mAh": {
+      "url": "https://www.amazon.sg/Ponkor-Reclining-Furniture-Rechargeable-Connection/dp/B08LYXPL34"
     }
   },
   "sizeList": [
