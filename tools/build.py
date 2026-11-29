@@ -52,6 +52,10 @@ for fragment in swing_doors:plan=plan.replace(fragment,'')
 helper_bed=re.findall(r'<path\b[^>]*data-source-path="(?:71[4-9]|72[0-7])"[^>]*/>',plan)
 assert len(helper_bed)==14
 for fragment in helper_bed:plan=plan.replace(fragment,'')
+# R173: helper-room door opening widened 80 -> 90 toward the bed foot (306.4-331.91); source south jamb, leaf line, wall ends and crossing hatch (463, 467, 729, 731, 733, 92, 43, 44) redrawn in src/furniture-doors.svg.
+helper_door=re.findall(r'<path\b[^>]*data-source-path="(?:463|467|729|731|733|92|43|44)"[^>]*/>',plan)
+assert len(helper_door)==8
+for fragment in helper_door:plan=plan.replace(fragment,'')
 # Master bed: source KING SIZE symbol (329–345: frame, headboard line, pillows) replaced by src/furniture-master.svg (bed 220 × 200 + co-sleeper).
 master_bed=re.findall(r'<path\b[^>]*data-source-path="(?:329|33\d|34[0-5])"[^>]*/>',plan)
 assert len(master_bed)==17
