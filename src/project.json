@@ -22457,6 +22457,14 @@
       "status": "open",
       "kind": "reno",
       "priority": 1
+    },
+    {
+      "id": "todo-smart-heater-switch",
+      "room": "smart",
+      "text": "買 Aqara H1 20A 熱水器開關 ×2（每個 S$67），跟其他開關一起接 M3，再進 Apple Home；Aqara 新加坡只賣這款熱水器開關，H2 沒有 20A 版",
+      "status": "open",
+      "kind": "furn",
+      "priority": 2
     }
   ],
   "research": {
