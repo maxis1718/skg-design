@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": {
     "name": "SKG 空間規劃",
-    "revision": "R167",
+    "revision": "R168",
     "unit": "cm",
     "date": "2026-11-03"
   },
@@ -5046,6 +5046,10 @@
     {
       "id": "C175",
       "text": "水槽已買 Franke Box BXX 210-54（不鏽鋼下嵌，盆 54 × 41 × 20、外框 58 × 45）：圖面、俯視比較、施工說明、待辦與重點同步"
+    },
+    {
+      "id": "C176",
+      "text": "laminate 與油漆定案：衣櫃 EDL Itaca Kin ELS 8120D、廚房櫃外 Ultra Matt Cashmere ES1-7011 UM／內 MIDORI 1600 Light Grey、鏡櫃內 MIDORI 8118 Roman Woven、全屋 Nippon Wall Arte NP N 1865 P；點櫃子或房間看色號，🖼 看樣板照片"
     }
   ],
   "measurement_policy": {
@@ -5124,7 +5128,7 @@
             },
             {
               "label": "門板",
-              "value": "白色細木紋霧面 laminate · 無把手"
+              "value": "Ultra Matt Cashmere ES1-7011 UM laminate · 無把手"
             },
             {
               "label": "爐具",
@@ -11369,7 +11373,7 @@
         {
           "zone": "門板（全廚房一致）",
           "h": "無把手 · 縫 0.3",
-          "note": "白色細木紋霧面 laminate；吊櫃下緣手扣、下櫃上緣 2 手扣槽。"
+          "note": "Ultra Matt Cashmere ES1-7011 UM laminate（內部 MIDORI 1600 Light Grey）；吊櫃下緣手扣、下櫃上緣 2 手扣槽。"
         },
         {
           "zone": "外窗",
@@ -24564,11 +24568,10 @@
     {
       "id": "todo-floor-laminate",
       "room": "floor",
-      "text": "選 laminate 色號：廚房櫃體、兩間鏡櫃內部",
-      "status": "open",
+      "text": "laminate 已定：衣櫃 EDL Itaca Kin ELS 8120D；廚房櫃外 Ultra Matt Cashmere ES1-7011 UM、內 MIDORI 1600 Light Grey；鏡櫃內 MIDORI 8118 Roman Woven",
+      "status": "done",
       "kind": "reno",
-      "priority": 1,
-      "pin": true
+      "priority": 1
     },
     {
       "id": "todo-floor-points",
@@ -24632,7 +24635,7 @@
       "id": "todo-floor-colours-1129",
       "room": "floor",
       "text": "今天（11/29）確認櫥櫃內部顏色與油漆顏色，傳給 Patrick",
-      "status": "open",
+      "status": "done",
       "kind": "reno",
       "priority": 1,
       "pin": true
@@ -27299,5 +27302,87 @@
       "只開關、不調光；要調亮度的只有兩條 Aqara LED Strip T1：電視牆燈條、主臥床頭燈條",
       "屋主喜歡亮：目標都遠高於 IES 最低值，客廳 300、餐桌 400、檯面 500、洗手台 300、臥室 100–150、走廊 100 lux"
     ]
-  }
+  },
+  "finishes": [
+    {
+      "id": "wardrobe",
+      "label": "衣櫃",
+      "img": "finishes/edl-itaca-kin-els-8120d.jpg",
+      "url": "https://www.edleuro.com/product/itaca-kin/",
+      "objects": [
+        "master-wardrobe-left",
+        "master-wardrobe-right",
+        "kid-wardrobe",
+        "study-wardrobe",
+        "guest-wardrobe-a",
+        "guest-wardrobe-lb-a",
+        "guest-wardrobe-b"
+      ],
+      "rooms": [
+        "master",
+        "kid",
+        "study",
+        "guest"
+      ],
+      "spec": "EDL Itaca Kin ELS 8120D"
+    },
+    {
+      "id": "kitchen-ext",
+      "label": "廚房櫃外部",
+      "img": "finishes/ultramatt-cashmere-es1-7011um.jpg",
+      "objects": [
+        "kitchen-upper-worktop",
+        "kitchen-lower-worktop",
+        "kitchen-sink",
+        "kitchen-oven",
+        "kitchen-hob",
+        "appliance-tower"
+      ],
+      "rooms": [
+        "kitchen"
+      ],
+      "spec": "Ultra Matt Cashmere ES1-7011 UM"
+    },
+    {
+      "id": "kitchen-int",
+      "label": "廚房櫃內部",
+      "img": "finishes/midori-1600-light-grey.jpg",
+      "objects": [
+        "kitchen-upper-worktop",
+        "kitchen-lower-worktop",
+        "kitchen-sink",
+        "kitchen-oven",
+        "kitchen-hob",
+        "appliance-tower"
+      ],
+      "rooms": [
+        "kitchen"
+      ],
+      "spec": "MIDORI 1600 Light Grey"
+    },
+    {
+      "id": "mirror-int",
+      "label": "鏡櫃內部",
+      "img": "finishes/midori-8118-roman-woven.jpg",
+      "objects": [
+        "bath1-mirror-cabinet",
+        "bath2-mirror-cabinet"
+      ],
+      "rooms": [
+        "bath1",
+        "bath2"
+      ],
+      "spec": "MIDORI 8118 Roman Woven"
+    },
+    {
+      "id": "paint",
+      "label": "全屋油漆",
+      "img": "finishes/nippon-wall-arte-np-n-1865p.jpg",
+      "objects": [],
+      "rooms": [
+        "floor"
+      ],
+      "spec": "Nippon Paint Wall Arte NP N 1865 P"
+    }
+  ]
 }

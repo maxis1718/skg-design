@@ -55,6 +55,6 @@ for(const[key,value]of Object.entries({STYLE:read('style.css'),PLAN:plan,FURNITU
 for(const[key,file]of [['NEW','layout-source.png'],['OLD','summary-original.png']])html=html.replaceAll('/*__SOURCE_'+key+'__*/','data:image/png;base64,'+fs.readFileSync(path.join(root,'assets',file)).toString('base64'));
 if(/\/\*__[A-Z_]+__\*\//.test(html))throw new Error('Unresolved template');
 fs.mkdirSync(path.join(root,'dist'),{recursive:true});fs.mkdirSync(path.join(root,'qa'),{recursive:true});
-fs.writeFileSync(path.join(root,'dist','index.html'),html);fs.writeFileSync(path.join(root,'dist','.nojekyll'),'');
+fs.writeFileSync(path.join(root,'dist','index.html'),html);fs.cpSync(path.join(root,'assets','finishes'),path.join(root,'dist','finishes'),{recursive:true});fs.writeFileSync(path.join(root,'dist','.nojekyll'),'');
 fs.writeFileSync(path.join(root,'qa','build-manifest.json'),JSON.stringify({revision:project.project.revision,objects:project.objects.length,rooms:project.rooms.length,bytes:Buffer.byteLength(html),sha256:crypto.createHash('sha256').update(html).digest('hex')},null,2));
 console.log(`Built dist/index.html · ${project.project.revision} · ${project.rooms.length} rooms · ${project.objects.length} objects`);
