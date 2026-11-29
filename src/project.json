@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": {
     "name": "SKG 空間規劃",
-    "revision": "R164",
+    "revision": "R165",
     "unit": "cm",
     "date": "2026-11-03"
   },
@@ -5033,6 +5033,10 @@
     {
       "id": "C172",
       "text": "兩個陽台加「隱形鐵窗調研」：建議 Endo All Weather（316 鋼芯 2.5 mm、直向 5 cm、終身保鏽），備選 Diamond Grille Systems、Legate；附報價清單與 MCST 申請步驟"
+    },
+    {
+      "id": "C173",
+      "text": "電磁爐改 LG CI5Z2420BN（開孔 56 × 48，32A 專用迴路）；客廳吊扇改 56 吋；餐廳 4 顆嵌燈往餐廳牆移 10（離扇心 ≥ 133）"
     }
   ],
   "measurement_policy": {
