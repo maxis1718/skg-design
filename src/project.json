@@ -22577,7 +22577,7 @@
   ],
   "electrical": {
     "title": "電與網路",
-    "summary": "・網路：弱電箱放 UniFi Cloud Gateway Ultra 路由＋TP-Link TL-SG1005P PoE 交換器；U7 Lite ×3（走道口 190 櫃、走廊、主臥）各一條 Cat6、PoE 供電；新拉 Cat6 只有這三條；電視櫃、客房、書房用原有網路孔（已預埋到弱電箱），電視櫃接 5 口交換器；Wi-Fi 家／家電／訪客；約 S$801\n・攝影機：Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房）吸頂，走 Wi-Fi，24 小時錄影像加聲音到 microSD，用 Aqara App；電源在假天花內；約 S$1,683\n・家居中樞：Apple TV 4K 有線接電視櫃（HomePod mini 待命）\n・開關：位置與鍵數由 Patrick 規劃；大門內場景按鈕\n・網路線走向由水電依現場調整",
+    "summary": "・網路：弱電箱 光纖 ONT＋UCG Ultra＋TL-SG1005P；U7 Lite ×3（走道口 190 櫃、走廊、主臥門）PoE；電視櫃 5 口交換器；Wi-Fi 家／家電／訪客；約 S$801\n・攝影機：Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房）吸頂，走 Wi-Fi，錄到 microSD，用 Aqara App；約 S$1,683\n・家居中樞：Apple TV 4K 有線版（電視櫃）\n・大門內場景按鈕：Aqara H1 雙鍵",
     "sources": [
       {
         "label": "Aqara Camera Hub G350",
@@ -22610,7 +22610,7 @@
         "place": "客廳陽台門左側天花角",
         "mount": "ceiling",
         "name": "天花電源 · 客廳攝影機",
-        "notes": "・假天花內 13A 插座＋Apple 20W USB-C 變壓器（英規）供 G350\n・USB-C 線從底座旁出線孔穿出，線不外露\n・此處若無假天花，改沿牆角走細線槽",
+        "notes": "・客廳攝影機 CAM-01 供電",
         "use": "攝影機"
       },
       {
@@ -22624,7 +22624,7 @@
         "aim": 55,
         "name": "攝影機 · 客餐廳",
         "product": "Aqara Camera Hub G350",
-        "notes": "・天花倒裝，App 內翻轉畫面；倒裝後預設點會跑掉（已知 bug），裝好實測\n・預設朝斜對角（往沙發與玄關走道口），水平約 120°，背對陽台玻璃不逆光\n・24 小時錄影像加聲音，存 microSD，不上雲\n・有人在家時隱私模式：鏡頭捲進機身、停止錄影\n・連「家」Wi-Fi，走 5 GHz；供電 P-01",
+        "notes": "・朝沙發與玄關走道口，背對陽台玻璃\n・有人在家時鏡頭收起",
         "fov": 120,
         "clip": [
           [
@@ -22662,7 +22662,7 @@
         "place": "餐桌牆 · 靠陽台端 · 攝影機下方",
         "mount": 30,
         "name": "插座 · 餐桌靠陽台",
-        "notes": "・給火鍋、筆電、桌燈\n・13A 雙孔，在攝影機下方、窗簾外",
+        "notes": "・火鍋、筆電、桌燈",
         "use": "餐桌",
         "gang": 2
       },
@@ -22675,7 +22675,7 @@
         "place": "餐桌牆 · 靠過道端",
         "mount": 30,
         "name": "插座 · 餐桌靠過道",
-        "notes": "・13A 雙孔",
+        "notes": "・火鍋、筆電、桌燈",
         "use": "餐桌",
         "gang": 2
       },
@@ -22688,7 +22688,7 @@
         "place": "小孩房靠窗天花角 · 清淨機那側",
         "mount": "ceiling",
         "name": "天花電源 · 小孩房攝影機",
-        "notes": "・假天花內 13A 插座＋Apple 20W USB-C 變壓器（英規）供 G350\n・USB-C 線從底座旁出線孔穿出，線不外露",
+        "notes": "・小孩房攝影機 CAM-03 供電",
         "use": "攝影機"
       },
       {
@@ -22702,7 +22702,7 @@
         "aim": 150,
         "name": "攝影機 · 小孩房",
         "product": "Aqara Camera Hub G350",
-        "notes": "・靠窗天花角、背對窗：白天不逆光\n・離窗牆 25（避開窗簾盒）、離清淨機那面牆 10\n・鏡頭軸線對房門看全房；床在靠窗另一端，只在畫面邊緣，不正對床\n・24 小時錄影像加聲音、存 microSD；有人在家隱私模式；倒裝後實測預設點\n・連「家」Wi-Fi，走 5 GHz；供電 P-03\n・現場（2026-11-25）：靠窗清淨機那側已拉好 CCTV 線；攝影機照舊走 Wi-Fi，線留著備用（日後要有線再接）",
+        "notes": "・靠窗天花角、背對窗，看全房到房門\n・有人在家時鏡頭收起",
         "fov": 120
       },
       {
@@ -22714,7 +22714,7 @@
         "place": "廚房天花角 · 攝影機旁",
         "mount": "ceiling",
         "name": "天花電源 · 廚房攝影機",
-        "notes": "・假天花 240 內 13A 插座＋Apple 20W USB-C 變壓器（英規）供 G350\n・離女傭房牆 25、離洗烘塔上櫃門 43：在攝影機旁\n・USB-C 線從底座旁出線孔穿出，線不外露",
+        "notes": "・廚房攝影機 CAM-04 供電",
         "use": "攝影機"
       },
       {
@@ -22728,7 +22728,7 @@
         "aim": 25,
         "name": "攝影機 · 廚房",
         "product": "Aqara Camera Hub G350",
-        "notes": "・天花 240，離女傭房牆 10、離洗烘塔上櫃門 43：在上櫃門（寬約 36、側開）開門範圍外，開門不碰\n・朝斜對角（往廚房門與爐具），水平約 120°：洗烘塔前、冰箱、Dry kitchen、廚房門、爐具、洗碗機、水槽\n・女傭房門在旁邊、視角外：畫面邊緣離門口還有 17°，看不到她房間；預設點不要轉向門那側\n・水槽上方的窗會入鏡，但在畫面側邊、不在廚房門與爐具背後\n・24 小時錄影像加聲音、存 microSD；有人在家隱私模式；倒裝後實測預設點\n・連「家」Wi-Fi，走 5 GHz；供電 P-08（旁邊）",
+        "notes": "・朝廚房門與爐具；女傭房門在畫面外\n・有人在家時鏡頭收起",
         "fov": 120,
         "reach": 350,
         "room": "kitchen"
@@ -22742,7 +22742,7 @@
         "place": "主臥床頭牆 · 靠陽台側床外",
         "mount": 70,
         "name": "插座 · 床頭靠陽台",
-        "notes": "・13A 雙孔，床頭牆上、床寬外：離陽台牆 22.5（窗簾 15 與床緣 30 之間剛好放下 14.6 寬面板），不被床擋\n・離地 70 = 床墊頂約 55＋15，躺著往旁邊伸手就插得到；量完床墊高度再定\n・沒有床頭櫃：手機、平板線直接拉上床",
+        "notes": "・床頭充電，在床寬外不被床擋",
         "use": "床頭充電",
         "gang": 2,
         "onlyMaster": [
@@ -22758,7 +22758,7 @@
         "place": "主臥床頭牆 · 靠衣櫃側床外",
         "mount": 100,
         "name": "插座 · 床頭靠衣櫃",
-        "notes": "・13A 雙孔，床頭牆上、床寬外：離床緣 21，不被床擋\n・離地 70 = 床墊頂約 55＋15，躺著伸手插得到；量完床墊高度再定\n・手機充電、床頭燈條變壓器（線沿床頭板後拉過來）",
+        "notes": "・床頭充電、床頭燈條，在床寬外不被床擋",
         "use": "床頭充電、床頭燈條",
         "gang": 2,
         "onlyMaster": [
@@ -22774,7 +22774,7 @@
         "place": "主臥陽台 · 陽台門右側",
         "mount": 30,
         "name": "插座 · 主臥陽台",
-        "notes": "・戶外防水型，IP66 掀蓋",
+        "notes": "・戶外防水型",
         "room": "master",
         "use": "陽台",
         "gang": 1
@@ -22788,7 +22788,7 @@
         "place": "主浴鏡櫃內 · 外牆端",
         "mount": 128,
         "name": "插座 · 主浴鏡櫃",
-        "notes": "・鏡櫃最右門內\n・13A 單孔附開關",
+        "notes": "・鏡櫃最右門內，附開關",
         "room": "bath1",
         "use": "刮鬍刀、牙刷",
         "gang": 1
@@ -22802,7 +22802,7 @@
         "place": "主浴鏡櫃內 · 入口端",
         "mount": 140,
         "name": "插座 · 主浴吹風機",
-        "notes": "・鏡櫃最左門內，13A 附開關",
+        "notes": "・鏡櫃最左門內，附開關",
         "room": "bath1",
         "use": "吹風機",
         "gang": 1
@@ -22816,8 +22816,8 @@
         "place": "電視櫃左端格 · PS5 下方托盤後半",
         "mount": 10,
         "name": "網路設備 · 電視櫃",
-        "product": "5 口 Gigabit 交換器（TP-Link TL-SG105）+ Aqara Hub M3",
-        "notes": "・5 口交換器（一般插電款，如 TP-Link TL-SG105，99.8 × 98 × 25 mm）：1 埠接 D-01 回 UCG Ultra；4 埠短跳線接電視、PS5 Pro、Hub M3、Apple TV，用滿\n・交換器 9 V 變壓器、Hub M3（105 × 105 × 36.5 mm）的 USB-C 變壓器都插 S-22\n・兩台平放在 PS5 層板下托盤（淨高 5）的後半、網口朝後；托盤前半空著\n・KEF 主喇叭、Switch 2 走 Wi-Fi",
+        "product": "5 口 Gigabit 交換器（如 TP-Link TL-SG105）＋Aqara Hub M3",
+        "notes": "・5 口交換器＋Hub M3，平放在 PS5 層板下托盤後半\n・交換器接 D-01，再接電視、PS5 Pro、Hub M3",
         "labels": [
           {
             "text": "5 口交換器",
@@ -22838,8 +22838,8 @@
         "mount": null,
         "place": "弱電箱 · 大門左側 DB 凹位",
         "name": "弱電箱 · 路由器與 PoE 交換器",
-        "product": "UniFi Cloud Gateway Ultra + TP-Link TL-SG1005P + 光纖 ONT（已裝）",
-        "notes": "・原圖大門左側標 DB 的凹位；現場（屋主 2026-11-25）：箱內已有 4 個插座（S-46）、隔板、排風扇，光纖 ONT 已在；放路由器與 PoE 交換器剛好\n・配線架 FORTEQ keystone D1–D13＋SP 備用：D1 貼 TV（電視櫃 D-01）；貼 study room 那格在 D11／D12（書房 D-03，測線確認）；客房 D-02 沒有標籤，測線找\n・光纖 ONT → UCG Ultra WAN；UCG Ultra LAN 1 → TL-SG1005P 第 5 埠（上聯）\n・TL-SG1005P 第 1–3 埠 PoE+：AP1、AP2、AP3；第 4 埠空著\n・UCG Ultra LAN 2 → 配線架 D1（TV）、LAN 3 → 客房那格、LAN 4 → study room 那格，用滿；三個都是發展商原有網路孔，線已預埋到配線架，跳線接上\n・新拉 Cat6 只有 AP1／2／3 三條，拉進弱電箱收在這裡（AP3 主臥那條已留好）；攝影機走 Wi-Fi，不拉線\n・PoE 用 39／65 W；ONT、UCG Ultra、TL-SG1005P 各一個插頭，插 S-46\n・UCG Ultra 141.8 × 127.6 × 30 mm、TL-SG1005P 100 × 98 × 25 mm 並排平放，不疊放、不放進配電盤本體\n・TL-SG1005P 無風扇、最高 40 °C：箱內已有排風扇，不用改百葉門或開通風縫\n・StarHub 附的 TP-Link HB615 不用，收好（合約結束可能要還）；開通時確認 ONT 不會被換成光貓路由一體機",
+        "product": "光纖 ONT（已裝）＋UniFi Cloud Gateway Ultra＋TP-Link TL-SG1005P",
+        "notes": "・光纖 ONT（已裝）→ UCG Ultra → TL-SG1005P → AP1／2／3\n・電源插箱內 S-46",
         "labels": [
           {
             "text": "路由器 · UCG Ultra",
@@ -22868,7 +22868,7 @@
         "place": "電視牆 · 隱藏式蓋板下",
         "mount": 38.5,
         "name": "網路孔 · 電視櫃（現有）",
-        "notes": "・發展商原有網路孔（屋主說每房原本都有），沿用；接 UCG Ultra LAN 2；弱電箱配線架 D1 已貼 TV\n・牆內線發展商已預埋到弱電箱，在弱電箱跳線；位置以現場原孔為準\n・跳線到左格 5 口交換器"
+        "notes": "・接電視櫃 5 口交換器"
       },
       {
         "id": "data-ne",
@@ -22879,7 +22879,7 @@
         "place": "客房 · 書桌下",
         "mount": 30,
         "name": "網路孔 · 客房書桌（現有）",
-        "notes": "・發展商原有網路孔，沿用；接 UCG Ultra LAN 3；配線架上沒有標籤，測線找\n・牆內線發展商已預埋到弱電箱，在弱電箱跳線"
+        "notes": "・客房書桌上網"
       },
       {
         "id": "data-s",
@@ -22890,7 +22890,7 @@
         "place": "書房 · 電腦桌下",
         "mount": 30,
         "name": "網路孔 · 書房（現有）",
-        "notes": "・發展商原有網路孔（屋主說每房原本都有），沿用；接 UCG Ultra LAN 4；配線架貼 study room 那格（D11／D12，測線確認）\n・牆內線發展商已預埋到弱電箱，在弱電箱跳線；位置以現場原孔為準"
+        "notes": "・書房電腦"
       },
       {
         "id": "ap-master",
@@ -22901,7 +22901,7 @@
         "place": "主臥門內 · 門扇上方假天花",
         "mount": "ceiling",
         "name": "Wi-Fi AP · 主臥",
-        "notes": "・現場（屋主 2026-11-25）：Cat6 已留好，在主臥門的中間\n・吸頂 U7 Lite，PoE；弱電箱獨立一條 Cat6 經走廊假天花穿門頂牆進來，兩端標 AP3，不走明線；入口凹位天花接走廊假天花 260\n・在主臥門開門扇範圍正上方（扇形中心）：離門牆 38、離靠書房那面牆 48、離靠小孩房那面牆 62；走廊筒燈 cor-1 在門外約 96，不衝突\n・主臥床頭約 −44（經凹位開口直視）、主浴約 −57（2 道牆）、主臥陽台約 −61 dBm（1 道牆＋玻璃門）；比凹位內側舊位置主浴弱約 5、陽台弱約 9，仍夠用\n・小孩房、書房各隔一道牆約 −47，可當 AP-02 的備援",
+        "notes": "・主臥門上方天花；涵蓋主臥、主浴、主臥陽台",
         "product": "UniFi U7 Lite"
       },
       {
@@ -22914,7 +22914,7 @@
         "mount": 160,
         "name": "Wi-Fi AP · 走道口 190 櫃",
         "product": "UniFi U7 Lite",
-        "notes": "・U7 Lite Ø171.5 × 33 mm，用附的 Lite Mount 直立鎖在最上格背板、盤面朝客廳；格內淨寬、淨高 ≥ 20；櫃子正中，兩端各 95\n・PoE：弱電箱獨立一條 Cat6 經假天花進櫃頂，兩端標 AP1；格內只留網路孔，不用插座\n・直立讓波瓣水平打向客餐廳；平放會打向櫃頂\n・櫃門只用木作／laminate，不用金屬、鏡面、鋁箔背板；頂板或背板留通風縫\n・客廳、餐桌、電視 −35 至 −41 dBm；女傭房床頭在背面隔一道牆 −37 至 −45；廚房 −50／−57\n・電視、PS5 在電視櫃接 Cat6，客廳 Wi-Fi 只給手機、平板"
+        "notes": "・直立在 190 櫃最上格背板、盤面朝客廳；涵蓋客餐廳、廚房、女傭房"
       },
       {
         "id": "ap-corridor",
@@ -22926,7 +22926,7 @@
         "mount": "ceiling",
         "name": "Wi-Fi AP · 走廊",
         "product": "UniFi U7 Lite",
-        "notes": "・走廊中線、三間臥室門正中，兩側嵌燈各約 100\n・PoE：弱電箱獨立一條 Cat6，兩端標 AP2\n・小孩房、客房、書房、客衛約 2.5–3.7 m 各隔一道牆，預估 −40 至 −45 dBm\n・按摩椅與客房追劇都在這顆範圍內"
+        "notes": "・三間臥室門正中；涵蓋小孩房、客房、書房、客衛"
       },
       {
         "id": "sc-entry",
@@ -22952,7 +22952,7 @@
             "鈕扣電池約 5 年，免拉線"
           ]
         ],
-        "notes": "・左鍵單擊「離家」：全屋燈、插座關\n・右鍵單擊「回家」；雙擊、長按在 Apple Home 自訂\n・鎖在開關盒上或背膠，跟 Patrick 排的牆面開關並排"
+        "notes": "・左鍵單擊「離家」：全屋燈、插座關\n・右鍵單擊「回家」；雙擊、長按在 Apple Home 自訂"
       },
       {
         "id": "sock-kitchen-25-a",
@@ -22963,7 +22963,7 @@
         "place": "Wet kitchen 備菜區 · 爐與水槽之間",
         "mount": 110,
         "name": "插座 · 備菜區",
-        "notes": "・13A 雙孔附開關，檯面上 20，吊櫃下\n・備菜區中段，離爐 42.35、離水槽開孔 46.1（插座面板緣）",
+        "notes": "・備菜家電，附開關",
         "use": "備菜家電",
         "gang": 2
       },
@@ -22978,7 +22978,7 @@
         "place": "Wet kitchen · 爐左側後牆（門端）",
         "name": "隔離開關 · 電磁爐",
         "use": "電磁爐",
-        "notes": "・32A 雙極隔離開關（double-pole isolator），接 LG CI5Z2420BN（7.4 kW）\n・配電箱拉 32A 專用迴路（32A 斷路器、6 mm² 線），只接爐具\n・爐具電源線經爐下櫃接到開關下方出線盒，直接接線、不用插頭（附線長度待確認）\n・離爐緣 13.2，吊櫃下、檯面上 20"
+        "notes": "・電磁爐 LG CI5Z2420BN 專用（32A）"
       },
       {
         "id": "sock-tower-38-a",
@@ -22991,7 +22991,7 @@
         "place": "電器櫃 · 電鍋層（大同電鍋）後方",
         "name": "插座 · 電器櫃電鍋層",
         "use": "電器",
-        "notes": "・13A 單孔，層內後牆右上角（正面看），插頭在電器後方\n・拉出板全拉時線留 ≥ 60"
+        "notes": "・大同電鍋"
       },
       {
         "id": "sock-tower-39-a",
@@ -23004,7 +23004,7 @@
         "place": "電器櫃 · 電子鍋層（象印）後方",
         "name": "插座 · 電器櫃電子鍋層",
         "use": "電器",
-        "notes": "・13A 單孔，層內後牆右上角（正面看），插頭在電器後方\n・拉出板全拉時線留 ≥ 60"
+        "notes": "・象印電子鍋"
       },
       {
         "id": "sock-tower-40-a",
@@ -23017,7 +23017,7 @@
         "place": "電器櫃 · 微波爐層後方",
         "name": "插座 · 電器櫃微波爐層",
         "use": "電器",
-        "notes": "・13A 單孔，層內後牆右上角（正面看），插頭在電器後方\n・拉出板全拉時線留 ≥ 60"
+        "notes": "・微波爐"
       },
       {
         "id": "sock-bed-n-b",
@@ -23028,7 +23028,7 @@
         "place": "主臥床頭 · 靠陽台側",
         "mount": 100,
         "name": "插座 · 床頭靠陽台",
-        "notes": "・13A 單孔，床頭板上方，離地 100、離床緣 30\n・靠陽台側只剩窗簾 15，插座放床寬內；手機充電，躺著伸手插得到",
+        "notes": "・床頭充電，在床寬內",
         "use": "床頭",
         "gang": 1,
         "onlyMaster": [
@@ -23044,7 +23044,7 @@
         "place": "主臥床頭 · 靠言言的床那側",
         "mount": 100,
         "name": "插座 · 床頭靠言言的床",
-        "notes": "・13A 雙孔，床頭板上方，離地 100、離床緣 65\n・躺著伸手插得到：手機充電、床頭燈條變壓器（線藏在床頭板後）\n・言言站在小床裡搆不到",
+        "notes": "・床頭充電、床頭燈條；言言站在小床裡搆不到",
         "use": "床頭、床頭燈條",
         "gang": 2,
         "onlyMaster": [
@@ -23060,7 +23060,7 @@
         "place": "鋼琴後牆 · 靠電視牆那端",
         "mount": 30,
         "name": "插座 · 鋼琴右端（清淨機）",
-        "notes": "・13A 雙孔，藏在鋼琴後，離鋼琴右端 10\n・清淨機在鋼琴右邊，線從琴後接；另一孔給除濕棒或鋼琴燈",
+        "notes": "・藏在鋼琴後：清淨機，另一孔給除濕棒或鋼琴燈",
         "use": "清淨機",
         "gang": 2
       },
@@ -23073,7 +23073,7 @@
         "place": "電視牆 · 左喇叭腳架後",
         "mount": 30,
         "name": "插座 · 左喇叭",
-        "notes": "・13A 雙孔，藏在腳架後\n・KEF 不建議接延長座，直接插牆\n・下方離地 10 出線口：喇叭連線從 Ø32 暗管出來",
+        "notes": "・KEF 左喇叭，直接插牆",
         "use": "喇叭",
         "gang": 2
       },
@@ -23086,7 +23086,7 @@
         "place": "電視牆 · 右喇叭與重低音之間",
         "mount": 30,
         "name": "插座 · 右喇叭與重低音",
-        "notes": "・13A 雙孔，在右喇叭腳架與 KC62 之間，兩台各插一孔\n・下方離地 10 出線口：HDMI eARC、喇叭連線、Cat6 從 Ø32 暗管出來",
+        "notes": "・KEF 右喇叭、重低音 KC62 各一孔",
         "use": "右喇叭、重低音",
         "gang": 2
       },
@@ -23099,7 +23099,7 @@
         "place": "客廳陽台 · 收納櫃與拖地機旁",
         "mount": null,
         "name": "插座 · 陽台櫃旁（現有）",
-        "notes": "・13A 雙孔\n・拖地機底座插這裡；P-06 曬衣架從這個迴路接",
+        "notes": "・拖地機底座",
         "use": "拖地機 H14 Ultra",
         "gang": 2
       },
@@ -23114,7 +23114,7 @@
         "place": "客廳陽台 · 靠電視牆那端 · 玻璃門旁",
         "name": "插座 · 陽台電視牆端（現有）",
         "use": "備用",
-        "notes": "・13A 雙孔"
+        "notes": "・備用"
       },
       {
         "id": "ceil-rack",
@@ -23125,7 +23125,7 @@
         "place": "客廳陽台 · 曬衣架中間上方",
         "mount": "ceiling",
         "name": "天花電源 · 曬衣架",
-        "notes": "・從現有插座 S-09 迴路以線槽上天花到這裡，不接吊扇點\n・天花 IP66 戶外型 13A 插座，在曬衣架正中上方，由配電箱斷路器關閉\n・線槽漆成天花色",
+        "notes": "・曬衣架正中上方，戶外防水型",
         "room": "living-balcony",
         "use": "曬衣架"
       },
@@ -23138,7 +23138,7 @@
         "place": "客房 · 靠窗角",
         "mount": 30,
         "name": "插座 · 清淨機",
-        "notes": "・13A 單孔，清淨機專用",
+        "notes": "・清淨機專用",
         "use": "清淨機",
         "gang": 1
       },
@@ -23151,7 +23151,7 @@
         "place": "客房 · 書桌下",
         "mount": 30,
         "name": "插座 · 書桌下",
-        "notes": "・13A 雙孔，在書桌下、網路孔 D-02 旁",
+        "notes": "・書桌，在網路孔 D-02 旁",
         "use": "書桌",
         "gang": 2
       },
@@ -23164,7 +23164,7 @@
         "place": "客房床頭側牆 · 床與衣櫃之間",
         "mount": 60,
         "name": "插座 · 客房床邊（走道側）",
-        "notes": "・13A 單孔＋USB-C\n・床邊放床頭櫃或檯燈都插得到",
+        "notes": "・附 USB-C；床頭櫃或檯燈",
         "use": "床頭",
         "onlyLayout": [
           "layout-b"
@@ -23185,7 +23185,7 @@
         "place": "客房床頭牆 · 靠窗側",
         "name": "插座 · 客房床邊（靠窗側）",
         "use": "床頭",
-        "notes": "・13A 單孔＋USB-C，床頭板上方，離床緣 15\n・靠窗那側只剩窗簾 15，插座放床寬內",
+        "notes": "・附 USB-C；床頭",
         "onlyLayout": [
           "layout-b"
         ],
@@ -23202,7 +23202,7 @@
         "place": "小孩房 · 清淨機旁",
         "mount": 30,
         "name": "插座 · 小孩房清淨機",
-        "notes": "・13A 雙孔，在清淨機旁 10，不用搬機就插得到",
+        "notes": "・清淨機旁，不用搬機就插得到",
         "use": "風扇清淨機",
         "gang": 2
       },
@@ -23217,7 +23217,7 @@
         "place": "小孩房 · 日後床頭 · 靠窗角（靠主臥那面牆）",
         "name": "插座 · 小孩房床頭",
         "use": "雲朵燈、夜燈",
-        "notes": "・13A 雙孔，小孩房進門最左前方、窗簾下（雲朵燈、夜燈用）\n・待定：屋主考慮加"
+        "notes": "・雲朵燈、夜燈；進門最左前方、窗簾下"
       },
       {
         "id": "sock-helper-bed",
@@ -23228,7 +23228,7 @@
         "place": "女傭房床頭 · 靠門側",
         "mount": 60,
         "name": "插座 · 女傭房床頭",
-        "notes": "・13A 雙孔＋USB-C，比床面高 12\n・在枕頭靠門側；手機放床頭固定段充電",
+        "notes": "・附 USB-C；枕頭靠門側，手機充電",
         "use": "床頭",
         "gang": 2
       },
@@ -23241,7 +23241,7 @@
         "place": "衛浴 2 鏡櫃內 · 吹風機門",
         "mount": 140,
         "name": "插座 · 衛浴 2 吹風機",
-        "notes": "・鏡櫃吹風機門內，13A 附開關",
+        "notes": "・鏡櫃吹風機門內，附開關",
         "room": "bath2",
         "use": "吹風機",
         "gang": 1
@@ -23255,7 +23255,7 @@
         "place": "電視牆 · 隱藏式蓋板下",
         "mount": 38.5,
         "name": "插座 · 電視櫃中格後",
-        "notes": "・13A 雙孔 × 2，在隱藏式蓋板正下方、對準電視\n・電視、Apple TV、充電；拿開蓋板就插得到",
+        "notes": "・電視、充電；拿開隱藏式蓋板就插得到",
         "use": "電視櫃",
         "gang": 2,
         "plates": 2
@@ -23269,7 +23269,7 @@
         "place": "電視櫃左端格背牆",
         "mount": 18,
         "name": "插座 · 電視櫃左端格",
-        "notes": "・13A 雙孔 × 2（其一帶 USB-A／C），距櫃左端 18–59\n・PS5 Pro、Switch 2、Hub M3、5 口交換器變壓器各一孔，用滿；USB 給風扇",
+        "notes": "・PS5 Pro、Switch 2、Hub M3、5 口交換器；其一帶 USB-A／C",
         "use": "電視櫃",
         "gang": 2,
         "plates": 2
@@ -23284,7 +23284,7 @@
         "place": "客廳陽台 · 天花中間",
         "mount": "ceiling",
         "name": "天花點 · 陽台吊扇",
-        "notes": "・硬接線，接原本靠曬衣架那盞筒燈的線，明管約 50 到這裡\n・燈、扇分兩路火線\n・吊扇鎖結構樓板",
+        "notes": "・陽台吊扇",
         "use": "陽台吊扇"
       },
       {
@@ -23298,7 +23298,7 @@
         "place": "洗烘塔後牆 · 機頂上方",
         "name": "插座 · 洗衣機",
         "use": "洗衣機",
-        "notes": "・13A 單孔，LG WashTower 洗衣機用\n・裝在機頂（165.5）上方，不用搬機就插得到；上方若有吊櫃，改裝在櫃內底部"
+        "notes": "・LG WashTower 洗衣機，機頂上方"
       },
       {
         "id": "sock-washtower-d",
@@ -23311,7 +23311,7 @@
         "place": "洗烘塔後牆 · 機頂上方",
         "name": "插座 · 乾衣機",
         "use": "乾衣機",
-        "notes": "・13A 單孔，LG WashTower 乾衣機用（洗、烘各一條電源線）\n・與 S-43 並排"
+        "notes": "・LG WashTower 乾衣機，與 S-43 並排"
       },
       {
         "id": "sock-fridge",
@@ -23324,7 +23324,7 @@
         "place": "冰箱後牆 · 上段",
         "name": "插座 · 冰箱",
         "use": "冰箱",
-        "notes": "・13A 單孔，HITACHI R-HW620RS 專用\n・裝在冰箱背後上段（機身 183.3），避開底部壓縮機散熱"
+        "notes": "・HITACHI R-HW620RS 專用，冰箱背後上段"
       },
       {
         "id": "sock-netbox",
@@ -23338,7 +23338,7 @@
         "place": "弱電箱 · 箱內",
         "name": "插座 · 弱電箱（現有）",
         "use": "網路設備",
-        "notes": "・光纖 ONT、UCG Ultra（USB-C 變壓器）、TL-SG1005P（53.5 V 變壓器）各一孔，留一孔"
+        "notes": "・光纖 ONT、UCG Ultra、TL-SG1005P，留一孔"
       },
       {
         "id": "sock-master-foot",
@@ -23350,7 +23350,7 @@
         "mount": null,
         "name": "插座 · 主臥床尾（現有）",
         "place": "主臥床尾牆 · 進門右邊",
-        "notes": "・13A 雙孔，旁邊另有網路孔 D-04\n・床尾電視或充電可用",
+        "notes": "・床尾電視或充電；旁邊有網路孔 D-04",
         "use": "床尾"
       },
       {
@@ -23362,7 +23362,7 @@
         "mount": null,
         "name": "網路孔 · 主臥床尾（現有）",
         "place": "主臥床尾牆 · 進門右邊",
-        "notes": "・網路孔，在床尾雙孔 S-47 旁\n・牆內線應預埋到弱電箱配線架；目前不接（UCG Ultra LAN 已用滿），要用時測線找格、加交換器"
+        "notes": "・目前不接，備用"
       },
       {
         "id": "sock-guest-foot",
@@ -23374,7 +23374,7 @@
         "mount": null,
         "name": "插座 · 客房床尾中間（現有）",
         "place": "客房床尾牆 · 中間",
-        "notes": "・13A 雙孔，床尾那面牆中間",
+        "notes": "・床尾",
         "use": "床尾"
       },
       {
@@ -23387,7 +23387,7 @@
         "mount": null,
         "name": "插座 · 小孩房衣櫃旁（現有）",
         "place": "小孩房 · 進門左邊、靠衣櫃",
-        "notes": "・13A 單孔",
+        "notes": "・備用",
         "use": "備用"
       },
       {
@@ -23400,7 +23400,7 @@
         "mount": null,
         "name": "插座 · 書房門旁低位（現有）",
         "place": "書房 · 進門右邊 145 牆低位（原衣櫃位）",
-        "notes": "・13A 雙孔，低位\n・明裝拉門打開時停在這面牆上：插頭會擋門片，只適合櫃子後方或細扁插頭",
+        "notes": "・低位；拉門打開會停在這面牆，只適合扁插頭或櫃後用",
         "use": "衣櫃"
       },
       {
@@ -23413,7 +23413,7 @@
         "mount": null,
         "name": "插座 · 書房靠窗（電腦桌那側，現有）",
         "place": "書房 · 進門右前方、靠窗",
-        "notes": "・13A 雙孔\n・在按摩椅椅背後方：按摩椅插這裡；電腦桌尾端離這裡約 65，桌上用延長線",
+        "notes": "・按摩椅；電腦桌用延長線",
         "use": "按摩椅、電腦桌"
       },
       {
@@ -23426,7 +23426,7 @@
         "mount": null,
         "name": "插座 · 書房靠窗（左側，現有）",
         "place": "書房 · 進門左側、靠窗",
-        "notes": "・13A 雙孔",
+        "notes": "・備用",
         "use": "備用"
       }
     ],
@@ -23548,7 +23548,7 @@
     ],
     "record": {
       "title": "電與智能家居",
-      "asof": "規格與價格查詢日期 2026-10-29；網路與攝影機依 2026-11-25 決策；價格含 GST，約數",
+      "asof": "價格含 GST，約數",
       "sections": [
         {
           "id": "net",
@@ -23562,7 +23562,7 @@
             "rows": [
               [
                 "Wi-Fi AP ×3",
-                "U7 Lite · 190 櫃最上格（直立）、走廊、主臥入口天花",
+                "U7 Lite · 190 櫃最上格（直立）、走廊、主臥門上方天花",
                 "S$492"
               ],
               [
@@ -23577,13 +23577,8 @@
               ],
               [
                 "電視櫃交換器",
-                "5 口 Gigabit（如 TL-SG105）· 電視櫃左格，插電",
+                "5 口 Gigabit（如 TL-SG105）· 電視櫃左端格",
                 "約 S$20"
-              ],
-              [
-                "網路線",
-                "新拉 Cat6 ×3：弱電箱到 AP1／2／3；電視櫃、客房、書房用原有網路孔",
-                "約 S$100–120／點"
               ],
               [
                 "設備合計",
@@ -23592,7 +23587,7 @@
               ]
             ]
           },
-          "text": "・弱電箱（大門左側 DB 凹位；ONT 已裝在旁邊櫃子）：光纖 ONT → UCG Ultra（路由＋UniFi 設定中心）→ TL-SG1005P（4 埠 PoE+，65 W）；新拉 Cat6 只有 AP1／2／3 三條，經假天花各自拉，兩端貼同一標籤\n・AP1／AP2／AP3 都是 U7 Lite（33 mm、Wi-Fi 7），各一條 Cat6、PoE 供電，不用插座；AP1 直立鎖在 190 櫃最上格背板，盤面朝客廳\n・UCG Ultra 4 個 LAN：PoE 交換器、電視櫃 D-01、客房 D-02、書房 D-03，用滿；D-01／02／03 是發展商原有網路孔，線已預埋到弱電箱\n・電視櫃原有網路孔 → 5 口交換器（插電）→ 電視、PS5 Pro、Hub M3、Apple TV，用滿；KEF、Switch 2 走 Wi-Fi\n・攝影機走 Wi-Fi，不拉 Cat6\n・TL-SG1005P 是不網管交換器，會直接轉送帶 VLAN 標籤的封包，訪客網段照樣能用\n・三個 Wi-Fi：家、家電（勾 IoT 相容模式）、訪客（helper 用，獨立網段，碰不到燈和攝影機設定）\n・ISP：StarHub 5 Gbps；附的 TP-Link HB615 不用，收好，合約結束可能要還\n・購買：UI Store SG 官網（含 GST、原廠保固）；決策見《SKG 網路與攝影機方案比較》",
+          "text": "・弱電箱：光纖 ONT → UCG Ultra → TL-SG1005P → AP1／2／3（PoE）\n・UCG Ultra LAN：PoE 交換器、電視櫃 D-01、客房 D-02、書房 D-03\n・電視櫃 5 口交換器：電視、PS5 Pro、Hub M3、Apple TV；KEF、Switch 2 走 Wi-Fi\n・Wi-Fi：家、家電（IoT 相容模式）、訪客（helper 用，獨立網段）\n・StarHub 附的 TP-Link HB615 不用，收好（合約結束可能要還）\n・購買：UI Store SG",
           "sources": [
             {
               "label": "UniFi U7 Lite",
@@ -23619,162 +23614,8 @@
               "url": "https://sg.store.ui.com/sg/en/products/ucg-ultra"
             },
             {
-              "label": "SourceIT · TL-SG1005P 建議售價",
-              "url": "https://sourceit.com.sg/products/tp-link-5-port-gigabit-desktop-poe-switch-tl-sg1005p"
-            },
-            {
-              "label": "TP-Link 社群 · 不網管交換器轉送 VLAN 封包",
-              "url": "https://community.tp-link.com/en/home/forum/topic/667574"
-            },
-            {
-              "label": "MoneySmart · 新加坡電工價格",
-              "url": "https://blog.moneysmart.sg/budgeting/electrician-singapore-electrical-services"
-            },
-            {
               "label": "決策文件 · SKG 網路與攝影機方案比較",
               "url": "https://claude.ai/artifact/NSt4hhZJ8LPt6ygBvWEGh4"
-            }
-          ]
-        },
-        {
-          "id": "coverage",
-          "title": "Wi-Fi 覆蓋估算 · 5 GHz",
-          "table": {
-            "head": [
-              "位置",
-              "AP · 距離",
-              "牆",
-              "預估"
-            ],
-            "rows": [
-              [
-                "客廳沙發、餐桌、電視",
-                "AP-01 · 2.3–5.0 m",
-                "0 · 木櫃門",
-                "−35 至 −41 dBm"
-              ],
-              [
-                "廚房爐具、水槽",
-                "AP-01 · 2.6–3.2 m",
-                "2／1＋洗烘塔 · AP 背面",
-                "−50／−57 dBm"
-              ],
-              [
-                "女傭房床",
-                "AP-01 · 0.8–2.3 m",
-                "1 · AP 背面",
-                "−37 至 −45 dBm"
-              ],
-              [
-                "大門玄關",
-                "AP-01 · 5.6 m",
-                "2",
-                "約 −57 dBm"
-              ],
-              [
-                "客廳陽台",
-                "AP-01 · 4.8 m",
-                "1 · 玻璃門",
-                "−44 dBm"
-              ],
-              [
-                "小孩房、客房、書房",
-                "AP-02 · 2.5–3.7 m",
-                "1 · 牆 10",
-                "−40 至 −44 dBm"
-              ],
-              [
-                "客衛",
-                "AP-02 · 2.8 m",
-                "1",
-                "−45 dBm"
-              ],
-              [
-                "主臥床頭",
-                "AP-03",
-                "0",
-                "約 −44 dBm"
-              ],
-              [
-                "主浴",
-                "AP-03",
-                "2",
-                "約 −57 dBm"
-              ],
-              [
-                "主臥陽台",
-                "AP-03",
-                "1＋玻璃門",
-                "約 −61 dBm"
-              ],
-              [
-                "小孩房、書房（備援）",
-                "AP-03",
-                "1",
-                "約 −47 dBm"
-              ]
-            ]
-          },
-          "text": "・主臥 AP-03 在主臥門開門扇正上方的假天花（接走廊假天花，Cat6 不走明線）；比凹位內側舊位置多隔一道牆，主浴弱約 5、陽台弱約 9 dB，仍夠用。牆若是混凝土（每道 12 dB），只靠 AP-02 時主浴 −67、主臥靠陽台角 −72、主臥陽台 −83 dBm\n・AP-01 是 U7 Lite，直立在走道口 190 櫃最上格背板、盤面朝客廳：客廳 −35 至 −41 dBm；女傭房、廚房在它背面，女傭房 −37 至 −45、廚房爐具在洗烘塔後方 −57（水槽 −50），混凝土牆下約 −65，手機看影片仍可\n・估算：U7 Lite 5 GHz 24 dBm＋5 dBi，AP 天花對手機高差 1.8 m；AP-01 正面扣木櫃門 3 dB、背面再扣約 6 dB，櫃內對手機高差約 0.6 m；自由空間衰減，再扣 6 dB 手機天線與遮擋；洗烘塔、冰箱遮擋另扣約 10 dB\n・每道牆：≤ 8 cm 輕隔間 4 dB、10 cm 磚或預鑄 8 dB、≥ 15 cm 視為 RC 12 dB；牆厚由平面量得，材質待確認\n・6 GHz：U7 Lite 不支援；若換 U7 Pro（S$329），主臥床頭約 −57 dBm\n・官方標示 U7 Lite 每顆 115 m²，3 顆 345 m²；全屋室內約 98 m²",
-          "sources": [
-            {
-              "label": "UniFi U7 Lite",
-              "url": "https://techspecs.ui.com/unifi/wifi/u7-lite"
-            },
-            {
-              "label": "UniFi Cloud Gateway Ultra",
-              "url": "https://techspecs.ui.com/unifi/cloud-gateways/ucg-ultra"
-            },
-            {
-              "label": "UI Store SG · U7 Pro",
-              "url": "https://sg.store.ui.com/sg/en/products/u7-pro"
-            }
-          ]
-        },
-        {
-          "id": "poe",
-          "title": "PoE 交換器與功耗",
-          "table": {
-            "head": [
-              "",
-              "TL-SG1005P"
-            ],
-            "rows": [
-              [
-                "PoE 預算",
-                "65 W（第 1–4 埠 PoE+，每埠最多 30 W）"
-              ],
-              [
-                "負載",
-                "AP ×3 × 13 W＝39 W"
-              ],
-              [
-                "餘量",
-                "26 W（第 4 埠空著）"
-              ],
-              [
-                "埠數",
-                "TL-SG1005P：1–3 AP1／2／3、4 空、5 上聯；UCG Ultra：WAN 接 ONT、LAN 1 PoE 交換器、2 電視櫃、3 客房 D-02、4 書房 D-03；電視櫃 5 口：1 上聯、2–5 電視、PS5 Pro、Hub M3、Apple TV"
-              ]
-            ]
-          },
-          "text": "・TL-SG1005P 只供 3 台 AP；攝影機走 Wi-Fi，不用 PoE\n・電視櫃 5 口交換器與 Hub M3 都用自己的變壓器，插 S-22\n・第 5 埠不帶 PoE，當上聯接 UCG Ultra",
-          "sources": [
-            {
-              "label": "UniFi U7 Lite",
-              "url": "https://techspecs.ui.com/unifi/wifi/u7-lite"
-            },
-            {
-              "label": "TP-Link TL-SG1005P",
-              "url": "https://www.tp-link.com/en/business-networking/soho-switch-poe/tl-sg1005p/"
-            },
-            {
-              "label": "TP-Link TL-SG105",
-              "url": "https://www.tp-link.com/sg/home-networking/soho-switch/tl-sg105/"
-            },
-            {
-              "label": "Harvey Norman SG · Hub M3",
-              "url": "https://www.harveynorman.com.sg/smart-tech-and-phones/smart-home/smart-hubs-en/aqara-m3-hub-black-hm-g01d.html"
             }
           ]
         },
@@ -23783,65 +23624,38 @@
           "title": "攝影機 · Aqara G350",
           "table": {
             "head": [
-              "",
-              "G350 · 選",
-              "Tapo C225 · 次選"
+              "項目",
+              "型號 · 位置",
+              "約價"
             ],
             "rows": [
               [
-                "三台約價",
-                "約 S$1,683（含變壓器、512GB 卡）",
-                "約 S$906（含卡，附變壓器）"
+                "攝影機 ×3",
+                "Aqara Camera Hub G350 · 客餐廳、廚房、小孩房天花",
+                "S$897"
               ],
               [
-                "隱私模式",
-                "鏡頭捲進機身",
-                "鏡頭轉進機身"
+                "變壓器 ×3",
+                "Apple 20W USB-C（英規）",
+                "S$87"
               ],
               [
-                "Wi-Fi",
-                "2.4 和 5 GHz",
-                "只有 2.4 GHz"
+                "記憶卡 ×3",
+                "SanDisk High Endurance 512GB microSD",
+                "S$698.70"
               ],
               [
-                "回家觸發",
-                "每人各一份自動化",
-                "任何一人離家就解除隱私"
-              ],
-              [
-                "家人回放",
-                "管理員和成員兩種角色",
-                "要給管理員權限"
-              ],
-              [
-                "跟 Aqara 場景",
-                "同一套",
-                "不能連動"
-              ],
-              [
-                "天花倒裝",
-                "可翻轉；沒附支架；預設點會跑掉",
-                "官方支援吸頂"
+                "合計",
+                "",
+                "約 S$1,683"
               ]
             ]
           },
-          "text": "・三台 Aqara Camera Hub G350：客餐廳、廚房（女傭房門那端往外拍）、小孩房（窗邊天花角、背對窗）\n・每個位置天花內 13A 插座＋Apple 20W USB-C 變壓器；走 Wi-Fi，不拉 Cat6\n・三台都 24 小時錄影像加聲音，只存 microSD，不上雲、不付月費；鏡頭可遠端轉動\n・回家時隱私模式：鏡頭捲進機身、停止錄影；場景可只關其中幾台\n・用 Aqara App，跟 Zigbee 開關同一套場景；家人遠端看即時與回放，分管理員和成員\n・不用 Apple Home 管攝影機：HKSV 只錄片段存 iCloud，回家關鏡頭也得在 Aqara App 做\n・不開 RTSP；裝好實測：隱私模式鏡頭完全收起、Apple 20W 穩定供電、倒裝後預設點（已知 bug）\n・依 MOM 規定告知 helper 每台位置，連同錄音\n・玄關、女傭房、浴室、客房、主臥、書房、走廊、陽台不裝",
+          "text": "・走 Wi-Fi，24 小時錄影像加聲音到 microSD，不上雲\n・有人在家時鏡頭收起；每位家人各建到家／離家自動化（Aqara App）\n・依 MOM 規定告知 helper 每台位置與錄音",
           "sources": [
             {
               "label": "Aqara · G350 產品頁",
               "url": "https://www.aqara.com/en/product/camera-hub-g350/"
-            },
-            {
-              "label": "Gizmodo · G350 評測",
-              "url": "https://gizmodo.com/aqara-camera-hub-g350-review-an-excellent-indoor-matter-camera-2000748785"
-            },
-            {
-              "label": "Aqara 論壇 · G350 倒裝預設點 bug",
-              "url": "https://forum.aqara.com/t/g350-bug-preset-inverted-when-mounted-upside-down/306980"
-            },
-            {
-              "label": "TP-Link · Tapo C225",
-              "url": "https://www.tp-link.com/sg/products/details/tapo-c225.html"
             },
             {
               "label": "Apple · 20W USB-C 變壓器",
@@ -23864,15 +23678,15 @@
         },
         {
           "id": "todo",
-          "title": "待確認",
-          "text": "・弱電箱：ONT 已裝在大門左側 DB 凹位旁的櫃子，路由器與 PoE 交換器放同處；StarHub 開通時確認不會換成光貓路由一體機\n・攝影機吸頂支架（1/4\"）還沒找到合適商品\n・各房有沒有假天花；沒有就做到頂的窗簾盒\n・客廳 Tripp Trapp 拉出後距玻璃約 10，會碰窗簾：用餐時收椅，或窗簾盒改 15\n・走道口 190 櫃最上格：放 U7 Lite（Ø17.2），格內淨寬、淨高 ≥ 20"
+          "title": "待辦",
+          "text": "・買攝影機吸頂支架（1/4\"）\n・StarHub 開通：保留現有光纖 ONT，不換成路由一體機"
         }
       ]
     }
   },
   "smart": {
     "title": "智能家居",
-    "summary": "Apple Home 管燈與場景（Apple TV 4K 有線當中樞，HomePod mini 待命）；Aqara Hub M3 以 Zigbee 帶場景按鈕、感應器與燈條；攝影機用 Aqara App；牆面開關由 Patrick 規劃。",
+    "summary": "Apple Home 為主 App：HomePod mini 當中樞；Aqara Hub M3 橋接 Zigbee 按鈕、感應器與燈條；攝影機用 Aqara App。",
     "research": "smart-home",
     "categories": [
       {
@@ -23881,37 +23695,17 @@
         "kinds": [
           "hub"
         ],
-        "pick": "Apple TV 4K 有線接電視櫃當家居中樞（HomePod mini 待命）＋Aqara Hub M3 當 Zigbee 骨幹",
+        "pick": "HomePod mini（已有）＋Aqara Hub M3",
         "options": [
           {
-            "name": "HomePod mini（已有）+ Aqara Hub M3",
+            "name": "HomePod mini（已有）",
             "verdict": "pick",
-            "summary": "HomePod mini 待命中樞與音響；M3 把 Aqara 設備橋接進 Apple Home",
-            "details": "- Apple TV 加入後自動成為主中樞，HomePod mini 轉待命\n- 內建 Thread 邊界路由器與 Matter 控制器；Adaptive Lighting 可用它當中樞\n- 只有 Wi-Fi、沒有網口：放客廳中央、靠近 AP，不塞進封閉櫃\n- Hub M3 S$289：Zigbee、Thread、Matter，可 PoE 供電；用 HomeKit QR 加入 Apple Home，不要再用 Matter 加一次\n- M3 的 Thread 加入 Apple 現有網路，避免分裂成兩個 Thread 網"
+            "summary": "Apple Home 中樞"
           },
           {
-            "name": "Apple TV 4K（4th gen）有線版",
+            "name": "Aqara Hub M3",
             "verdict": "pick",
-            "summary": "S$399；有線接電視櫃 5 口交換器，比只有 Wi-Fi 的 HomePod mini 穩",
-            "details": "- Gigabit Ethernet，A19 晶片\n- 買了它自動成為主中樞，HomePod mini 轉待命，等於備援\n- 放電視櫃中格、插 S-20；網路線接左格 5 口交換器（佔 1 埠）"
-          },
-          {
-            "name": "Samsung The Frame 內建 Apple TV App／SmartThings",
-            "verdict": "no",
-            "summary": "Apple TV App 只是串流 App，不能當 Apple Home 中樞或 Thread 邊界路由；SmartThings 是第二套 App",
-            "details": "- 電視上的 Apple TV App 只能看片、買片，AirPlay 2 只能投影或播音樂\n- Samsung 電視不會出現在 Apple Home 的家居中樞清單\n- The Frame 自帶 SmartThings 中樞（含 Matter／Thread），但會變成第二套生態，不需要用"
-          },
-          {
-            "name": "第二台 HomePod mini",
-            "verdict": "no",
-            "summary": "現在不需要：一次只有一台主中樞，M3 已是第二個 Thread 邊界路由；想要臥室音響時再買",
-            "details": "- Apple 自動選一台當主中樞，其餘只是待命\n- 本案以 Zigbee 為骨幹，Thread 設備很少，不需要加 Thread 路由"
-          },
-          {
-            "name": "iPad / Aqara Hub M2",
-            "verdict": "no",
-            "summary": "iPad 不能當新架構的家居中樞；M2 沒有 Thread 與 Matter 控制器",
-            "details": "- iPad 在 Apple Home 新架構下已不支援當中樞（待確認最新 iOS）\n- M2 較舊，沒有 PoE、沒有 Thread"
+            "summary": "S$289；電視櫃左端格，網路線接 5 口交換器；用 HomeKit QR 加入 Apple Home，不要再用 Matter 加一次"
           }
         ]
       },
@@ -23924,43 +23718,13 @@
           "hub",
           "run"
         ],
-        "pick": "UniFi：弱電箱放 UCG Ultra＋TP-Link TL-SG1005P，U7 Lite ×3（190 櫃、走廊、主臥）各一條 Cat6 PoE，電視櫃 5 口交換器；Wi-Fi 家／家電／訪客；約 S$801",
+        "pick": "弱電箱：光纖 ONT＋UCG Ultra＋TL-SG1005P；U7 Lite ×3（190 櫃、走廊、主臥門）PoE；電視櫃 5 口交換器；約 S$801",
         "options": [
           {
-            "verdict": "pick",
             "name": "UCG Ultra＋TL-SG1005P＋U7 Lite ×3＋5 口交換器",
-            "summary": "約 S$801；手機 App 管、不用一直開著的電腦；訪客 Wi-Fi 獨立網段；AP 33 mm 薄",
-            "details": "- 弱電箱：光纖 ONT（已裝）→ UCG Ultra（S$219，路由＋UniFi 設定中心）→ TL-SG1005P（S$70，4 埠 PoE+，65 W）\n- AP1 走道口 190 櫃（U7 Lite S$164）：直立鎖在最上格背板、盤面朝客廳\n- AP2 走廊（U7 Lite S$164）：三間臥室門正中\n- AP3 主臥門扇上方假天花（U7 Lite S$164）\n- PoE：AP ×3 × 13 W＝39／65 W\n- UCG Ultra 4 個 LAN：PoE 交換器、電視櫃、客房 D-02、書房 D-03\n- 電視櫃 5 口交換器（約 S$20，插電）：電視、PS5 Pro、Hub M3、Apple TV\n- 不網管交換器會直接轉送 VLAN 封包，訪客網段照樣能用；不用買 S$186 的 USW Lite 8 PoE\n- 設定一次：開家／家電（勾 IoT 相容模式）／訪客三個 Wi-Fi；在 M3 的 Network Information 查 Zigbee 頻道（使用者改不了），三台 AP 的 2.4 GHz 鎖在避開它、彼此不重疊的頻道，20 MHz；關韌體自動更新與夜間換頻道；手機連一次訪客，確認拿到訪客網段 IP\n- StarHub 5 Gbps 附的 TP-Link HB615 不用，收好"
-          },
-          {
-            "verdict": "alt",
-            "name": "UniFi U7 Pro",
-            "summary": "S$329／顆，多 6 GHz；6 GHz 穿混凝土更差；三顆 63 W，貼近 TL-SG1005P 的 65 W",
-            "details": "- 6 GHz 穿牆比 5 GHz 弱，主臥床頭約 −57 dBm\n- 同樣吸頂、同一條 Cat6，日後直接替換"
-          },
-          {
-            "verdict": "no",
-            "name": "U7 Lite ×3＋TL-SG1005P＋Mac mini 跑 UniFi OS Server",
-            "summary": "約 S$582，便宜 S$219；但停電後 Mac 卡在登入畫面，管理軟體要手動更新、還是搶先體驗版",
-            "details": "- 訪客只擋同一台 AP 上的互連，不是獨立網段\n- 不符合「設好就不用管」"
-          },
-          {
-            "verdict": "no",
-            "name": "TP-Link Deco X50-PoE ×3（AP 模式）",
-            "summary": "約 S$569；68.6 mm 厚；新加坡版 V1 韌體不能鎖 2.4 GHz 頻道",
-            "details": "- 頻道自動跳，撞到 Zigbee 只能碰運氣\n- 關 Allow Local Access 可隔離訪客，但有用戶回報關掉後整個上不了網"
-          },
-          {
-            "verdict": "no",
-            "name": "TP-Link Omada EAP613 ×3＋免費雲端管理",
-            "summary": "約 S$514；Wi-Fi 6；免費雲端版能否逐台鎖頻道查不到",
-            "details": "- 33.6 mm；可隔離訪客\n- 靠 TP-Link 雲端"
-          },
-          {
-            "verdict": "no",
-            "name": "UCG Ultra＋USW Lite 8 PoE＋U7 Lite ×3＋Flex Mini（原規劃）",
-            "summary": "S$944，比選定方案貴 S$143，多的功能用不到",
-            "details": "- USW Lite 8 PoE S$186、USW Flex Mini S$47"
+            "verdict": "pick",
+            "summary": "約 S$801；UI Store SG 買",
+            "details": "- 弱電箱：UniFi Cloud Gateway Ultra S$219、TP-Link TL-SG1005P S$70\n- U7 Lite ×3（S$164／顆）：AP1 走道口 190 櫃最上格（直立、盤面朝客廳）、AP2 走廊、AP3 主臥門上方天花\n- 電視櫃：5 口交換器（一般款，如 TP-Link TL-SG105，約 S$20）→ 電視、PS5 Pro、Hub M3\n- 設定：Wi-Fi 家／家電（勾 IoT 相容模式）／訪客；三台 AP 的 2.4 GHz 鎖在避開 Zigbee、彼此不重疊的頻道（20 MHz）；關韌體自動更新與夜間換頻道\n- StarHub 附的 TP-Link HB615 不用，收好（合約結束可能要還）"
           }
         ]
       },
@@ -23970,13 +23734,12 @@
         "kinds": [
           "scene"
         ],
-        "pick": "大門場景按鈕：Aqara Wireless Remote Switch H1 (Double Rocker)；牆面開關位置、鍵數與型號由 Patrick 規劃",
+        "pick": "大門：Aqara Wireless Remote Switch H1 (Double Rocker)",
         "options": [
           {
             "name": "Aqara Wireless Remote Switch H1 (Double Rocker) · WRS-R02",
             "verdict": "pick",
-            "summary": "大門場景按鈕：S$45，Harvey Norman SG；Zigbee 進 M3，Apple Home 每鍵可設場景",
-            "details": "- 單擊、雙擊、長按、雙鍵同按，最多 7 個場景\n- 鈕扣電池約 5 年，免拉線；可鎖在開關盒上或背膠\n- 建議：左鍵單擊「離家」關全屋燈與插座，右鍵單擊「回家」"
+            "summary": "S$45，Harvey Norman SG；左鍵「離家」關全屋燈與插座、右鍵「回家」；雙擊、長按在 Apple Home 自訂"
           }
         ]
       },
@@ -23987,43 +23750,13 @@
           "camera",
           "ceiling-power"
         ],
-        "pick": "Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房）吸頂；24 小時錄影像加聲音到 microSD，回家鏡頭收起；用 Aqara App；約 S$1,683",
+        "pick": "Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房）吸頂，Wi-Fi，錄到 microSD，用 Aqara App；約 S$1,683",
         "options": [
           {
-            "verdict": "pick",
             "name": "Aqara Camera Hub G350 ×3",
-            "summary": "三台 S$897；回家時鏡頭捲進機身、停止錄影；2.4／5 GHz；跟 Aqara 開關同一套場景",
-            "details": "- 配件：Apple 20W USB-C 變壓器（英規）×3 S$87；SanDisk High Endurance 512GB microSD ×3 S$698.70；吸頂支架（1/4\"）未找到合適商品\n- 三台都 24 小時錄影像加聲音，只存 microSD，不上雲、不付月費\n- 鏡頭可遠端轉動；家人遠端看即時與回放，分管理員和成員\n- 隱私模式：場景可只關其中幾台；每人各建一份到家／離家自動化（「最後一人離開」是實驗功能）\n- 不用 Apple Home 管：HKSV 只錄片段存 iCloud\n- 不開 RTSP；記憶卡佔大半花費，512GB 是上限不是必須\n- 裝好實測：鏡頭完全收起、Apple 20W 穩定供電、倒裝後預設點會跑掉（已知 bug）"
-          },
-          {
-            "verdict": "alt",
-            "name": "TP-Link Tapo C225",
-            "summary": "三台加記憶卡約 S$906（附變壓器）：預算最優先時選",
-            "details": "- 只有 2.4 GHz；任何一人離家就解除隱私\n- 家人看回放要給管理員權限；不能跟 Aqara 場景連動"
-          },
-          {
-            "verdict": "no",
-            "name": "Aqara Camera E1",
-            "summary": "三台 S$297；隱私模式只是轉向，鏡頭還看得到",
-            "details": "- 只有 2.4 GHz"
-          },
-          {
-            "verdict": "no",
-            "name": "UniFi Protect",
-            "summary": "可轉的機型三台功耗超過錄影主機供電，也做不到回家自動關",
-            "details": "- 要另加錄影主機"
-          },
-          {
-            "verdict": "no",
-            "name": "Reolink",
-            "summary": "沒有回家自動進隱私模式",
-            "details": "- 不符合回家關鏡頭的需求"
-          },
-          {
-            "verdict": "no",
-            "name": "Eufy",
-            "summary": "2022 年有沒開雲端也上傳資料的紀錄",
-            "details": "- 隱私紀錄不及格"
+            "verdict": "pick",
+            "summary": "三台 S$897；有人在家時鏡頭收起、停止錄影",
+            "details": "- 另買：20W USB-C 變壓器（英規、有 Safety Mark 即可）×3；SanDisk High Endurance 512GB microSD ×3 S$698.70；吸頂支架（1/4\"）待找\n- 設定：每位家人各建一份到家／離家自動化；家人分管理員／成員\n- 依 MOM 規定告知 helper 每台位置與錄音"
           }
         ]
       },
@@ -24033,25 +23766,12 @@
         "kinds": [
           "socket"
         ],
-        "pick": "TP-Link Tapo P110M：英規 13A、Matter 直進 Apple Home、本地保固 36 個月",
+        "pick": "TP-Link Tapo P110M（英規 13A、Matter）",
         "options": [
           {
             "name": "TP-Link Tapo P110M",
             "verdict": "pick",
-            "summary": "S$19.90，Matter over Wi-Fi，有電量統計；只給風扇、除濕機、燈飾這類小負載",
-            "details": "- 不接冷氣、熱水器等馬達或壓縮機（>1/6 HP）\n- 用 Matter 加入 Apple Home，本機控制不靠雲端\n- 韌體更新可能要 Tapo App（待確認）"
-          },
-          {
-            "name": "Eve Energy (UK)",
-            "verdict": "alt",
-            "summary": "Matter over Thread，會加強 Thread 網；新加坡無代理，要進口，約價待確認",
-            "details": "- 日後 Thread 設備多了再考慮"
-          },
-          {
-            "name": "非 Matter 的 Wi-Fi 插座（如 Tapo P110）",
-            "verdict": "no",
-            "summary": "只能靠廠商雲端，進不了 Apple Home",
-            "details": "- 買時認明 Matter 標誌"
+            "summary": "S$19.90；只接風扇、除濕機、燈飾等小負載，不接冷氣、熱水器"
           }
         ]
       },
@@ -24059,25 +23779,12 @@
         "id": "light",
         "name": "燈光",
         "kinds": [],
-        "pick": "主照明用普通 LED 嵌燈；只有電視牆燈條、主臥床頭燈條用 Aqara LED Strip T1 調亮度",
+        "pick": "電視牆、主臥床頭燈條：Aqara LED Strip T1",
         "options": [
           {
-            "name": "普通嵌燈＋Aqara LED Strip T1",
+            "name": "Aqara LED Strip T1",
             "verdict": "pick",
-            "summary": "嵌燈壞了隨便換；燈條 S$69／2 m，Zigbee 進 M3，支援 HomeKit Adaptive Lighting",
-            "details": "- 燈條電源要常電，不接在開關後面；用無線按鈕或 Apple Home 控制\n- Adaptive Lighting 只在 M3 以 HomeKit 方式橋接時有\n- 燈條本身是 Zigbee 中繼"
-          },
-          {
-            "name": "Philips Hue",
-            "verdict": "alt",
-            "summary": "燈具選擇最多、品質最好；但要多一台 Hue Bridge 與一套 App",
-            "details": "- 想做整屋調色溫嵌燈時才值得"
-          },
-          {
-            "name": "智能燈泡裝在一般開關後／Wi-Fi 燈泡",
-            "verdict": "no",
-            "summary": "開關一關燈泡就離線；Wi-Fi 燈泡多靠雲端、佔 2.4 GHz",
-            "details": "- 兩套控制互相打架，家人與幫傭最容易出錯"
+            "summary": "S$69／2 m，Zigbee 進 M3；用 Apple Home 或按鈕控制"
           }
         ]
       },
@@ -24087,25 +23794,12 @@
         "kinds": [
           "scene"
         ],
-        "pick": "大門 Aqara 門窗感應器＋走廊、浴室 Motion Sensor P1，全走 Zigbee",
+        "pick": "大門 Aqara Door & Window Sensor；走廊、浴室 Aqara Motion Sensor P1",
         "options": [
           {
             "name": "Aqara Door & Window Sensor + Motion Sensor P1",
             "verdict": "pick",
-            "summary": "P1 S$39，電池約 5 年；用於夜燈與出門提醒（門開＋無人→提示按「離家」）",
-            "details": "- 和場景按鈕、燈條同一個 Zigbee 網，不用 Thread 路由\n- 門窗感應器新加坡價格待確認"
-          },
-          {
-            "name": "Aqara Presence Sensor FP2",
-            "verdict": "alt",
-            "summary": "毫米波，坐著不動也偵測得到；需插電、Wi-Fi",
-            "details": "- 客廳或浴室要「有人就不關燈」時加"
-          },
-          {
-            "name": "Aqara P2 系列（Thread）",
-            "verdict": "no",
-            "summary": "只走 Thread，電池設備要靠附近 Thread 路由；家中 Thread 設備少，不穩",
-            "details": "- 待 Thread 設備變多再換"
+            "summary": "P1 S$39；夜燈與出門提醒（門開＋無人 → 提示按「離家」）"
           }
         ]
       }
