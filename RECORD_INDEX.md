@@ -25,7 +25,7 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | LIV-01 | `living-cabinet` | 走道口 190 櫃 | 190 × 60 |
 | LIV-02 | `piano` | 鋼琴 | 130 × 61 |
 | LIV-03 | `tv-console` | 電視櫃 | 220 × 45 |
-| LIV-04 | `sofa` | 沙發 | 210 × 95 |
+| LIV-04 | `sofa` | 沙發 | 210 × 97 |
 | LIV-05 | `dining-table` | 餐桌 | 150 × 90 |
 | LIV-06 | `drying-rack` | 曬衣架 | 113 × 40 |
 | LIV-07 | `living-tv` | 電視 | 166.7 × 7.3 |
@@ -44,7 +44,6 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | MST-02 | `master-wardrobe-right` | 主臥右側衣櫃 | 90 × 60 |
 | MST-03 | `master-unlabelled-cross-cabinet` | 未標示櫃體 | 173 × 33 |
 | MST-04 | `master-bed` | 主臥床 | 200 × 220 |
-| MST-05 | `master-crib` | 床邊床 · 言言 | 170 × 60 |
 | BTH-01 | `bath1-mirror-cabinet` | 主浴洗手台＋鏡櫃 | 197.7 × 50 |
 | BTH-02 | `bath2-mirror-cabinet` | 衛浴 2 洗手台＋整面鏡櫃 | 169.8 × 57.2 |
 | KIT-05 | `kitchen-sink` | 水槽 | 61 × 50 |

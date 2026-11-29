@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": {
     "name": "SKG 空間規劃",
-    "revision": "R169",
+    "revision": "R170",
     "unit": "cm",
     "date": "2026-11-03"
   },
@@ -1685,23 +1685,23 @@
       "uncertainty_cm": null,
       "notes": "User-supplied sofa W 210 x D 95 (replaces the 195 x 80 plan symbol, source paths 592-610 omitted at build). Faces the TV, centred 162.5 cm from the glass (R77: moved 7.5 south with the 225 console; R89: TV axis 160, 2.5 off): north end 57.5 from the glass = 37.5 to the curtain pocket, south end 57.6 to the corridor line y263.8 (piano front); R129: back 100 from the east dining-chair backs (tucked), front 116.8 to the console front, back 123.1 from the dining-table east edge; seated eye (40 in front of the back) to the screen 208 = 1.09 x the 75\" diagonal, ~43 deg. Plan glyph is generic (arm/back widths not supplied).",
       "name": "沙發",
-      "source_note": "扶手、靠背寬度未定",
+      "source_note": "三人座電動，中間椅背可放下當桌",
       "dimensions": {
         "w": {
           "cm": 210,
           "status": "design"
         },
         "d": {
-          "cm": 95,
+          "cm": 97,
           "status": "design"
         }
       },
       "actual": {
         "w": 210,
-        "d": 95,
-        "h": null,
-        "brand": null,
-        "model": null
+        "d": 97,
+        "h": 100,
+        "brand": "NITORI",
+        "model": "N-Believa 3 N-Shield BE 電動沙發"
       },
       "code": "LIV-04"
     },
@@ -2434,59 +2434,6 @@
           ],
           "label": "35"
         }
-      ]
-    },
-    {
-      "id": "master-crib",
-      "code": "MST-05",
-      "room_id": "master",
-      "name": "床邊床 · 言言",
-      "label": "Co-sleeper",
-      "bounds_pt": [
-        185.52,
-        246.87,
-        233.71,
-        263.8
-      ],
-      "plan_horizontal_cm": 170,
-      "plan_vertical_cm": 60,
-      "nominal_width_cm": 170,
-      "nominal_depth_cm": 60,
-      "height_cm": null,
-      "status": "user-design",
-      "uncertainty_cm": null,
-      "notes": "Co-sleeper 60 x 170 for the owner's child, long side against the bed's south side from the head end (x 0-170 from the west wall), south edge on the wardrobe-zone line y263.8 (room depth 274.7 scaled = pocket 15 + bed 200 + crib 59.7). Not on the north side: there the bed would sit on the wardrobe line and cover the Bath 1 passage mouth (x 100-230) up to x220, leaving 10. Here the mouth stays open x170-230 = 60.",
-      "source_note": "言言的床 60 × 170",
-      "dimensions": {
-        "w": {
-          "cm": 170,
-          "status": "design"
-        },
-        "d": {
-          "cm": 60,
-          "status": "design"
-        }
-      },
-      "actual": {
-        "w": 170,
-        "d": 60,
-        "h": null,
-        "brand": null,
-        "model": null
-      },
-      "clearances": [
-        {
-          "line": [
-            233.71,
-            255.3,
-            250.68,
-            255.3
-          ],
-          "label": "60"
-        }
-      ],
-      "onlyMaster": [
-        "master-b"
       ]
     },
     {
@@ -5031,6 +4978,10 @@
     {
       "id": "C177",
       "text": "重點與全站減法：刪掉已過的日期、施工細節與待確認問題（交給 Patrick），只留屋主要決定、Patrick 會問的事；電磁爐、水槽可點進型錄"
+    },
+    {
+      "id": "C178",
+      "text": "全站精簡：調研只留結論；智能家居、電點、立面、待辦刪掉施工細節與過程；主臥只留方案 A；水槽圖刪掉 50／60 對照；中樞改 HomePod mini；沙發記為 NITORI N-Believa 3 電動沙發"
     }
   ],
   "measurement_policy": {
@@ -5285,53 +5236,6 @@
             {
               "label": "衣櫃門、外抽",
               "value": "朝兩櫃間走道開，不碰床"
-            }
-          ],
-          "build": [
-            "牆面貼壁布，不上漆",
-            "衣櫃層板底 LED＋人體感應",
-            "靠浴室那扇衣櫃門內貼全身鏡"
-          ]
-        }
-      },
-      {
-        "id": "master-b",
-        "name": "方案 B",
-        "layout": "master-b",
-        "plan": {
-          "watch": [
-            "陽台門只能從床尾進，可用玻璃約 35 → 側身進出"
-          ],
-          "items": [
-            {
-              "label": "床",
-              "value": "220 × 200",
-              "object": "master-bed"
-            },
-            {
-              "label": "言言的床",
-              "value": "60 × 170",
-              "object": "master-crib"
-            },
-            {
-              "label": "左衣櫃",
-              "value": "90 × 60 · 落地門",
-              "object": "master-wardrobe-left"
-            },
-            {
-              "label": "右衣櫃",
-              "value": "90 × 60 · 外抽 ×3＋高門",
-              "object": "master-wardrobe-right"
-            }
-          ],
-          "clearances": [
-            {
-              "label": "床尾走道",
-              "value": "70"
-            },
-            {
-              "label": "言言的床到右衣櫃",
-              "value": "60 · 衛浴 1 入口"
             }
           ],
           "build": [
@@ -9091,9 +8995,9 @@
             84,
             -6,
             194,
-            366
+            128
           ],
-          "aria": "水槽俯視：Franke Box BXX 210-54（盆 54、外框 58）置中於 71.9 水槽櫃，下方為盆寬 50、60",
+          "aria": "水槽俯視：Franke Box BXX 210-54（盆 54、外框 58）置中於 71.9 水槽櫃",
           "items": [
             {
               "el": "rect",
@@ -9777,1347 +9681,9 @@
               "stroke-dasharray": "1 .8"
             },
             {
-              "el": "text",
-              "x": 87,
-              "y": 127,
-              "font-size": 7.8,
-              "fill": "#7f8c84",
-              "label": "盆寬 50（外框 54）",
-              "font-weight": 600
-            },
-            {
-              "el": "text",
-              "x": 87,
-              "y": 134.2,
-              "font-size": 6.2,
-              "fill": "#9aa39d",
-              "label": "每側 7.15",
-              "font-weight": 600
-            },
-            {
-              "el": "rect",
-              "x": 86,
-              "y": 138,
-              "width": 186.0,
-              "height": 4,
-              "fill": "url(#elev-wall)"
-            },
-            {
-              "el": "rect",
-              "x": 192.5,
-              "y": 138,
-              "width": 60.0,
-              "height": 4,
-              "fill": "#e3edf0",
-              "stroke": "#9fb7bf",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 86,
-              "y1": 142,
-              "x2": 272.0,
-              "y2": 142,
-              "stroke": "#2f443c",
-              "stroke-width": 0.6
-            },
-            {
-              "el": "rect",
-              "x": 136.85,
-              "y": 140.6,
-              "width": 14.6,
-              "height": 1.4,
-              "fill": "#c96f4a"
-            },
-            {
-              "el": "text",
-              "x": 144.15,
-              "y": 147.4,
-              "font-size": 5.6,
-              "fill": "#c96f4a",
-              "label": "S-25",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "text",
-              "x": 193.7,
-              "y": 147.4,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "外窗 60"
-            },
-            {
-              "el": "rect",
-              "x": 86,
-              "y": 142,
-              "width": 174.5,
-              "height": 60,
-              "fill": "#c9c5bb",
-              "fill-opacity": 0.45
-            },
-            {
-              "el": "line",
-              "x1": 86,
-              "y1": 202,
-              "x2": 260.5,
-              "y2": 202,
-              "stroke": "#2f443c",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "rect",
-              "x": 86,
-              "y": 142,
-              "width": 19,
-              "height": 60,
-              "fill": "none",
-              "stroke": "#b9c2bb",
-              "stroke-width": 0.22,
-              "stroke-dasharray": "1.6 1"
-            },
-            {
-              "el": "rect",
-              "x": 105,
-              "y": 142,
-              "width": 20,
-              "height": 60,
-              "fill": "none",
-              "stroke": "#b9c2bb",
-              "stroke-width": 0.22,
-              "stroke-dasharray": "1.6 1"
-            },
-            {
-              "el": "rect",
-              "x": 125,
-              "y": 142,
-              "width": 63.6,
-              "height": 60,
-              "fill": "none",
-              "stroke": "#b9c2bb",
-              "stroke-width": 0.22,
-              "stroke-dasharray": "1.6 1"
-            },
-            {
-              "el": "text",
-              "x": 115.0,
-              "y": 188,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "拉籃",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "text",
-              "x": 156.8,
-              "y": 188,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "洗碗機",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "rect",
-              "x": 188.6,
-              "y": 142,
-              "width": 71.9,
-              "height": 60,
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.3,
-              "stroke-dasharray": "1.6 1"
-            },
-            {
-              "el": "rect",
-              "x": 125,
-              "y": 142,
-              "width": 1.8,
-              "height": 60,
-              "fill": "#d3c4aa",
-              "fill-opacity": 0.35
-            },
-            {
-              "el": "rect",
-              "x": 186.8,
-              "y": 142,
-              "width": 1.8,
-              "height": 60,
-              "fill": "#d3c4aa",
-              "fill-opacity": 0.35
-            },
-            {
-              "el": "rect",
-              "x": 188.6,
-              "y": 142,
-              "width": 1.8,
-              "height": 60,
-              "fill": "#d3c4aa",
-              "fill-opacity": 0.9
-            },
-            {
-              "el": "rect",
-              "x": 258.7,
-              "y": 142,
-              "width": 1.8,
-              "height": 60,
-              "fill": "#d3c4aa",
-              "fill-opacity": 0.9
-            },
-            {
-              "el": "rect",
-              "x": 190.4,
-              "y": 142,
-              "width": 7.15,
-              "height": 60,
-              "fill": "#3f7d58",
-              "fill-opacity": 0.16
-            },
-            {
-              "el": "rect",
-              "x": 251.55,
-              "y": 142,
-              "width": 7.15,
-              "height": 60,
-              "fill": "#3f7d58",
-              "fill-opacity": 0.16
-            },
-            {
-              "el": "rect",
-              "x": 86,
-              "y": 146.25,
-              "width": 8.5,
-              "height": 52,
-              "fill": "#2e3532",
-              "rx": 1.2
-            },
-            {
-              "el": "rect",
-              "x": 260.5,
-              "y": 142,
-              "width": 11.5,
-              "height": 65,
-              "fill": "#fbfaf5"
-            },
-            {
-              "el": "line",
-              "x1": 260.5,
-              "y1": 142,
-              "x2": 260.5,
-              "y2": 207,
-              "stroke": "#2f443c",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "line",
-              "x1": 260.5,
-              "y1": 207,
-              "x2": 272.0,
-              "y2": 207,
-              "stroke": "#2f443c",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "text",
-              "x": 266.25,
-              "y": 174.5,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "電器櫃",
-              "text-anchor": "middle",
-              "writing-mode": "tb"
-            },
-            {
-              "el": "rect",
-              "x": 197.55,
-              "y": 150,
-              "width": 54,
-              "height": 45,
-              "fill": "none",
-              "stroke": "#2f443c",
-              "stroke-width": 0.35,
-              "stroke-dasharray": "1.4 .9",
-              "rx": 0.6
-            },
-            {
-              "el": "rect",
-              "x": 199.55,
-              "y": 152,
-              "width": 50,
-              "height": 41,
-              "fill": "#e4e6e2",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.45,
-              "rx": 1.2
-            },
-            {
-              "el": "circle",
-              "cx": 224.55,
-              "cy": 170.45,
-              "r": 4.5,
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.35
-            },
-            {
-              "el": "circle",
-              "cx": 224.55,
-              "cy": 170.45,
-              "r": 1.6,
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "rect",
-              "x": 195.55,
-              "y": 157,
-              "width": 2,
-              "height": 3,
-              "fill": "#a96f47",
-              "fill-opacity": 0.75
-            },
-            {
-              "el": "rect",
-              "x": 195.55,
-              "y": 185,
-              "width": 2,
-              "height": 3,
-              "fill": "#a96f47",
-              "fill-opacity": 0.75
-            },
-            {
-              "el": "rect",
-              "x": 251.55,
-              "y": 157,
-              "width": 2,
-              "height": 3,
-              "fill": "#a96f47",
-              "fill-opacity": 0.75
-            },
-            {
-              "el": "rect",
-              "x": 251.55,
-              "y": 185,
-              "width": 2,
-              "height": 3,
-              "fill": "#a96f47",
-              "fill-opacity": 0.75
-            },
-            {
-              "el": "line",
-              "x1": 224.55,
-              "y1": 146.0,
-              "x2": 224.55,
-              "y2": 167.0,
-              "stroke": "#2f443c",
-              "stroke-width": 0.7
-            },
-            {
-              "el": "circle",
-              "cx": 224.55,
-              "cy": 146.0,
-              "r": 1.75,
-              "fill": "#2f443c"
-            },
-            {
-              "el": "circle",
-              "cx": 224.55,
-              "cy": 167.0,
-              "r": 1.1,
-              "fill": "none",
-              "stroke": "#2f443c",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "text",
-              "x": 226.75,
-              "y": 159.0,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "龍頭"
-            },
-            {
-              "el": "line",
-              "x1": 199.55,
-              "y1": 186,
-              "x2": 249.55,
-              "y2": 186,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "line",
-              "x1": 199.55,
-              "y1": 184.7,
-              "x2": 199.55,
-              "y2": 187.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "line",
-              "x1": 249.55,
-              "y1": 184.7,
-              "x2": 249.55,
-              "y2": 187.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 224.55,
-              "y": 184.8,
-              "font-size": 6.4,
-              "fill": "#a96f47",
-              "label": "盆內 50 × 41",
-              "text-anchor": "middle",
-              "font-weight": 600
-            },
-            {
-              "el": "line",
-              "x1": 144.15,
-              "y1": 157,
-              "x2": 199.55,
-              "y2": 157,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 144.15,
-              "y1": 155.7,
-              "x2": 144.15,
-              "y2": 158.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 199.55,
-              "y1": 155.7,
-              "x2": 199.55,
-              "y2": 158.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 145.65,
-              "y": 155.8,
-              "font-size": 5.8,
-              "fill": "#a96f47",
-              "label": "S-25 → 盆緣 55.4",
-              "text-anchor": "start"
-            },
-            {
-              "el": "line",
-              "x1": 190.4,
-              "y1": 210,
-              "x2": 197.55,
-              "y2": 210,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 190.4,
-              "y1": 208.7,
-              "x2": 190.4,
-              "y2": 211.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 197.55,
-              "y1": 208.7,
-              "x2": 197.55,
-              "y2": 211.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 189.4,
-              "y": 211.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "7.15",
-              "text-anchor": "end"
-            },
-            {
-              "el": "line",
-              "x1": 197.55,
-              "y1": 210,
-              "x2": 251.55,
-              "y2": 210,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 197.55,
-              "y1": 208.7,
-              "x2": 197.55,
-              "y2": 211.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 251.55,
-              "y1": 208.7,
-              "x2": 251.55,
-              "y2": 211.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 224.55,
-              "y": 208.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "外框 54",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "line",
-              "x1": 251.55,
-              "y1": 210,
-              "x2": 258.7,
-              "y2": 210,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 251.55,
-              "y1": 208.7,
-              "x2": 251.55,
-              "y2": 211.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 258.7,
-              "y1": 208.7,
-              "x2": 258.7,
-              "y2": 211.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 259.7,
-              "y": 211.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "7.15",
-              "text-anchor": "start"
-            },
-            {
-              "el": "line",
-              "x1": 188.6,
-              "y1": 219,
-              "x2": 260.5,
-              "y2": 219,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "line",
-              "x1": 188.6,
-              "y1": 217.7,
-              "x2": 188.6,
-              "y2": 220.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "line",
-              "x1": 260.5,
-              "y1": 217.7,
-              "x2": 260.5,
-              "y2": 220.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 224.55,
-              "y": 217.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "水槽櫃 71.9 · 內淨 68.3",
-              "text-anchor": "middle",
-              "font-weight": 600
-            },
-            {
-              "el": "line",
-              "x1": 94.5,
-              "y1": 228,
-              "x2": 199.55,
-              "y2": 228,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 94.5,
-              "y1": 226.7,
-              "x2": 94.5,
-              "y2": 229.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 199.55,
-              "y1": 226.7,
-              "x2": 199.55,
-              "y2": 229.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 147.03,
-              "y": 226.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "備菜 105.05（爐緣 → 開孔緣）",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "line",
-              "x1": 249.55,
-              "y1": 228,
-              "x2": 260.5,
-              "y2": 228,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 249.55,
-              "y1": 226.7,
-              "x2": 249.55,
-              "y2": 229.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 260.5,
-              "y1": 226.7,
-              "x2": 260.5,
-              "y2": 229.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 261.5,
-              "y": 229.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "10.95",
-              "text-anchor": "start"
-            },
-            {
-              "el": "line",
-              "x1": 199.55,
-              "y1": 193,
-              "x2": 199.55,
-              "y2": 229.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.15,
-              "stroke-dasharray": "1 .8"
-            },
-            {
-              "el": "line",
-              "x1": 249.55,
-              "y1": 193,
-              "x2": 249.55,
-              "y2": 229.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.15,
-              "stroke-dasharray": "1 .8"
-            },
-            {
-              "el": "text",
-              "x": 87,
-              "y": 247,
-              "font-size": 7.8,
-              "fill": "#7f8c84",
-              "label": "盆寬 60（外框 64）",
-              "font-weight": 600
-            },
-            {
-              "el": "text",
-              "x": 87,
-              "y": 254.2,
-              "font-size": 6.2,
-              "fill": "#b5483a",
-              "label": "每側 2.15",
-              "font-weight": 600
-            },
-            {
-              "el": "rect",
-              "x": 86,
-              "y": 258,
-              "width": 186.0,
-              "height": 4,
-              "fill": "url(#elev-wall)"
-            },
-            {
-              "el": "rect",
-              "x": 192.5,
-              "y": 258,
-              "width": 60.0,
-              "height": 4,
-              "fill": "#e3edf0",
-              "stroke": "#9fb7bf",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 86,
-              "y1": 262,
-              "x2": 272.0,
-              "y2": 262,
-              "stroke": "#2f443c",
-              "stroke-width": 0.6
-            },
-            {
-              "el": "rect",
-              "x": 136.85,
-              "y": 260.6,
-              "width": 14.6,
-              "height": 1.4,
-              "fill": "#c96f4a"
-            },
-            {
-              "el": "text",
-              "x": 144.15,
-              "y": 267.4,
-              "font-size": 5.6,
-              "fill": "#c96f4a",
-              "label": "S-25",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "text",
-              "x": 193.7,
-              "y": 267.4,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "外窗 60"
-            },
-            {
-              "el": "rect",
-              "x": 86,
-              "y": 262,
-              "width": 174.5,
-              "height": 60,
-              "fill": "#c9c5bb",
-              "fill-opacity": 0.45
-            },
-            {
-              "el": "line",
-              "x1": 86,
-              "y1": 322,
-              "x2": 260.5,
-              "y2": 322,
-              "stroke": "#2f443c",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "rect",
-              "x": 86,
-              "y": 262,
-              "width": 19,
-              "height": 60,
-              "fill": "none",
-              "stroke": "#b9c2bb",
-              "stroke-width": 0.22,
-              "stroke-dasharray": "1.6 1"
-            },
-            {
-              "el": "rect",
-              "x": 105,
-              "y": 262,
-              "width": 20,
-              "height": 60,
-              "fill": "none",
-              "stroke": "#b9c2bb",
-              "stroke-width": 0.22,
-              "stroke-dasharray": "1.6 1"
-            },
-            {
-              "el": "rect",
-              "x": 125,
-              "y": 262,
-              "width": 63.6,
-              "height": 60,
-              "fill": "none",
-              "stroke": "#b9c2bb",
-              "stroke-width": 0.22,
-              "stroke-dasharray": "1.6 1"
-            },
-            {
-              "el": "text",
-              "x": 115.0,
-              "y": 308,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "拉籃",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "text",
-              "x": 156.8,
-              "y": 308,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "洗碗機",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "rect",
-              "x": 188.6,
-              "y": 262,
-              "width": 71.9,
-              "height": 60,
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.3,
-              "stroke-dasharray": "1.6 1"
-            },
-            {
-              "el": "rect",
-              "x": 125,
-              "y": 262,
-              "width": 1.8,
-              "height": 60,
-              "fill": "#d3c4aa",
-              "fill-opacity": 0.35
-            },
-            {
-              "el": "rect",
-              "x": 186.8,
-              "y": 262,
-              "width": 1.8,
-              "height": 60,
-              "fill": "#d3c4aa",
-              "fill-opacity": 0.35
-            },
-            {
-              "el": "rect",
-              "x": 188.6,
-              "y": 262,
-              "width": 1.8,
-              "height": 60,
-              "fill": "#d3c4aa",
-              "fill-opacity": 0.9
-            },
-            {
-              "el": "rect",
-              "x": 258.7,
-              "y": 262,
-              "width": 1.8,
-              "height": 60,
-              "fill": "#d3c4aa",
-              "fill-opacity": 0.9
-            },
-            {
-              "el": "rect",
-              "x": 190.4,
-              "y": 262,
-              "width": 2.15,
-              "height": 60,
-              "fill": "#b5483a",
-              "fill-opacity": 0.16
-            },
-            {
-              "el": "rect",
-              "x": 256.55,
-              "y": 262,
-              "width": 2.15,
-              "height": 60,
-              "fill": "#b5483a",
-              "fill-opacity": 0.16
-            },
-            {
-              "el": "rect",
-              "x": 86,
-              "y": 266.25,
-              "width": 8.5,
-              "height": 52,
-              "fill": "#2e3532",
-              "rx": 1.2
-            },
-            {
-              "el": "rect",
-              "x": 260.5,
-              "y": 262,
-              "width": 11.5,
-              "height": 65,
-              "fill": "#fbfaf5"
-            },
-            {
-              "el": "line",
-              "x1": 260.5,
-              "y1": 262,
-              "x2": 260.5,
-              "y2": 327,
-              "stroke": "#2f443c",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "line",
-              "x1": 260.5,
-              "y1": 327,
-              "x2": 272.0,
-              "y2": 327,
-              "stroke": "#2f443c",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "text",
-              "x": 266.25,
-              "y": 294.5,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "電器櫃",
-              "text-anchor": "middle",
-              "writing-mode": "tb"
-            },
-            {
-              "el": "rect",
-              "x": 192.55,
-              "y": 270,
-              "width": 64,
-              "height": 45,
-              "fill": "none",
-              "stroke": "#2f443c",
-              "stroke-width": 0.35,
-              "stroke-dasharray": "1.4 .9",
-              "rx": 0.6
-            },
-            {
-              "el": "rect",
-              "x": 194.55,
-              "y": 272,
-              "width": 60,
-              "height": 41,
-              "fill": "#e4e6e2",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.45,
-              "rx": 1.2
-            },
-            {
-              "el": "circle",
-              "cx": 224.55,
-              "cy": 290.45,
-              "r": 4.5,
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.35
-            },
-            {
-              "el": "circle",
-              "cx": 224.55,
-              "cy": 290.45,
-              "r": 1.6,
-              "fill": "none",
-              "stroke": "#7f8c84",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "rect",
-              "x": 190.55,
-              "y": 277,
-              "width": 2,
-              "height": 3,
-              "fill": "#a96f47",
-              "fill-opacity": 0.75
-            },
-            {
-              "el": "rect",
-              "x": 190.55,
-              "y": 305,
-              "width": 2,
-              "height": 3,
-              "fill": "#a96f47",
-              "fill-opacity": 0.75
-            },
-            {
-              "el": "rect",
-              "x": 256.55,
-              "y": 277,
-              "width": 2,
-              "height": 3,
-              "fill": "#a96f47",
-              "fill-opacity": 0.75
-            },
-            {
-              "el": "rect",
-              "x": 256.55,
-              "y": 305,
-              "width": 2,
-              "height": 3,
-              "fill": "#a96f47",
-              "fill-opacity": 0.75
-            },
-            {
-              "el": "line",
-              "x1": 224.55,
-              "y1": 266.0,
-              "x2": 224.55,
-              "y2": 287.0,
-              "stroke": "#2f443c",
-              "stroke-width": 0.7
-            },
-            {
-              "el": "circle",
-              "cx": 224.55,
-              "cy": 266.0,
-              "r": 1.75,
-              "fill": "#2f443c"
-            },
-            {
-              "el": "circle",
-              "cx": 224.55,
-              "cy": 287.0,
-              "r": 1.1,
-              "fill": "none",
-              "stroke": "#2f443c",
-              "stroke-width": 0.4
-            },
-            {
-              "el": "text",
-              "x": 226.75,
-              "y": 279.0,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "龍頭"
-            },
-            {
-              "el": "line",
-              "x1": 194.55,
-              "y1": 306,
-              "x2": 254.55,
-              "y2": 306,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "line",
-              "x1": 194.55,
-              "y1": 304.7,
-              "x2": 194.55,
-              "y2": 307.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "line",
-              "x1": 254.55,
-              "y1": 304.7,
-              "x2": 254.55,
-              "y2": 307.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 224.55,
-              "y": 304.8,
-              "font-size": 6.4,
-              "fill": "#a96f47",
-              "label": "盆內 60 × 41",
-              "text-anchor": "middle",
-              "font-weight": 600
-            },
-            {
-              "el": "line",
-              "x1": 144.15,
-              "y1": 277,
-              "x2": 194.55,
-              "y2": 277,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 144.15,
-              "y1": 275.7,
-              "x2": 144.15,
-              "y2": 278.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 194.55,
-              "y1": 275.7,
-              "x2": 194.55,
-              "y2": 278.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 145.65,
-              "y": 275.8,
-              "font-size": 5.8,
-              "fill": "#a96f47",
-              "label": "S-25 → 盆緣 50.4",
-              "text-anchor": "start"
-            },
-            {
-              "el": "line",
-              "x1": 190.4,
-              "y1": 330,
-              "x2": 192.55,
-              "y2": 330,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 190.4,
-              "y1": 328.7,
-              "x2": 190.4,
-              "y2": 331.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 192.55,
-              "y1": 328.7,
-              "x2": 192.55,
-              "y2": 331.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 189.4,
-              "y": 331.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "2.15",
-              "text-anchor": "end"
-            },
-            {
-              "el": "line",
-              "x1": 192.55,
-              "y1": 330,
-              "x2": 256.55,
-              "y2": 330,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 192.55,
-              "y1": 328.7,
-              "x2": 192.55,
-              "y2": 331.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 256.55,
-              "y1": 328.7,
-              "x2": 256.55,
-              "y2": 331.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 224.55,
-              "y": 328.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "外框 64",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "line",
-              "x1": 256.55,
-              "y1": 330,
-              "x2": 258.7,
-              "y2": 330,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 256.55,
-              "y1": 328.7,
-              "x2": 256.55,
-              "y2": 331.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 258.7,
-              "y1": 328.7,
-              "x2": 258.7,
-              "y2": 331.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 259.7,
-              "y": 331.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "2.15",
-              "text-anchor": "start"
-            },
-            {
-              "el": "line",
-              "x1": 188.6,
-              "y1": 339,
-              "x2": 260.5,
-              "y2": 339,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "line",
-              "x1": 188.6,
-              "y1": 337.7,
-              "x2": 188.6,
-              "y2": 340.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "line",
-              "x1": 260.5,
-              "y1": 337.7,
-              "x2": 260.5,
-              "y2": 340.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.5
-            },
-            {
-              "el": "text",
-              "x": 224.55,
-              "y": 337.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "水槽櫃 71.9 · 內淨 68.3",
-              "text-anchor": "middle",
-              "font-weight": 600
-            },
-            {
-              "el": "line",
-              "x1": 94.5,
-              "y1": 348,
-              "x2": 194.55,
-              "y2": 348,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 94.5,
-              "y1": 346.7,
-              "x2": 94.5,
-              "y2": 349.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 194.55,
-              "y1": 346.7,
-              "x2": 194.55,
-              "y2": 349.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 144.53,
-              "y": 346.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "備菜 100.05（爐緣 → 開孔緣）",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "line",
-              "x1": 254.55,
-              "y1": 348,
-              "x2": 260.5,
-              "y2": 348,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 254.55,
-              "y1": 346.7,
-              "x2": 254.55,
-              "y2": 349.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "line",
-              "x1": 260.5,
-              "y1": 346.7,
-              "x2": 260.5,
-              "y2": 349.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.3
-            },
-            {
-              "el": "text",
-              "x": 261.5,
-              "y": 349.8,
-              "font-size": 6.2,
-              "fill": "#a96f47",
-              "label": "5.95",
-              "text-anchor": "start"
-            },
-            {
-              "el": "line",
-              "x1": 194.55,
-              "y1": 313,
-              "x2": 194.55,
-              "y2": 349.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.15,
-              "stroke-dasharray": "1 .8"
-            },
-            {
-              "el": "line",
-              "x1": 254.55,
-              "y1": 313,
-              "x2": 254.55,
-              "y2": 349.3,
-              "stroke": "#a96f47",
-              "stroke-width": 0.15,
-              "stroke-dasharray": "1 .8"
-            },
-            {
               "el": "rect",
               "x": 90,
-              "y": 354.4,
+              "y": 115.4,
               "width": 2,
               "height": 3,
               "fill": "#a96f47",
@@ -11126,7 +9692,7 @@
             {
               "el": "text",
               "x": 94,
-              "y": 357,
+              "y": 118,
               "font-size": 5.6,
               "fill": "#7f8c84",
               "label": "虛線 = 下嵌外框（在檯面下）"
@@ -22895,38 +21461,6 @@
         "notes": "・微波爐"
       },
       {
-        "id": "sock-bed-n-b",
-        "code": "S-03",
-        "kind": "socket",
-        "x": 187.3,
-        "y": 198.674,
-        "place": "主臥床頭 · 靠陽台側",
-        "mount": 100,
-        "name": "插座 · 床頭靠陽台",
-        "notes": "・床頭充電，在床寬內",
-        "use": "床頭",
-        "gang": 1,
-        "onlyMaster": [
-          "master-b"
-        ]
-      },
-      {
-        "id": "sock-bed-s-b",
-        "code": "S-04",
-        "kind": "socket",
-        "x": 187.3,
-        "y": 228.445,
-        "place": "主臥床頭 · 靠言言的床那側",
-        "mount": 100,
-        "name": "插座 · 床頭靠言言的床",
-        "notes": "・床頭充電、床頭燈條；言言站在小床裡搆不到",
-        "use": "床頭、床頭燈條",
-        "gang": 2,
-        "onlyMaster": [
-          "master-b"
-        ]
-      },
-      {
         "id": "sock-purifier-1",
         "code": "S-07",
         "kind": "socket",
@@ -24064,9 +22598,9 @@
   "research": {
     "drying-rack": {
       "title": "客廳陽台電動曬衣架",
-      "updated": "2026-10-29",
-      "summary": "選 YU HOME SMARTLUX LITE（S$549 含安裝）。因為機身 113 × 40 × 6.6 最薄、放得進櫃門與吊扇之間，沒有風扇和電熱，雙色溫燈可調亮度、有遙控；和淘寶米家智能双控晾衣机 2 加運費、安裝同價位，還有到府保固。",
-      "body": "## 結論\n- **選：YU HOME SMARTLUX LITE**（S$549，原價 S$899，含混凝土天花安裝；yuhome.com.sg）— 113 × 40 × 6.6，一體晾衣框不伸縮，長度固定，放得進櫃門與吊扇之間 117；25 W 雙色溫燈可調亮度；無風扇、無電熱；2 年到府保固、馬達 5 年。\n- **備選：米家智能双控晾衣机 2**（众筹 ¥1,399，到手約 S$420–575）— 燈最強：50 W、3000 lm、2700–5700K、顯色 97；7 cm 厚、兩支杆分開升降。問題是亮度和色溫官方寫明只在米家 App 調 → 選它就在安裝時用 App 設好 2700K 與亮度一次，之後遙控只開關燈。\n- **兩款正面比較**：都夠薄、都無電熱、價格同級；SMARTLUX LITE 勝在長度確定、本地安裝與保固、燈控不靠 App；米家勝在燈更亮更暖、晾杆可伸縮。\n- **不選：Aqara 智能晾衣机 H1** — 唯一查證遙控有亮度±、色溫±鍵，但有風干、烘干、UV，750 W，9.5 cm。\n- **不選：米家智能晾衣机 2／3、米家智能双控晾衣机（一代）、米家智能晾衣机 Pro** — 調光調色都在 App，遙控只有 4 個基本鍵；晾衣机 2 厚 9.1 cm。\n- **不選：米家智能晾衣机 1S、米家智能隐形晾衣机 双杆2.4米、米家智能晾衣机 3 Max** — 1S 厚 9.9 cm；另兩款 2.2–2.4 m 放不下。\n- **不選：Aqara 智能晾衣机 Lite、邦先生 轻空 M31C** — Lite 20 W 單色溫；M31C 調光只在 App／語音。\n- **不選：Philips 3000 Series SDR301、松下 JM-BB6AW／JM-EN6UW** — Philips 遙控只開關燈；松下只在中國經銷商安裝，遙控按鍵未公開。\n- **不選：PRISM+ Solaris XL、Steigen Solar、GoodLiving Platinum Mini 2.0、GoodWife Lite Mini** — 前三款有風扇和電熱；GoodWife 晾桿伸到 180。\n- 好太太、晾霸、九牧、云米、欧普、鸿蒙智选：公開規格查無「薄、無電熱、遙控調光」的款式；米家智能晾衣机 3C 柔光版查無官方規格。\n\n## 評判標準\n- **無風扇、無電熱**：只當晾衣架和陽台燈，多數衣物烘乾。\n- **燈控不靠 App**：遙控器或牆面按鍵能開關燈，最好能調亮度與色溫。\n- **厚度 ≤ 8–10 cm**：天花是外露混凝土，機身一眼看得到。\n- **長度 ≤ 117**：東西向（平行玻璃門），靠櫃那端離櫃門 20，另一端離吊扇葉 ≥ 30。\n- **燈亮且暖**：≥ 2000 lm、可到 3000K 以下，兼當陽台主燈。\n- **到手總價**：機器、GST、運費、安裝全部加起來比。\n\n## 比較\n| 項目 | SMARTLUX LITE | 双控晾衣机 2 | Aqara H1 |\n|---|---|---|---|\n| 厚度 | 6.6 cm | 7 cm | 9.5 cm |\n| 機身 | 113 × 40 | 約 115 × 45 | 128 × 31.5 |\n| 晾杆 | 一體框 113 | 2 杆可伸縮 | 145–247 |\n| 風扇／電熱 | 無 | 無 | 有，750 W |\n| 燈 | 25 W 雙色溫 | 50 W 3000 lm | 18 W |\n| 色溫 | 雙色，K 未公布 | 2700–5700K | 可調 |\n| 遙控調光 | 待確認 | 否，App | 是，±鍵 |\n| 其他 | 藍牙喇叭 | 洗完自動降 | UV 消毒 |\n| 到手價 | S$549 含安裝 | S$420–575 | 不考慮 |\n| 保固 | 2 年到府 | 無 | 無 |\n\n## 要先做的事\n- **下單前（我方 WhatsApp YU HOME）**：要遙控器正反面照片，確認有亮度與色溫鍵；沒有就改米家智能双控晾衣机 2。\n- **下單**：yuhome.com.sg 買 SMARTLUX LITE；預約安裝寫明「外露混凝土天花、長邊平行玻璃門、靠櫃那端離收納櫃門 20、置中於 165 深度」。天花高於 2.8 m 加 S$160。\n- **電源（告訴 Patrick）**：沒有電熱，一般 13A 插座就夠，不用 FCU。從 S-09 插座迴路用 PVC 線槽上天花，到曬衣架中間上方，裝 IP66 戶外型 13A 插座；線槽漆成天花色。\n- **遙控器**：貼在陽台門邊牆上，離地 120。\n- **向 MCST 提交裝修申請**，寫明陽台天花鑽孔與外露線槽。\n\n## 風險與待確認\n- **遙控按鍵**：官網列出可調亮度、遙控、App，按鍵配置未公布，待確認。\n- **色溫**：只寫雙色溫，K 值與流明未公布；25 W 約 2000–2500 lm（估）。\n- **晾衣量**：框長 113、不伸縮，適合 1–2 人；大被子要對折掛。\n- **開放陽台**：YU HOME 寫明室內用，有遮蔽的戶外可裝；機身放在雨淋不到的內側。\n- **MCST 規定**：by-laws 可能限制陽台晾衣，待確認。\n\n## 控制與電源（已查證）\n- **SMARTLUX LITE**：附遙控；官網另列 App，但升降與開關燈都在遙控上；內建藍牙喇叭可不用。\n- **米家智能双控晾衣机 2**：官方發布寫明「米家 App 亮度無級調節、2700k~5700k 色溫多檔切換」；遙控只做升降與開關燈。\n- **電源**：YU HOME 接受燈位（6 A）或一般插座；P-06 從 S-09 插座迴路接出，不接吊扇點，關閉由配電箱斷路器。\n\n## 為什麼不在意新加坡保固\n- 這次買新加坡貨不是為了保固，是因為同價：SMARTLUX LITE 到手 **S$549**，含安裝與 GST。\n- 淘寶米家智能双控晾衣机 2：¥1,399 ≈ S$252，加 GST S$23、海運 S$45–100、師傅安裝 S$100–200，約 **S$420–575**，還要自己找人裝、換英規插頭。",
+      "updated": "2026-11-29",
+      "summary": "建議 YU HOME SMARTLUX LITE（S$549 含安裝）：113 × 40 × 6.6 最薄、無風扇無電熱、遙控開燈；備選米家智能双控晾衣机 2。",
+      "body": "## 結論\n- **建議：YU HOME SMARTLUX LITE**（S$549 含安裝，[yuhome.com.sg](https://yuhome.com.sg/products/automated-laundry-system-smartlux-lite)）— 113 × 40 × 6.6，放得進櫃門與吊扇之間；無風扇、無電熱；25 W 雙色溫燈、遙控；2 年到府保固。\n- **備選：米家智能双控晾衣机 2**（淘寶，到手約 S$420–575）— 燈最亮（50 W、2700–5700K），但調光調色只在米家 App，要自己找人裝。\n- **不選**：Aqara 智能晾衣机 H1（有風干烘干、厚 9.5）；PRISM+ Solaris XL、Steigen、GoodLiving（有風扇與電熱）。\n\n## 比較\n| 項目 | SMARTLUX LITE | 双控晾衣机 2 | Aqara H1 |\n|---|---|---|---|\n| 厚度 | 6.6 | 7 | 9.5 |\n| 風扇／電熱 | 無 | 無 | 有 |\n| 燈控 | 遙控 | App | 遙控 |\n| 到手價 | S$549 含安裝 | S$420–575 | — |",
       "sources": [
         {
           "title": "YU HOME SMARTLUX LITE",
@@ -24089,196 +22623,44 @@
           "url": "https://finance.sina.com.cn/tech/digi/2026-09-20/doc-inisnssw6532462.shtml"
         },
         {
-          "title": "IT之家：米家智能双控晾衣机",
-          "url": "https://www.ithome.com/0/802/875.htm"
-        },
-        {
-          "title": "蘇寧：米家智能双控晾衣机 MJLYJ4QC 規格",
-          "url": "https://m.suning.com/product/0010359293/12439343072.html"
-        },
-        {
-          "title": "IT之家：米家智能晾衣机 2",
-          "url": "https://www.ithome.com/0/865/916.htm"
-        },
-        {
-          "title": "IT之家：米家智能晾衣机 3",
-          "url": "https://www.ithome.com/0/941/031.htm"
-        },
-        {
-          "title": "IT之家：米家智能晾衣机 1S",
-          "url": "https://www.ithome.com/0/957/811.htm"
-        },
-        {
-          "title": "新浪眾測：米家智能晾衣机 Pro 遙控器",
-          "url": "https://zhongce.sina.com.cn/interface/article/view/149750/"
-        },
-        {
-          "title": "Miot Spec：米家智能隐形晾衣机 双杆2.4米",
-          "url": "https://home.miot-spec.com/p/xiaomi.airer.sg24"
-        },
-        {
           "title": "Aqara 智能晾衣机 H1 說明書",
           "url": "https://static-resource.aqara.com/temp/%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%9AAqara%E6%99%BA%E8%83%BD%E6%99%BE%E8%A1%A3%E6%9C%BAH1%E8%AF%B4%E6%98%8E%E4%B9%A6_1656555931326.pdf"
         },
         {
-          "title": "OFweek：Aqara 智能晾衣机 H1 發布",
-          "url": "https://smarthome.ofweek.com/2022-06/ART-91000-8200-30565748.html"
-        },
-        {
-          "title": "Aqara 智能晾衣机 Lite 說明書",
-          "url": "https://cdn.aqara.com/cdn/website/mainland/static/lodash-4.17.15/Aqara%E6%99%BA%E8%83%BD%E6%99%BE%E8%A1%A3%E6%9C%BA%20Lite%20%E8%AF%B4%E6%98%8E%E4%B9%A6%20.pdf"
-        },
-        {
-          "title": "新浪眾測：邦先生 轻空 M31C",
-          "url": "https://zhongce.sina.com.cn/article/view/122197/"
-        },
-        {
-          "title": "Philips 3000 Series 智能晾衣架 SDR301",
-          "url": "https://www.philips.com.cn/c-p/SDR301AIW0_93/3000-series-smart-drying-rack"
-        },
-        {
-          "title": "什麼值得買：松下晾衣架",
-          "url": "https://www.smzdm.com/ju/sp7qr0r/"
-        },
-        {
-          "title": "什麼值得買：2025 電動晾衣架選購",
-          "url": "https://post.smzdm.com/p/ago55xd3/"
-        },
-        {
-          "title": "GoodWife Lite Mini",
-          "url": "https://goodwife.sg/products/lite-mini-1"
-        },
-        {
-          "title": "GoodLiving Platinum Mini 2.0 (HipVan)",
-          "url": "https://hipvan.com/products/goodliving-platinum-mini-2-0-laundry-rack-ceramic-white"
-        },
-        {
-          "title": "TheSmartLocal: Steigen laundry racks",
-          "url": "https://thesmartlocal.com/read/steigen/"
-        },
-        {
           "title": "PRISM+ Solaris XL",
           "url": "https://prismplus.sg/products/prism-solaris-xl"
-        },
-        {
-          "title": "Uchify: condo by-laws (balcony laundry bans)",
-          "url": "https://uchify.com/ridiculous-condo-by-laws/"
         }
       ]
     },
     "kitchen-sink": {
       "title": "廚房水槽選型",
       "updated": "2026-11-29",
-      "summary": "已買 Franke Box BXX 210-54（不鏽鋼下嵌，S$486）：盆 54 × 41 × 深 20、外框 58 × 45，71.9 水槽櫃外框兩側各 5.15；備菜 103.05；沒有龍頭孔，龍頭在盆後另開檯面孔。",
-      "body": "## 屋主決定（2026-11-29）\n- **已買 Franke Box BXX 210-54**，不鏽鋼單槽、預拉絲 N4，S$486（Franke 新加坡網店）。下嵌在岩板下。\n- 圖面已照它畫：盆 54 置中於水槽櫃 71.9（中心離門端 224.55），外框 58 兩側各 5.15；備菜改以開孔緣計 103.05，開孔緣到電器櫃 8.95；S-25 不動（離爐 42.35、離水槽開孔 46.1）。\n\n| 項目 | 規格（Franke 官方） |\n|---|---|\n| 盆內 | 54 × 41，深 20 |\n| 外框 | 58 × 45 |\n| 最小櫃 | 60（水槽櫃 71.9，內淨 68.3 ✓） |\n| 安裝 | Flushmount／Slimtop／Undermount；用下嵌 |\n| 固定 | Fastfix |\n| 龍頭孔 | 無：檯面另開孔 |\n| 排水 | 3½\"，手動排水組＋存水彎隨附 |\n\n- **交給石材廠**：照 Franke 原廠樣板開下嵌孔（約盆內 54 × 41），盆後置中鑽龍頭孔（中心離牆 4）。\n\n---\n以下為決定前的紀錄。\n\n> ⚠️ 2026-11-29：已定**不鏽鋼下嵌**（品牌待定），以下 BLANCO／Franke 比較為舊資料。\n\n## 盆寬 50／55／60（水槽區「水槽寬度比較」俯視圖）\n| 方案 | 盆內 × 外框 | 71.9 櫃 | 備菜 |\n|---|---|---|---|\n| **A 55（建議）** | 55 × 59 | ✓ 每側餘 2.65 | 100.55 |\n| B 50 | 50 × 54 | ✓ 每側餘 5.15 | 103.05 |\n| C 60 | 60 × 64 | ✗ 只餘 0.15，櫃 +5 | 98.05 |\n\n- **選 A 55**：Ø28 湯鍋連耳 38 放進去旁邊還有 17 可沖；B 只多 2.5 備菜。\n- 算法：內淨 71.9 − 1.8 × 2 = 68.3；外框 = 盆內 + 4；夾具每側 2。\n\n## 結論\n- **建議：BLANCO PLEON 6（white 521683）**（新加坡售價待確認；Blanco 經銷商 Hoe Kee）— 檯上式 SILGRANIT 單槽，盆內 54.5 × 40、深 22；盆緣蓋住岩板切口，不用磨切口邊；後緣整條龍頭平台自帶龍頭孔。\n- **顏色**：white 521683 附 3½\" InFino 排水組；soft white 527772 是「for coloured components」版，不附排水組，要另買配色排水組件。\n- **備選（原建議）：Franke Box BXX 210/110-54（127.0677.190）**（S$650／Econflo，網店顯示缺貨）— 想要不鏽鋼、下嵌、不怕重鍋敲時選它。盆 54 × 41、深 20，R12；龍頭要另在檯面開孔。\n- **不選：Franke Maris MRG 110-62** — 下嵌，官方要求檯面 ≥ 20 mm，1.2 岩板要加厚。\n- **不選：Blanco Solis 500-U、Subline 500-U** — 盆只有 50；Subline 500-U S$908 起。\n- **不選：Franke Mythos MYX 110-55、Box 210-72、Felix FEX 110-70、Solis 700-U** — 官方最小櫃 80，71.9 櫃放不下。\n\n## 評判標準\n- **盆內可用尺寸**：寬 ≥ 50、前後 ≥ 40、深 ≥ 18。Ø28 湯鍋連耳約 38，要能平放沖洗。\n- **櫃寬**：官方最小櫃 ≤ 71.9（水槽櫃 71.9）。PLEON 6 最小櫃 60，夠。\n- **配 1.2 岩板好不好做**：檯上式只切孔，切口被盆緣蓋住；下嵌要磨切口邊、黏固定件，岩板不是通體色還會露出切面。\n- **龍頭位置**：龍頭裝在水槽平台上，不用在岩板上再開孔。\n- **耐用與噪音**：花崗岩複合盆安靜、耐刮，但重鍋掉落可能崩角；不鏽鋼不怕敲、會有細刮痕。\n- **排水**：3½\" 排水；存水彎要有洗碗機排水接口。\n\n## 比較\n| 項目 | PLEON 6 | Box 54 | MRG 110-62 |\n|---|---|---|---|\n| 安裝 | 檯上式 | 下嵌 | 下嵌 |\n| 外框 | 61.5×51 | 58×45 | 65.3×43.3 |\n| 盆內 | 54.5×40×22 | 54×41×20 | 62×40×20 |\n| 轉角 | R15 | R12 | 待確認 |\n| 最小櫃 | 60 | 60 | 70 |\n| 材質 | SILGRANIT | 不鏽鋼 | Fragranite |\n| 龍頭孔 | 在水槽上 | 開檯面 | 開檯面 |\n| 檯面開孔 | 59.5×49 | 依樣板 | 依樣板 |\n| 新加坡價 | 待確認 | S$650 | 待確認 |\n\n## 要先做的事\n- **詢價下單**：WhatsApp Hoe Kee +65 8779 5626，報 BLANCO PLEON 6 white 521683 的價格與交期（官網只列 PLEON 8 S$642、PLEON 9 S$686，PLEON 6 要另問）。看實品：Hoe Kee Superstore，1 Jalan Berseh #01-09 to #01-13 New World Centre，每日 10:00–19:00。\n- **交給石材師傅**：用水槽隨附的樣板開孔 59.5 × 49；開孔前後的岩板窄條下方要有木作橫撐托住；盆緣下打中性矽利康封邊。\n- **交給木工**：水槽櫃頂部前後加兩條橫撐托岩板與水槽；洗碗機進排水管孔開在水槽櫃側板後方下緣；前半深層板避開存水彎。\n- **龍頭**：選單孔抽拉龍頭，裝在 PLEON 6 的龍頭孔；龍頭高度要避開窗扇開啟範圍。\n- **存水彎**：排水組不含存水彎，另買有洗碗機接口的款式。\n\n## 風險與待確認\n- PLEON 6 新加坡售價、現貨、保固**待確認**；歐洲參考價 €335（Hornbach 奧地利）。\n- 原廠固定夾適用的檯面厚度是否涵蓋 12 mm**待確認**；不涵蓋就由石材師傅在底面黏木條墊厚到夾具範圍。\n- PLEON 6 前後 51，檯面深度扣掉 51 後剩下的前後窄條要夠寬，檯面深度定案時一起核對。\n- 花崗岩複合盆重鍋掉落可能崩角。",
+      "summary": "已買 Franke Box BXX 210-54：不鏽鋼下嵌單槽，盆 54 × 41 × 深 20，外框 58 × 45；無龍頭孔，龍頭在盆後另開檯面孔。",
+      "body": "## 結論\n- **已買：Franke Box BXX 210-54**（S$486，[Franke 新加坡網店](https://shop.franke.sg/products/franke-box-kitchen-sink-stainless-steel-single-bowl-bwx-210-54)，自取）— 不鏽鋼下嵌，置中於水槽櫃 71.9；不鏽鋼不怕重鍋敲。\n- 盆內 54 × 41、深 20；外框 58 × 45；排水 3½\"，隨附排水組與存水彎。\n- 沒有龍頭孔：龍頭在盆後另開檯面孔。",
       "sources": [
         {
           "title": "Franke SG shop – Box BXX 210-54 (S$486)",
           "url": "https://shop.franke.sg/products/franke-box-kitchen-sink-stainless-steel-single-bowl-bwx-210-54"
         },
         {
-          "title": "BLANCO PLEON 6 white, with tap hole, cut-out 59.5 × 49 – Hornbach",
-          "url": "https://www.hornbach.at/p/spuele-blanco-pleon-6-510x615-mm-weiss/6666607/"
-        },
-        {
-          "title": "BLANCO PLEON 6 (527772, soft white, for coloured components) – blanco.com",
-          "url": "https://www.blanco.com/int/sinks/pleon/blancopleon6_232.755/527772"
-        },
-        {
-          "title": "Blanco Pleon 6 white 521683 (top-mount, InFino waste) – Sanitino",
-          "url": "https://www.sanitino.fi/en/blanco-pleon-6-silgranite-sink-62x51-cm-white-521683"
-        },
-        {
-          "title": "BLANCO Asia catalogue 2017 – PLEON 6 (continuous tap ledge)",
-          "url": "https://www.issuu.com/dexterton/docs/blanco-maincatalogueasia2017/164"
-        },
-        {
-          "title": "Hoe Kee – Blanco range (PLEON 8 / 9, Solis, Subline)",
-          "url": "https://www.hoekee.com.sg/brands/blanco.html"
-        },
-        {
-          "title": "Hoe Kee – showrooms",
-          "url": "https://www.hoekee.com.sg/our-showrooms"
-        },
-        {
           "title": "Franke SG – Box BXX 210/110-54 (127.0677.190)",
           "url": "https://www.franke.com/sg/en/home-solutions/products/maris/product-detail-page.html/127.0677.190.html"
-        },
-        {
-          "title": "Econflo – Franke Box 210-54",
-          "url": "https://econflo.com/products/franke-box-kitchen-sink-stainless-steel-single-bowl-bwx-210-54"
-        },
-        {
-          "title": "Econflo – Franke Singapore showrooms / exclusive distributor",
-          "url": "https://econflo.com/pages/franke-singapore-flagship-showroom-exclusive-distributor"
-        },
-        {
-          "title": "Franke SG – Box BXX 210/110-72 (127.0677.201)",
-          "url": "https://www.franke.com/sg/en/home-solutions/products/maris/product-detail-page.html/127.0677.201.html"
-        },
-        {
-          "title": "Franke SG – Maris MRG 110-62 (125.0686.724)",
-          "url": "https://www.franke.com/sg/en/home-solutions/products/kitchen-sinks/product-detail-page.html/125.0686.724.html"
-        },
-        {
-          "title": "Franke SG – Mythos MYX 110-55 (122.0601.341)",
-          "url": "https://www.franke.com/sg/en/home-solutions/products/kitchen-sinks/product-detail-page.html/122.0601.341.html"
-        },
-        {
-          "title": "Franke SG – Felix FEX 110-70 (122.0702.614)",
-          "url": "https://www.franke.com/sg/en/home-solutions/products/kitchen-sinks/product-detail-page.html/122.0702.614.html"
-        },
-        {
-          "title": "Appliances Direct – Blanco Solis 500-U 526122 specs",
-          "url": "https://www.appliancesdirect.co.uk/p/526122/blanco-526122-sink"
-        },
-        {
-          "title": "Appliances Direct – Blanco Solis 700-U 526125 specs",
-          "url": "https://www.appliancesdirect.co.uk/p/526125/blanco-526125-sink"
-        },
-        {
-          "title": "Hoe Kee – Blanco Subline 500-U",
-          "url": "https://www.hoekee.com.sg/brands/blanco/blanco-subline-500u-silgranit-sink.html"
         }
       ]
     },
     "smart-home": {
       "title": "全屋智能家居方案",
-      "updated": "2026-11-25",
-      "summary": "選 Apple Home 單一 App 管開關、燈與場景＋Aqara Hub M3 Zigbee 骨幹＋Apple TV 4K 有線當家居中樞（HomePod mini 待命）；攝影機 G350 ×3 用 Aqara App；網路用 UniFi Cloud Gateway Ultra＋TL-SG1005P 放弱電箱；大門裝 Wireless Remote Switch H1 場景按鈕；不買 UPS。",
-      "body": "## 結論\n> 2026-11-25：全屋牆面開關改由 Patrick 規劃位置、鍵數與型號；本頁原本的開關編號與位置已移除，其餘照舊。\n\n- **選：Apple Home 單一 App＋Aqara Hub M3（Zigbee 骨幹）＋Apple TV 4K 有線當家居中樞（S$399；已有的 HomePod mini 待命）** — 場景按鈕、感應器、燈條走 Zigbee 進 M3，以 HomeKit 橋接進 Apple Home；Apple TV 負責遠端、自動化、Thread 邊界路由與 Matter 控制。\n- **The Frame 不能取代中樞**：電視裡的 Apple TV 只是串流 App（加 AirPlay 2），Samsung 電視不會出現在 Apple Home 的家居中樞清單，也不是 Apple 的 Thread 邊界路由器；中樞只能是 HomePod、HomePod mini 或 Apple TV 盒子。The Frame 自帶 SmartThings 中樞（含 Matter／Thread），但那是第二套 App，不用。\n- **家居中樞：Apple TV 4K（第 4 代，A19，Wi-Fi + Ethernet，S$399）有線接電視櫃 5 口交換器（佔 1 埠）** — 有線比只有 Wi-Fi 的 HomePod mini 穩；它自動成為主中樞，HomePod mini 轉待命。放電視櫃中格、插 S-20。\n- **不加第二台 HomePod mini**：Apple 一次只用一台主中樞；M3 已是第二個 Thread 邊界路由器。想要臥室音響時再買。\n- **備選架構：全部 Matter over Thread 直連** — 86 盒 Thread 開關、英規 Thread 插座在新加坡幾乎沒有本地貨，等兩三年再轉。\n- **不選：Aqara Home 當主 App；再加 Hue／SwitchBot／Tuya 中樞** — 多一套帳號、多一個故障點。\n- **網路：UniFi Cloud Gateway Ultra＋TP-Link TL-SG1005P（弱電箱）＋U7 Lite ×3＋電視櫃 5 口交換器（約 S$801）** — UCG Ultra 取代 StarHub 附的 HB615 並跑 UniFi Network；細節見攝影機與 Wi-Fi 研究的決策文件；沒有 UniFi 閘道，AP 只能獨立模式逐顆設定、沒有快速漫遊與遠端管理。買：UI Store SG 官網，或授權經銷 Win-Pro（38 Jalan Pemimpin #07-04 M38）；未查到可看實機的門市。\n- **大門場景按鈕：Aqara Wireless Remote Switch H1 (Double Rocker)，S$45** — 每鍵單擊／雙擊／長按＋雙鍵同按，最多 7 個 Apple Home 場景；電池約 5 年，免拉線。\n- **不買 UPS**：新加坡 2024 年 SAIDI 0.26 分鐘／戶，一年平均停電不到 1 分鐘。\n- **攝影機不進 Apple Home**：Aqara Camera Hub G350 ×3 用 Aqara App，24 小時錄影像加聲音到 microSD、回家鏡頭收起；HKSV 只錄片段存 iCloud，不符合需求。\n- **各類**：開關由 Patrick 規劃後再定；攝影機 Aqara Camera Hub G350 ×3（Aqara App）；插座 Tapo P110M；燈 普通嵌燈＋Aqara LED Strip T1；感應器 Aqara 門窗＋Motion Sensor P1。\n\n## 評判標準\n- **斷網照常用**：牆上開關按下直接切電；場景按鈕由家居中樞（Apple TV）本機執行，不靠網際網路。\n- **單一 App、家人好分享**：日常只開 Apple Home，家人用 Apple 帳號邀請；只有攝影機用 Aqara App（管理員／成員）。\n- **新加坡現貨與保固**：BS 86 方盒、BS1363 插頭、本地 12–36 個月保固；水貨只在無替代時。\n- **中樞 ≤ 2 台**：Apple TV＋M3（HomePod mini 待命、G350 可當備援）；其他設備不得再要自己的中樞。\n- **Apple Home 原生功能**：Adaptive Lighting 要走 HomeKit 橋接（Matter 橋接會失去）。\n- **斷電恢復**：開關設斷電記憶，復電後燈保持關；不買 UPS（新加坡停電極少）。\n- **長期支援**：選已上市 ≥ 2 年、仍在更新的型號（H1、M3、G350）。\n\n## 比較\n| 標準 | Zigbee＋M3 | Thread 直連 | Aqara App |\n|---|---|---|---|\n| 日常 App | Apple Home | Apple Home | Aqara Home |\n| 中樞 | HomePod＋M3 | HomePod | M3 |\n| 斷網開燈 | 可 | 可 | 可 |\n| 86 盒開關 | H1 本地貨 | 幾乎無 | H1 本地貨 |\n| 自適應照明 | 有 | 有 | 無 |\n| 家人分享 | Apple 帳號 | Apple 帳號 | Aqara 帳號 |\n\n| 中樞 | HomePod mini | Apple TV 4K | The Frame |\n|---|---|---|---|\n| 當家居中樞 | 可 | 可 | 不可 |\n| Thread 邊界路由 | 有 | 有 | 僅 SmartThings |\n| 網路 | 只有 Wi-Fi | Ethernet | — |\n| 費用 | 已有 S$0 | S$399 | — |\n\n| 類別 | 選 | 約價 |\n|---|---|---|\n| 中樞 | Apple TV 4K＋Hub M3 | S$399＋S$289 |\n| 開關 | Patrick 規劃後再定 | — |\n| 場景按鈕 | Wireless Remote Switch H1 雙鍵 | S$45 |\n| 網路 | UCG Ultra＋U7 Lite ×3＋TL-SG1005P＋5 口交換器 | 約 S$801 |\n| 攝影機 ×3 | G350 ×3＋變壓器＋512GB 卡 | 約 S$1,683 |\n| 插座／燈條／感應器 | P110M／T1／P1 | S$19.90／69／39 |\n\n## 要先做的事\n- **開關**：位置、鍵數與型號由 Patrick 規劃；燈依燈光迴路分組。\n- **告訴電工（燈條與網路）**：燈條變壓器處留常電；M3 與 Apple TV 接電視櫃左格 5 口交換器（M3、交換器各用自己的變壓器，插 S-22）。\n- **Apple TV 4K**：有線接電視櫃交換器，加入後自動成為主中樞；HomePod mini 放客廳中央當待命中樞與音響。\n- **設定**：M3 用 HomeKit QR 加入 Apple Home，不再用 Matter 重複加；M3 的 Thread 加入 Apple 現有網路；在 M3 的 Network Information 查 Zigbee 頻道（使用者改不了），三台 AP 的 2.4 GHz 鎖在避開它、彼此不重疊的頻道，20 MHz；Apple TV、HomePod mini、插座放同一網段。\n- **大門場景按鈕**：Wireless Remote Switch H1 雙鍵，左鍵單擊「離家」（全屋燈、插座關），右鍵單擊「回家」，其餘自訂。\n\n## 風險與待確認\n> ⚠️ 中樞是有線 Apple TV：Wi-Fi 掉線時遠端與 Apple Home 自動化照常；HomePod mini 只有 Wi-Fi，只當待命。\n> ⚠️ HomePod mini 與 M3 都是 Thread 邊界路由器，M3 必須加入 Apple 網路，否則分裂成兩個 Thread 網。\n> ⚠️ Hub M3 是單點：壞了開關仍可手按，但 Aqara 設備（含場景按鈕）的 App 控制與自動化全停。\n- 攝影機 24 小時錄影靠 G350 的 microSD；HKSV 只錄事件，所以不用。\n- Apple Home 尚未支援 Matter 攝影機（2026-10，待確認）。\n- 攝影機：在 Aqara App 設「有人在家時隱私模式」（鏡頭收起、停止錄影），每人各建一份自動化。\n",
+      "updated": "2026-11-29",
+      "summary": "Apple Home 為唯一 App；已有的 HomePod mini 當家居中樞＋Aqara Hub M3 橋接 Zigbee；攝影機用 Aqara App；網路與攝影機見「攝影機與 Wi-Fi 配置」；不買 UPS。",
+      "body": "## 結論\n- **Apple Home 為唯一 App**：開關、燈、場景、感應器都進 Apple Home；家人用 Apple 帳號分享。\n- **中樞：HomePod mini（已有）＋Aqara Hub M3** — 不用另買；Zigbee 設備經 M3 以 HomeKit 橋接進 Apple Home。\n- **攝影機不進 Apple Home**：G350 用 Aqara App 才能 24 小時本機錄影；網路與攝影機見「攝影機與 Wi-Fi 配置」。\n- **不買 UPS**：新加坡一年平均停電不到 1 分鐘。\n\n## 購買清單\n| 類別 | 選 | 約價 |\n|---|---|---|\n| 中樞 | HomePod mini（已有）＋Aqara Hub M3 | S$289 |\n| 開關 | Patrick 規劃後再定 | — |\n| 大門場景按鈕 | Aqara Wireless Remote Switch H1 雙鍵 | S$45 |\n| 插座 | Tapo P110M | S$19.90 |\n| 燈條 | Aqara LED Strip T1 | S$69 |\n| 感應器 | Aqara Motion Sensor P1、門窗感應器 | S$39 起 |\n| 網路、攝影機 | 見「攝影機與 Wi-Fi 配置」 | 約 S$2,484 |\n\n- 買：Aqara、Tapo 在 Harvey Norman SG；Hub M3 在 Aqara 新加坡代理 PFE。",
       "sources": [
         {
           "title": "Apple: Set up HomePod, HomePod mini or Apple TV as a home hub",
           "url": "https://support.apple.com/en-asia/102557"
         },
         {
-          "title": "MacRumors: How AirPlay 2 and the Apple TV app work on a Samsung TV",
-          "url": "https://macrumors.com/2019/05/16/airplay-2-tv-app-samsung-tv"
-        },
-        {
-          "title": "Digital Trends: HomePod mini vs Apple TV 4K as a HomeKit hub",
-          "url": "https://www.digitaltrends.com/home/homepod-mini-vs-apple-tv-4k-homekit-hub/"
-        },
-        {
-          "title": "Matter-Smarthome: Samsung devices with a built-in Thread border router",
-          "url": "https://matter-smarthome.de/en/products/samsung-devices-with-a-built-in-thread-border-router/"
-        },
-        {
-          "title": "Matter Alpha: Apple TV 4K (4th generation)",
-          "url": "https://www.matteralpha.com/apple/apple-tv-4k-4th-generation-p5709"
-        },
-        {
-          "title": "EveryMac: Apple TV prices in Singapore",
-          "url": "https://everymac.com/devices/global-prices/all-msrp-apple-tv-prices-in-singapore.html"
-        },
-        {
           "title": "EveryMac: HomePod prices in Singapore",
           "url": "https://everymac.com/devices/global-prices/all-msrp-apple-homepod-prices-in-singapore.html"
-        },
-        {
-          "title": "The Star: Apple unveils new Apple TV 4K",
-          "url": "https://www.thestar.com.my/tech/tech-news/2026/10/14/apple-unveils-new-apple-tv-4k-priced-at-rm1349"
         },
         {
           "title": "HomeKit News: Aqara Hub M3 review",
@@ -24293,28 +22675,8 @@
           "url": "https://www.harveynorman.com.sg/smart-tech-and-phones/smart-home/smart-ligthing-and-plugs/aqara-h1-neutral-double-rocker-smart-wall-switch-white-ws-euk04.html"
         },
         {
-          "title": "Lester Chan: Aqara Smart Wall Switch Z1 Pro",
-          "url": "https://lesterchan.net/blog/2024/02/19/aqara-smart-wall-switch-z1-pro/"
-        },
-        {
-          "title": "Smart Secure: Aqara Light Switch H2 EU",
-          "url": "https://www.smart-secure.co.uk/product/aqara-light-switch-h2-eu/"
-        },
-        {
-          "title": "HomeKit News: SmartSetup Matter/Thread switches in Singapore",
-          "url": "https://homekitnews.com/2025/03/02/smartsetup-matter-thread-switches-available-in-singapore-uae/"
-        },
-        {
-          "title": "Apple Hacks: Matter 1.5 camera support and Apple Home",
-          "url": "https://www.apple-hacks.com/entry/matter-1-5-camera-support-apple-home"
-        },
-        {
           "title": "Harvey Norman SG: Tapo P110M",
           "url": "https://www.harveynorman.com.sg/computing/networking-en/switches-and-adapters/tp-link-tapo-p110m-mini-smart-wi-fi-energy-monitoring-plug-white.html"
-        },
-        {
-          "title": "Matter Alpha: Eve Energy (UK)",
-          "url": "https://www.matteralpha.com/evehome/eve-energy-u-k-p174"
         },
         {
           "title": "Harvey Norman SG: Aqara LED Strip T1",
@@ -24333,200 +22695,59 @@
           "url": "https://ema.gov.sg/resources/corporate-publications/annual-sustainability-report-2024-2025/building-resilient-energy-markets-and-systems"
         },
         {
-          "title": "UniFi Help: APs in standalone mode",
-          "url": "https://help.ui.com/hc/en-us/articles/12594679474071"
-        },
-        {
-          "title": "UI Store SG: UniFi Express 7 (S$340 incl. GST)",
-          "url": "https://sg.store.ui.com/sg/en/products/ux7"
-        },
-        {
-          "title": "Win-Pro: authorised Ubiquiti reseller Singapore",
-          "url": "https://shop.winpro.com.sg/blogs/news/ubiquiti-unifi-singapore"
-        },
-        {
           "title": "Aqara: Wireless Remote Switch H1",
           "url": "https://aqara.cn/eu/product/wireless-remote-switch-h1/"
         },
         {
           "title": "Harvey Norman SG: Aqara H1 wireless double rocker WRS-R02 (S$45)",
           "url": "https://www.harveynorman.com.sg/smart-tech-and-phones/smart-home/smart-ligthing-and-plugs/aqara-h1-wireless-double-rocker-remote-switch-white-wrs-r02.html"
-        },
-        {
-          "title": "Aqara: Camera Hub G350",
-          "url": "https://www.aqara.com/en/product/camera-hub-g350/"
-        },
-        {
-          "title": "TP-Link: TL-SG1005P",
-          "url": "https://www.tp-link.com/en/business-networking/soho-switch-poe/tl-sg1005p/"
         }
       ]
     },
     "helper-fan-light": {
       "title": "女傭房風扇與燈",
-      "updated": "2026-10-29",
-      "summary": "2026-11-25 起風扇與吸頂燈改為吸頂無葉風扇燈（見吊扇調研），本頁只剩 IKEA NYMÅNE 閱讀燈有效。原結論：Mistral MWF1454DR-G 壁扇、IKEA BARLAST 吸頂燈。",
-      "body": "> 2026-11-25 更新：風扇與吸頂燈已改為吸頂無葉風扇燈（見「吊扇調研」）；本頁只剩 NYMÅNE 閱讀壁燈有效。\n\n> 2026-11-25：全屋牆面開關改由 Patrick 規劃位置、鍵數與型號；本頁原本的開關編號與位置已移除，其餘照舊。\n\n## 結論\n- **吸頂風扇燈有問題 → 改用壁扇。**天花 240，站在床上頭頂約 213、舉手約 260；20 吋吸頂風扇燈高 21.5，扇葉底約 218，正在頭手高度。\n- **選風扇：Mistral MWF1454DR-G 14 吋 DC 壁扇**（S$129，Courts／Harvey Norman）— 33 寬塞得進床尾靠窗側；新加坡三腳插頭與 Safety Mark，不用轉接頭。\n- **選吸頂燈：IKEA BARLAST LED ceiling/wall lamp 25 cm 白色**（S$9.90，IKEA SG 505.259.96）— Ø25 × 6.7、910 lm、2700K、9.5 W、IP44，站著頭頂離燈約 20；單色溫、不可調光，H1 斷電再通電不跳色。\n- **不選：IKEA STOFTMOLN 24 cm** — IKEA SG 不賣。\n- **選閱讀燈：IKEA NYMÅNE Wall/reading lamp, wired-in inst**（S$25.90，不附燈泡）＋ SOLHETTA GU10 345 lm 可調光（S$4.90），獨立一路。\n- **風扇固定不擺頭：**14 吋的風吹到床頭已散開約 60–80 寬，蓋住床寬 107；擺頭只會一陣有一陣無。安裝時朝床中段、往下斜。\n- **開關：**H1 EU 有零線雙鍵支援「轉為無線開關」，右鍵在 Aqara Home 設成無線開關，用自動化切門邊開關的吸頂燈。\n- **不選：20 吋吸頂風扇燈（¥244）** — 開放扇葉在頭頂高度。\n- **不選：無葉／隱形扇葉風扇燈** — GONEO ATTO GF19AT 高 24.6、9 kg，多數 15–25 厚，一樣在頭頂高度。\n- **不選：三色變光吸頂燈** — 靠開關斷電切色，和 H1 智能開關衝突。\n\n## 評判標準\n- **站在床上安全**：頭頂 213 上方沒有會轉的東西；天花燈具 ≤ 7 厚\n- **風向**：從床尾沿床長吹，不近距離對臉\n- **尺寸**：風扇寬 ≤ 35，放得進吊櫃與窗簾之間\n- **到手總價**：淘寶價＋9% GST＋運費，對比新加坡價；新加坡貴 2 倍以上才選淘寶\n- **插頭與安規**：插電電器要新加坡三腳插頭與 Safety Mark\n- **乾淨**：插座藏在吊櫃上方，線不垂過床\n\n## 到手總價\n| 品項 | 新加坡 | 淘寶同級到手 | 結論 |\n|---|---|---|---|\n| 14 吋 DC 壁扇 | S$129 | 約 S$55–70 | 新加坡 |\n| 閱讀壁燈 | S$30.80 | 約 S$20–25 | IKEA |\n| 吸頂燈 | S$9.90 | 約 S$12–18 | IKEA |\n\n- 壁扇淘寶約 ¥200–300 一台，加 GST 與 3–4 kg 運費約 S$55–70，便宜一半；但是中國插頭、沒有 Safety Mark，要轉接頭插在床尾高處，不值得\n- 兩盞燈 IKEA 都不比淘寶貴；BARLAST 內建 LED 約 25,000 小時，壞了 S$9.90 整盞換\n\n## 要先做的事\n- 告訴電工：S-14 13A 帶開關，床尾牆吊櫃上方離地 220、離床側牆 75；開關常開\n- 壁扇離床側牆 17、離地 180–233，鎖進牆體，朝床中段往下斜\n- 床頭牆離地 100 留 NYMÅNE 線盒獨立一路；天花中央留吸頂燈出線另一路，BARLAST 為接線式，用 2 顆螺絲鎖天花\n- 吊櫃改 55 寬，靠門側牆\n\n## 風險與待確認\n- 床尾 35 上方有吊櫃與壁扇：坐著沒問題，站起來要在床中段\n- 窗扇若向內開會碰到壁扇，窗扇開法待確認\n- 淘寶價格是估算\n- BARLAST 是 IP44 浴室款，燈罩為乳白塑膠、外觀較樸素；門市庫存待確認\n",
+      "updated": "2026-11-29",
+      "summary": "風扇與吸頂燈改為吸頂無葉風扇燈（見吊扇調研）；閱讀燈：IKEA NYMÅNE 接線式＋SOLHETTA GU10。",
+      "body": "## 結論\n- **風扇與燈**：吸頂無葉風扇燈，全包覆、厚 ≤ 13，型號未定，見「女傭房吸頂風扇比較」。\n- **閱讀燈：IKEA NYMÅNE Wall/reading lamp, wired-in inst**（S$25.90，[IKEA SG](https://www.ikea.com/sg/en/p/nymane-wall-reading-lamp-wired-in-inst-white-90356963/)）＋SOLHETTA GU10 345 lm 2700K（S$4.90）。",
       "sources": [
-        {
-          "title": "Mistral MWF1454DR-G 14\" DC Wall Fan – Harvey Norman SG",
-          "url": "https://www.harveynorman.com.sg/home-appliances/fans/dc-motor-fans/mistral-mwf1454dr-g-14-dc-wall-fan-with-remote-control.html"
-        },
-        {
-          "title": "Mistral 14\" DC Wall Fan MWF1454DR-G – COURTS",
-          "url": "https://www.courts.com.sg/mistral-14-in-dc-wall-fan-with-remote-mwf1454dr-g-IP193786.html"
-        },
-        {
-          "title": "IKEA BARLAST LED ceiling/wall lamp, white, 25 cm – IKEA SG",
-          "url": "https://www.ikea.com/sg/en/p/barlast-led-ceiling-wall-lamp-white-50525996/"
-        },
         {
           "title": "IKEA NYMÅNE wall/reading lamp, wired-in – IKEA SG",
           "url": "https://www.ikea.com/sg/en/p/nymane-wall-reading-lamp-wired-in-inst-white-90356963/"
-        },
-        {
-          "title": "Aqara H1 with neutral double rocker – Convert to Wireless Switch",
-          "url": "https://www.smart-secure.co.uk/product/aqara-smart-wall-switch-h1-with-neutral-double-rocker/"
-        },
-        {
-          "title": "GONEO ATTO GF19AT bladeless ceiling fan – HomePro",
-          "url": "https://www.homepro.co.th/p/888232100001"
         }
       ]
     },
     "kef-audio": {
       "title": "電視牆喇叭與重低音配置",
-      "updated": "2026-11-05",
-      "summary": "選 KEF LS50 Wireless II 上 KEF S2 Floor Stand，放在電視櫃 A（220）兩端外側，重低音 KEF KC62 放右腳架外側。電視中線距玻璃 160；喇叭中心距 252.6、到耳朵約 1.8 m、夾角約 71°；喇叭背離牆 8（KEF Connect 設 < 10 cm），KC62 背離牆 6。表現與穩定性見「音響方案比較」。",
-      "body": "## 結論\n- **選：KEF LS50 Wireless II ×2 上 KEF S2 Floor Stand，放在電視櫃 A（220，預設）兩端外側。**\n  - 喇叭中心距 252.6、到坐姿耳朵約 1.8 m、夾角約 71°，比 60° 理想值寬一點，中央虛像仍穩。\n  - 價格：HK 官網 HK$18,380／對＋S2 HK$3,580／對；新加坡售價待確認。\n- **重低音選：KEF KC62，放右腳架外側。**\n  - 11 Hz 起，補 LS50 Wireless II 45 Hz 以下；看電影時必要。\n  - 價格：HK$13,800；新加坡售價待確認。\n- **不選：喇叭放電視櫃上。** 高音太低、低於耳朵，空心抽屜櫃也會共振。\n- 表現與穩定性見「音響方案比較」。\n\n## 擺位\n- **中線**：電視、電視櫃、沙發同一中線，距玻璃 160。\n- **腳架位置**：左腳架中心距玻璃約 33.7、右腳架約 286.3，兩者距中線各 126.3。\n- **方向**：正對前方或微內轉。Uni-Q 偏軸表現平順，聽感偏暗再調 Treble Trim。\n- **後牆距離**：\n  - 喇叭背板離牆 8，留空間給背板插頭往下轉進 S2 立柱。LS50 Wireless II 是後開孔。\n  - KC62 背板離牆 6。KC62 是密閉、側向發聲，KEF 只要求單體離牆 ≥ 7.7。\n- **高度**：高音約 81。\n\n## 連線與設定\n- **主喇叭放右**（KEF 預設右聲道）。\n- **電視**：HDMI eARC 接小米電視的 eARC 埠，開 HDMI-CEC，電視音訊輸出設 PCM。小米 S Pro 哪一個 HDMI 埠是 eARC 待確認；PS5 Pro 不要佔用 eARC 埠。\n- **兩支喇叭之間**：走 Ø32 暗管的喇叭間連接線，KEF Connect 開 Cable mode。\n- **網路**：主喇叭走 Wi-Fi「家」；電視櫃 5 口交換器已用滿（2026-11-25 網路決策）。\n- **KC62**：用 RCA 線接 Sub Out，不用 KW1。\n- **KEF Connect**：\n  - 牆距設 < 10 cm（Wall Mode）；聽起來偏薄就改 10–50 cm。\n  - Bass Extension 設 Standard。\n  - 選 KC62 時自動套用預設（高通 70 Hz、低通 45 Hz）。\n- **KC62 本體**：LFE 模式，背板 EQ 選 Wall，音量旋鈕約 3 點鐘。\n- **插座**：每支喇叭和 KC62 各直插一組 13A 牆座（KEF 不建議用延長座）。\n\n## 風險與待確認\n- 新加坡售價待確認。\n- 只有雙聲道，沒有 Atmos、中置、環繞（取捨見「音響方案比較」）。\n- 小米電視的 CEC 喚醒與待機、對嘴（lip-sync）待確認。",
+      "updated": "2026-11-29",
+      "summary": "KEF LS50 Wireless II ×2 上 KEF S2 Floor Stand，放電視櫃兩端外側；重低音 KEF KC62 放右腳架外側。",
+      "body": "## 結論\n- **喇叭：KEF LS50 Wireless II ×2＋KEF S2 Floor Stand**（Mineral White），放電視櫃 220 兩端外側，主喇叭在右；放腳架讓高音到耳朵高度，不放櫃上。\n- **重低音：KEF KC62**（Mineral White），放右腳架外側 — 補 LS50 Wireless II 45 Hz 以下，看電影必要。\n- 選型理由見「音響方案比較」。",
       "sources": [
         {
           "title": "KEF LS50 Wireless II — specifications (KEF US)",
           "url": "https://us.kef.com/products/ls50-wireless-2"
         },
         {
-          "title": "KEF LS50 Wireless II — KEF Hong Kong (price, 45 Hz–28 kHz)",
-          "url": "https://hk.kef.com/products/ls50-wireless-2"
-        },
-        {
-          "title": "KEF LS50 Wireless II FAQ (primary = right, cable 10 m, no extension strips, eARC)",
-          "url": "https://international.kef.com/pages/ls50-wireless-2-faq"
-        },
-        {
-          "title": "KEF LS50 Wireless II — unbox & set up (3 m inter-speaker cable, 2 m power cords)",
-          "url": "https://soundlab.kef.com/connect/wireless-speakers/ls50-wireless-2/unbox-and-set-up/"
-        },
-        {
           "title": "KEF S2 Floor Stand (657 mm, 226 × 308 mm)",
           "url": "https://us.kef.com/products/kef-s2-floor-stand"
         },
         {
-          "title": "KEF's Room, Desk and Wall EQ Settings",
-          "url": "https://us.kef.com/blogs/news/kef-s-room-desk-and-wall-eq-settings"
-        },
-        {
           "title": "KEF KC62 subwoofer — specifications",
           "url": "https://international.kef.com/products/kc62-subwoofer"
-        },
-        {
-          "title": "KEF KC62 — KEF Hong Kong price",
-          "url": "https://hk.kef.com/products/kc62-open-box"
-        },
-        {
-          "title": "KEF Kube 8 MIE — specifications",
-          "url": "https://eu.kef.com/products/kube8b-subwoofer"
-        },
-        {
-          "title": "KEF Kube 8 MIE — KEF Hong Kong price",
-          "url": "https://hk.kef.com/products/kube-8-mie-open-box"
-        },
-        {
-          "title": "KEF LS50 Wireless II product manual (ES v2): EQ wall distance < 10 cm to > 50 cm, Wall Mode, use KEF S2",
-          "url": "https://assets.kef.com/pdf_doc/LS50WII/july2021/Product-Manual_ES_v2.pdf"
-        },
-        {
-          "title": "Home Cinema Choice LS50 Wireless II review: cabinet is rear-ported",
-          "url": "https://homecinemachoice.com/node/121358"
-        },
-        {
-          "title": "KEF KC62 user manual: side-firing, ≥ 77 mm driver-to-wall, EQ Room / Wall / Corner / Cabinet / Apartment",
-          "url": "https://img.audiomania.ru/data/kef_kc62.pdf"
         }
       ]
     },
     "brandt-hob": {
       "title": "電磁爐：Brandt BPI2638UB（3 口）· 已改選 LG",
-      "updated": "2026-11-23",
-      "summary": "2026-11-29 屋主改選 LG CI5Z2420BN（見「電磁爐：LG CI5Z2420BN」），本頁留作比較紀錄。原結論：定 BPI2638UB，3 口 7.4 kW，32A 專用迴路＋雙極隔離開關 S-42；58 × 51 × 6，開孔 56 × 49。",
-      "body": "> 2026-11-29 屋主決定：改用 **LG CI5Z2420BN**（59 × 52、開孔 56 × 48、7.4 kW、32A 不變），見「電磁爐：LG CI5Z2420BN」；以下為原 Brandt 比較，留作紀錄。\n\n## 結論\n- **定 BPI2638UB（3 口）**：圖面已照它畫——右中 28 cm 大爐、前左 21、後左 16；置中於爐下櫃 80，離門端 36。\n- **給 Patrick**：32A 專用迴路（32A 斷路器、6 mm² 線）＋32A 雙極隔離開關 S-42（爐左側後牆 @110）。\n\n## 兩款差在哪\n- **BPI2638UB**＝火力款：兩口 3.6 kW（含 28 cm 大爐），**只能接 32A 專線**，滿載 7.4 kW。S$1,459–1,480。\n- **BPI6603B**＝省電路款：**電力上限可設 13–32A**（1.5–7.1 kW），舊屋只有 13A 插座也能裝；火力隨上限打折。S$1,100。\n\n## 該注意\n- **BPI2638UB**：一定要從電箱拉 32A 專線＋雙極隔離開關，直接接線（無插頭）；開孔 56 × 49。\n- **BPI6603B**：設在低電流時多口同開會自動降火；各爐口功率官方沒公布；開孔 56.5 × 49.5。\n- **兩款共通**：60 cm、防刮玻璃、爐體在檯面下約 5.4 → 爐下抽屜頂留通風縫，烤箱選有冷卻風扇的。\n\n## 建議\n- **選 BPI2638UB**：新家本來就要重拉 32A 專線，6603B 的「省電路」優勢用不到，2638UB 火力更足、規格透明，多 S$380 值得。\n- 只有在拉不了 32A（電箱容量不夠）時才改 BPI6603B，設 20A 或 13A。\n\n## 評判標準\n- **爐口功率**：大鍋／炒鍋要 ≥ 3.5 kW 的大爐口，第二口也要夠力。\n- **總功率 × 電路**：32A 專線下，能用到滿載才不浪費。\n- **玻璃**：防刮（Crystal Protect／anti-scratch），岩板檯面搭黑玻璃。\n- **尺寸**：60 cm 位，開孔 ≤ 56.5 × 49.5，本體下沉要讓出下方抽屜。\n- **操控**：觸控；滑條調檔較快，按鍵式 +/− 也可。\n- **在地保固與安裝**：新加坡 2 年原廠保固，32A 直接接線。\n\n## 比較\n| 項目 | BPI2638UB | BPI6603B |\n|---|---|---|\n| 售價 | S$1,459–1,480 | S$1,100 |\n| 外形 | 58 × 51 | 59 × 52 |\n| 開孔 | 56 × 49 | 56.5 × 49.5 |\n| 高度 | 6.0 | 6.0 |\n| 爐口 | 21／16／28 cm | 3 口，尺寸待確認 |\n| 各口功率 | 3.6／2.5／3.6 kW | 未公布 |\n| 加強 | Ultraboost | Booster＋Double |\n| 總功率 | 7.4 kW | 7.1 kW |\n| 電路 | 32A 固定 | 13–32A 可設 |\n| 操控 | 觸控按鍵 | 觸控滑條 |\n| 定時 | 99 分 | 99 分 |\n| 童鎖 | 有（按鍵鎖） | 待確認 |\n| 跨區／Flexi | 無 | horiZone 待確認 |\n| 產地 | 法國 | 待確認 |\n\n## 要先做的事\n- **告訴 Patrick**：爐台專用 32A 迴路＋雙極隔離開關；電線 130 cm、無插頭，直接接線；開孔 56 × 49，岩板四角 R 角、開孔前先對實機。\n- **爐下抽屜**：爐體約在檯面下 5.4（岩板 3 之下再約 2.4），抽屜頂與爐體間要留通風空隙，烤箱要選有冷卻風扇的嵌入式。\n- **看實機**：Brandt Singapore 展示間 65 Ubi Road 1, #02-90（需預約，SgMarketing@brandtasie.com）兩台都能看；Harvey Norman 有賣 BPI2638UB（Millenia Walk、Suntec City 為 Cooking Concept Store，10:30／11:00–21:30）；Mega Discount Store（Leisure Park Kallang，5 Stadium Walk，13:00–20:00）兩台都賣；Gain City、Best Denki 只有 BPI6603B 網頁。\n- **買**：Harvey Norman 或 Hob Hood 下單；收貨後到 brandtwarranty.com 註冊保固。\n\n## 風險與待確認\n> ⚠️ 各門市是否有實機上架未證實；只有 Brandt 展示間確定是 Brandt 自家展示，去之前先預約。\n- BPI6603B 各爐口功率、尺寸、童鎖、horiZone 細節官方頁未列，待確認。\n- 爐下最小通風距離以安裝手冊為準，待確認。\n- Best Denki 標價 S$1,899 且缺貨；Gain City 價格待確認。\n- Brandt 不在淘寶，無跨境比價空間；新加坡買有本地保固與安裝，合理。\n",
-      "sources": [
-        {
-          "title": "Brandt BPI2638UB product sheet (Groupe Brandt catalogue, FR)",
-          "url": "https://www.catalogonline.groupebrandt.com/api/product-file/BPI2638UB?locale=fr&download=false"
-        },
-        {
-          "title": "Brandt Singapore — BPI2638UB",
-          "url": "https://www.asia-brandt.com/product-page/bpi2638ub"
-        },
-        {
-          "title": "Brandt Singapore — BPI6804B (same power-management series)",
-          "url": "https://www.asia-brandt.com/product-page/bpi6804b"
-        },
-        {
-          "title": "Brandt Singapore — induction hobs",
-          "url": "https://www.asia-brandt.com/category/induction-hobs"
-        },
-        {
-          "title": "Brandt Singapore — About us (showroom, service centre)",
-          "url": "https://www.asia-brandt.com/about-us"
-        },
-        {
-          "title": "Harvey Norman SG — Brandt BPI2638UB",
-          "url": "https://www.harveynorman.com.sg/home-appliances/kitchen-appliances-en/cooker-hobs-en/brandt-hob-induction-bpi2638ub.html"
-        },
-        {
-          "title": "Hob Hood SG — Brandt BPI2638UB",
-          "url": "https://hobhood.sg/products/brandt-bpi2638ub-58cm-induction-hob-3-burners"
-        },
-        {
-          "title": "Mega Discount Store — Brandt BPI2638UB",
-          "url": "https://megadiscountstore.com.sg/products/bpi2638ub-60cm-3-zone-induction-hob"
-        },
-        {
-          "title": "Mega Discount Store — Brandt BPI6603B",
-          "url": "https://megadiscountstore.com.sg/products/bpi6603b-60cm-3-zone-induction-hob"
-        },
-        {
-          "title": "Bacera — Brandt BPI6603B",
-          "url": "https://www.bacera.com.sg/product/brandt-bpi6603b-60cm-3-zone-anti-scratch-power-management-induction-hob/"
-        },
-        {
-          "title": "BEST Denki — Brandt BPI6603B",
-          "url": "https://www.bestdenki.com.sg/1007027-brandt-built-in-hob-60cm-induction-bpi6603b.html"
-        },
-        {
-          "title": "Gain City — Brandt BPI6603B",
-          "url": "https://www.gaincity.com/brandt-induction-hob-bpi6603b-tb0020648"
-        },
-        {
-          "title": "Harvey Norman SG — store locations",
-          "url": "https://www.harveynorman.com.sg/store-locations.html"
-        },
-        {
-          "title": "Electromart — Brandt BPI2638UB (zone layout and power)",
-          "url": "https://electromart.sg/products/brandt-bpi2638ub-60-cm-induction-hob-3-zones"
-        },
-        {
-          "title": "Bacera — Brandt BPI2638UB",
-          "url": "https://www.bacera.com.sg/product/brandt-bpi2638ub-induction-hob/"
-        }
-      ]
+      "updated": "2026-11-29",
+      "summary": "已改選 LG CI5Z2420BN，見「電磁爐：LG CI5Z2420BN」。",
+      "body": "",
+      "sources": []
     },
     "tv-xiaomi": {
       "title": "電視：Xiaomi TV S Pro Mini LED 75 2026",
-      "updated": "2026-11-01",
-      "summary": "選 Xiaomi TV S Pro Mini LED 75 2026 壁掛（S$2,199，3 年到府保固）。HDMI 1 接 PS5 Pro（4K120）、HDMI 2 eARC 接 KEF、HDMI 3 接 Switch 2（4K60）；壁掛架 Vogel's TVM 5605 由 Patrick 裝，總深約 8.8 cm。",
-      "body": "## 結論\n- **選：Xiaomi TV S Pro Mini LED 75 2026，壁掛**（S$2,199，原價 S$2,599；Xiaomi Official Store，3 年到府保固）— 75 吋 4K 144Hz、704 區 QD-Mini LED、峰值 1700 nits，價格約一線品牌同級的一半；喇叭交給 KEF，電視本身音質弱不影響。\n- **對他的用法夠用**：PS5 Pro 4K120＋VRR、KEF eARC、Switch 2 4K60 三台能同時接；唯一損失是 Switch 2 的 120Hz 模式。\n- **HDMI 分配**：HDMI 1 → PS5 Pro；HDMI 2（eARC）→ KEF LS50 Wireless II；HDMI 3 → Switch 2。\n- **壁掛架選：Vogel's TVM 5605**（離牆 15 mm、VESA 至 600×400、100 kg，約 £93）— 新加坡盒內沒有壁掛架；Xiaomi 安裝服務（75 吋固定架 S$161 含架）**不接壁紙牆、不裝第三方架**，電視牆有木作＋壁紙，交給 Patrick。\n- **壁掛總深約 8.8 cm**（機身 7.3＋架 1.5）。\n- **不選：在中國買**— 國行跑 HyperOS、不是 Google TV，26 kg 運費與退換不划算。\n\n## 評判標準\n- **4K120 埠數**：PS5 Pro 要 4K120＋VRR；只有 HDMI 1／2 能跑 144Hz，HDMI 2 同時是 eARC。\n- **eARC＋CEC**：KEF 跟電視一起開關、用電視遙控調音量。\n- **壁掛厚度**：離牆越薄越好看；插頭要藏在凹盒裡。\n- **暗場光暈**：沙發在正中，偏軸光暈影響小。\n- **輸入延遲**：開區域調光約 23 ms，關閉約 15 ms（netzwelt 實測）。\n- **到手價與保固**：新加坡正貨 3 年到府。\n\n## 比較\n| 準則 | Xiaomi S Pro 75 | The Frame 75 |\n|---|---|---|\n| 寬 × 高（cm） | 166.7 × 95.8 | 168 × 96 |\n| 機身厚 | 7.3 | 2.79 |\n| VESA | 400 × 300 | 400 × 400 |\n| 重量（無座） | 25.6 kg | 35.3 kg |\n| 4K120 埠 | 2（含 eARC） | 4（One Connect） |\n| 主機盒 | 無，線接機背 | One Connect |\n\n| 埠 | 接 | 能力 | 損失 |\n|---|---|---|---|\n| HDMI 1 | PS5 Pro | 4K120 VRR ALLM | 無 |\n| HDMI 2 eARC | KEF | eARC＋CEC | 這埠不接主機 |\n| HDMI 3 | Switch 2 | 4K60 HDR | 120Hz 模式 |\n\n## 要先做的事\n- 跟 Patrick：電視牆木作留**凹盒**（約 30 × 20 × 深 6）在電視背後中央，內含 13A 插座；凹盒到電視櫃後空腔埋 **Ø50 管**，穿 3 條 HDMI（PS5、Switch 2、KEF eARC）。\n- 跟 Patrick：木作背板加夾板補強，壁掛 Vogel's TVM 5605 先裝架再貼壁紙收邊。\n- 線材：3 條 **Ultra High Speed HDMI（48 Gbps）** 認證線，長度依管長＋50 cm。\n- 開機設定：HDMI 1 開「HDMI 強化模式」；音訊輸出選 eARC、格式 PCM；開 HDMI-CEC；關環境光感應（太會自動調暗）。\n- 在 Xiaomi Official Store（FairPrice Marketplace 或 mi.com/sg）買，不加 Xiaomi 壁掛服務。\n- VivoCity：**Xiaomi Store VivoCity #02-29A**，每日 11:00–21:00（全新加坡最大 Xiaomi 店）；看暗場字幕光暈、從沙發兩端看側視角。\n\n## 風險與待確認\n- VivoCity 店是否陳列 75 吋 S Pro **待確認**（開幕報導只說約 500 款，未列電視）。\n- mi.com/sg 與 Lazada 官方店價格本次讀不到，以 FairPrice 上的 Xiaomi Official Store 為準。\n- HDMI 3 官方未寫刷新率；以評測「只有兩埠 144Hz」推定為 4K60。\n- 偏軸會有光暈與褪色；沙發兩端座位比正中略差。",
+      "updated": "2026-11-29",
+      "summary": "Xiaomi TV S Pro Mini LED 75 2026 壁掛（S$2,199，3 年到府保固）；壁掛架 Vogel's TVM 5605。",
+      "body": "## 結論\n- **電視：Xiaomi TV S Pro Mini LED 75 2026，壁掛**（S$2,199，[Xiaomi Official Store（FairPrice）](https://www.fairprice.com.sg/product/xiaomi-tv-s-pro-mini-led-75-2026-3)，3 年到府保固）— 4K 144Hz Mini LED，約一線品牌同級一半價；聲音交給 KEF。\n- **HDMI**：HDMI 1 → PS5 Pro（4K120）；HDMI 2 eARC → KEF；HDMI 3 → Switch 2（4K60）。\n- **壁掛架：Vogel's TVM 5605**（離牆 1.5，總深約 8.8）— Xiaomi 安裝服務不裝第三方架、不接壁紙牆，由 Patrick 裝；買電視不加 Xiaomi 壁掛服務。",
       "sources": [
         {
           "title": "Xiaomi TV S Pro Mini LED 75 2026 Specs (Xiaomi Singapore)",
@@ -24549,18 +22770,6 @@
           "url": "https://www.mi.com/sg/support/terms/tv-installation-service/"
         },
         {
-          "title": "Xiaomi TV S Pro Mini LED 2026 im Test (netzwelt)",
-          "url": "https://www.netzwelt.de/fernseher/xiaomi-s-pro-mini-led-2026/testbericht.html"
-        },
-        {
-          "title": "Xiaomi opens its largest Singapore store at VivoCity (futr.sg, #02-29A)",
-          "url": "https://futr.sg/?p=13525"
-        },
-        {
-          "title": "Xiaomi opens largest Singapore store at VivoCity (hours 11am–9pm)",
-          "url": "https://thetechnovore.com/2026/06/28/xiaomi-opens-largest-singapore-store-at-vivocity/"
-        },
-        {
           "title": "Vogel's TVM 5605 flat wall mount (15 mm, 600×400, 100 kg)",
           "url": "https://atlanticelectrics.co.uk/products/vogeltvm5605flatwallmount-40-100-max100kg-600x400-15mm-black-grey"
         }
@@ -24568,41 +22777,13 @@
     },
     "console-gaming": {
       "title": "電視櫃：三格 220、左格遊戲翻門、左側風扇",
-      "updated": "2026-11-05",
-      "summary": "定案三格 220；櫃高 45、深 45。左格翻門（Knape & Vogt 8070PEZ-16）藏 PS5 Pro、Switch 2 與網路設備，插左格自己的插座；左側整片白橡格柵，只在左上後角的 Noctua NF-A14 5V PWM 處開孔。抽屜做短，後方 13.1 放插座與走線；電視電源與 HDMI 從牆內暗管進櫃，不從櫃面出線、不設蓋板。",
-      "body": "## 結論\n- **定案三格 220（2026-11-25）**：面板 67.9 × 3（左翻門＋兩個抽屜），PS5 左右各 ≈ 13（過 Sony 建議的 10），電視正對沙發。\n- **櫃體**：220 × 45 × 45；踢腳 8 內退 10＋暖光燈條；面板 8.0–42.9（34.9 高）；頂板一整片。\n- **走線**：電視電源線＋HDMI 從電視背後經 Ø50 牆內暗管下到中格抽屜後方；中格抽屜 NL 300，後方 13.1 放 S-20、網路孔 D-01 與線；HDMI 經左格隔板後方過線口到 PS5、Switch 2。拉出抽屜就能插拔，線不需要從櫃面出來。喇叭線走牆內 Ø32。\n- **左格**：網路設備托盤（淨高 5）→ 層板面 16 → PS5 Pro 橫放；Switch 2 底座轉 90°；PS5、Switch 2、網路設備都插左格自己的 S-22（含一個 USB 給風扇）。\n- **散熱**：前面開門進冷風，PS5 後面出熱風往上，由左側板內面左上後角的 Noctua NF-A14 5V PWM（14 cm、USB）往外排；風扇頂在翻門滑軌墊條下（離牆 0.8–14.8、離地 22.6–36.6）；屋主自備 USB 開關。側板只在風扇處開孔，其餘是裝飾格柵。\n- **翻門**：Knape & Vogt 8070PEZ-16，門 34.9 高可收進 30.5，收起時露出約 4.4；櫃內深 43.1 ≥ 安裝需求 41.6。\n- **抽屜**：Blum LEGRABOX pure C 高＋BLUMOTION，中格 NL 300、右格 NL 400（右格後面不走線，裝背板）；每格 Blum AMBIA-LINE 分隔框＋止滑墊。\n\n| 項目 | 三格 220 |\n|---|---|\n| 面板 | 67.9 × 3 |\n| 左格／PS5 每邊 | 71.5／≈ 13 |\n| 1.3 倍（Xiaomi 75／LG G6 77） | 1.32／1.285 |\n\n> 1.3 倍 = 電視櫃長 ÷ 電視寬。\n\n> ⚠️ 門關著玩沒有驗證：玩之前先把翻門推進去。交屋時做 30 分鐘遊戲測試。\n\n## 數據\n| 項目 | 數值 | 來源 |\n|---|---|---|\n| PS5 Pro 遊戲功耗 | 228–240 W | Digital Foundry（Notebookcheck） |\n| PS5 Pro 進出風 | 前進、後出 | PlayStation Blog 拆解／PCGH |\n| 使用環境溫度 | 5–35 °C | 說明書規格（VGC） |\n| KV 8070PEZ-16 | 門可收入 12\"（30.5）、櫃深 ≥ 16-3/8\"（41.6） | KV 安裝說明 |\n| KV 8070 | 30 lb／門、門 ≤ 42 × 24 in | KV 型錄 |\n| Switch 2 底座 | 11.5 × 20.1 × 5.12 | Nintendo SG |\n| LEGRABOX | 40 kg、C 高 17.7；F 高 24.1 只有 NL ≥ 450 | Blum |\n| LEGRABOX 最小櫃內深 | NL + 3 mm（NL 400 → 40.3） | Blum |\n| Noctua NF-A14 5V PWM | 140 × 140 × 25、82.5 CFM、24.6 dBA | Noctua |\n| 5 口交換器（TP-Link TL-SG105） | 10.0 × 9.8 × 2.5 | TP-Link |\n| Aqara Hub M3 | 10.5 × 10.5 × 3.65 | Aqara |\n| 13A 插頭含插腳深 | 4.3–5.0 | Vesternet |\n\n## 不選\n- **ㄇ 活動蓋板**：線不需要從櫃面出來；插座在抽屜後方，拉出抽屜插拔。\n- **Knape & Vogt 8070PEZ-14**：只收得進 25.4，門露出約 9.5。8070PEZ-18 要櫃深 46.7，放不下。\n- **Sugatsune IF-H360W-14**：收起時門凸出 35 mm，機構會撞 Switch 2／PS5。\n- **Accuride 1155 Easy-Down**：門收到櫃頂上面。\n- **LEGRABOX F 高**：NL 300 沒有 F 高。\n- **四格 230**：面板 53.4 × 4、中縫對電視，換 LG G6 77 比例較好（1.34），但左格 57.0、PS5 每邊只剩 ≈ 4.5，抽屜也較窄。\n- **兩端翻門、四格 225／235**：右端要開孔，或 PS5 太擠、走道變窄。\n",
+      "updated": "2026-11-29",
+      "summary": "電視櫃三格 220 × 45 × 45；左格翻門藏 PS5 Pro、Switch 2 與網路設備，左側板 Noctua NF-A14 5V PWM 排風。",
+      "body": "## 結論\n- **三格 220 × 45 × 45**（面板 67.9 × 3），中格對電視中線；PS5 Pro 左右各留約 13 散熱。\n- **左格翻門：Knape & Vogt 8070PEZ-16** — 門收進櫃內，玩時推進去，不擋前方進風。\n- **抽屜：Blum LEGRABOX pure C 高＋BLUMOTION**（中格 NL 300、右格 NL 400），Blum AMBIA-LINE 分隔。\n- **散熱：Noctua NF-A14 5V PWM**（USB），裝左側板左上後角往外排；側板其餘為白橡格柵。\n- **走線**：電視電源與 HDMI 從牆內暗管進中格抽屜後方，櫃面不出線。",
       "sources": [
-        {
-          "title": "PS5 Pro vs PS5 power consumption — Digital Foundry figures (Notebookcheck)",
-          "url": "https://www.notebookcheck.net/PS5-Pro-vs-PS5-power-consumption-Pro-console-shows-impressive-efficiency-with-30-FPS-uplift-for-modest-energy-increase.920303.0.html"
-        },
-        {
-          "title": "PlayStation 5 Pro 拆解（PlayStation Blog）",
-          "url": "https://blog.playstation.com/2025/04/21/playstation-5-pro-teardown-an-inside-look-at-the-most-advanced-playstation-console-to-date/"
-        },
-        {
-          "title": "PS5 Pro 散熱與噪音實測（PCGH）",
-          "url": "https://www.pcgameshardware.de/Playstation-5-Pro-Konsolen-280829/Tests/FAQ-Infos-Thermal-Noise-Sone-1458951/2/"
-        },
-        {
-          "title": "PS5 Pro 官方規格（VGC，說明書）",
-          "url": "https://www.videogameschronicle.com/news/the-official-playstation-5-pro-specifications-have-been-revealed"
-        },
-        {
-          "title": "Blum LEGRABOX 產品系列",
-          "url": "https://www.blum.com/gb/en/products/boxsystems/legrabox/programme/index.html"
-        },
-        {
-          "title": "Blum LEGRABOX 技術資料（耐久測試、內深）",
-          "url": "https://woodworkinstitute.com/wp-content/uploads/2025/06/Blum-Legrabox-Product.pdf"
-        },
         {
           "title": "Noctua NF-A14 5V PWM 規格",
           "url": "https://noctua.at/en/products/fan/nf-a14-5v-pwm/specification"
-        },
-        {
-          "title": "Xiaomi TV S Pro Mini LED 75 2026 規格",
-          "url": "https://www.mi.com/sg/product/xiaomi-tv-s-pro-mini-led-75-2026/specs"
         },
         {
           "title": "Knape & Vogt 8070／8071／8072 翻門滑軌型錄",
@@ -24613,65 +22794,25 @@
           "url": "https://www.knapeandvogt.com/sites/default/files/310005_8070_8071_8072_Installation_Instructions_1_0_0.pdf"
         },
         {
-          "title": "Nintendo Switch 2 規格（Nintendo SG）",
-          "url": "https://www.nintendo.com/sg/hardware/switch2/specs/"
-        },
-        {
-          "title": "TP-Link TL-SG105",
-          "url": "https://www.tp-link.com/sg/home-networking/soho-switch/tl-sg105/"
-        },
-        {
-          "title": "Aqara Hub M3 說明書（尺寸、供電、溫度）",
-          "url": "https://manuals.plus/m/e6914d0ccad1fe32686c698af3097d40c9b0376ee5cae68e9ebe304032891547"
-        },
-        {
-          "title": "What is the depth of plugs in the UK? (Vesternet)",
-          "url": "https://www.vesternet.com/a/answers/5704667/What-is-the-depth-of-plugs-in-the-UK"
-        },
-        {
           "title": "Blum 型錄：AMBIA-LINE for LEGRABOX（框、橫隔板）",
           "url": "https://publications.blum.com/2024/catalogue/en/545/"
-        },
-        {
-          "title": "Blum AMBIA-LINE ZC7S300RSU 抽屜框 242（Lincoln Sentry）",
-          "url": "https://www.lincolnsentry.com.au/ambia-line-zc7s300rsu-frame-from-270nl-242mm-width-silk-white/p/7103184"
         },
         {
           "title": "Blum LEGRABOX pure C 高抽屜規格（DR770C4002I）",
           "url": "https://www.blum.org.uk/pdf/DR770C4002I-cat.pdf"
         },
         {
-          "title": "Sugatsune IF-360／IF-H360 翻門機構規格",
-          "url": "https://sugatsune.ca/site-assets/201B_PDF/349_350.pdf"
-        },
-        {
-          "title": "Accuride flipper door slides",
-          "url": "https://www.accuride.com/en-us/products/specialty-slides/flipper-door-slides"
-        },
-        {
           "title": "Blum Singapore LEGRABOX",
           "url": "https://www.blum.com/sg/en/products/boxsystems/legrabox/downloads-videos/"
-        },
-        {
-          "title": "Blum LEGRABOX 產品手冊（側板高度 × NL）",
-          "url": "https://wilbrad.com.au/media/2940/legrabox_programme_brochure.pdf"
         }
       ]
     },
     "usb-fan": {
       "title": "電視櫃 USB 排風扇",
-      "updated": "2026-11-05",
-      "summary": "選 Noctua NF-A12x25 5V PWM（120×25，56.6 CFM、21.4 dB(A)）＋USB 線中開關，接獨立 USB 牆插；PS5 Pro 230 W 要約 40 CFM 才能把溫升壓在 10 °C 內。備案 AC Infinity MULTIFAN S3（S$51，自帶開關）。15 mm 薄扇只省 1 cm，較吵且要升壓線，不選。",
-      "body": "## 結論\n- **選：Noctua NF-A12x25 5V PWM（120×120×25 mm）＋ 附贈 USB 供電線 ＋ USB-A 線中開關**，插獨立的 USB 牆插／USB 充電頭，不接 PS5。56.6 CFM、21.4 dB(A)、0.3 A，靜壓 2.07 mmH₂O，在木格柵後面最吃得住。\n- **要調速**：串一顆 Noctua NA-FC1 旋鈕（Noctua 官方確認可以串在 USB 供電線和 5V PWM 風扇之間）。不調速也行：全速 21.4 dB(A) 本來就安靜。\n- **最省事的備案：AC Infinity MULTIFAN S3**（120×25，52 CFM、18 dBA，USB 線上自帶 OFF＋3 段開關），desertcart.sg S$51。缺點：靜壓只有約 1 mmH₂O，隔格柵後實際風量掉得比 Noctua 多。\n- **不選 15 mm 薄扇**：NF-A12x15 PWM 只省 10 mm，風量差不多（55.4 CFM），但全速 23.9 dB(A) 比較吵、靜壓 1.53 比較低；而且是 12 V，要另加 USB 5 V→12 V 升壓線。\n- **不選 140 mm（NF-A14 5V PWM）**：風量最大（82.5 CFM），但外框剛好 140，放進約 14 cm 的風扇區沒有餘裕；24.6 dB(A) 也最吵。\n- **不選 MULTIFAN S7（雙 120）**：寬 24 cm，放不進 14 cm 的風扇區。\n\n## 風量夠不夠\n- 公式：CFM ≈ 1.76 × W ÷ ΔT(°C)。PS5 Pro 遊戲時約 230 W：\n  - 櫃內溫升 ≤ 10 °C → 約 **40 CFM**；≤ 15 °C → 約 27 CFM。\n- 型錄 CFM 是無阻力全速；放在木格柵後面，實際風量會打折（折多少待確認，抓 6–7 成）。\n- 玩的時候門是開的，前方補氣不成問題；這顆風扇主要是把 PS5 後方的熱氣抽出去，不讓它回流到前方進風口。\n- 判斷：NF-A12x25 5V 全速打 7 成 ≈ 40 CFM，剛好過線；S3 打 7 成 ≈ 36 CFM，差一點；薄扇要開全速才夠，就不安靜了。\n\n## 風扇比較\n| 型號 | 尺寸 mm | 風量 · 噪音 | 供電 · 價格 |\n|---|---|---|---|\n| Noctua NF-A12x25 5V PWM | 120×25 | 56.6 CFM · 21.4 dB(A) | 5V USB 0.3A · £28.96（SG 價待確認，Amazon SG 有售） |\n| AC Infinity MULTIFAN S3 | 120×25 | 52 CFM · 18 dBA | 5V USB 約 5W · S$51（desertcart.sg） |\n| Noctua NF-A14 5V PWM | 140×25 | 82.5 CFM · 24.6 dB(A) | 5V USB 0.198A · A$49（SG 價待確認，Amazon SG 有售） |\n| Noctua NF-A12x15 PWM | 120×15 | 55.4 CFM · 23.9 dB(A) | 12V，需 USB 升壓線 · 待確認 |\n| Thermalright TL-C12015B | 120×15 | 59 CFM · 26.1 dBA | 12V，需 USB 升壓線 · 待確認 |\n\n- 噪音數字各家量法不同（Noctua 和 AC Infinity 不能直接比大小）。\n- NF-A12x25 5V（非 PWM 版）和 NF-A14 5V（非 PWM 版）官網已標停產；買 PWM 版。\n\n## 開關／控制\n| 做法 | 優點 | 缺點 |\n|---|---|---|\n| USB-A 線中開關（通用款） | 最簡單、最便宜 | 只能開關，不能調速 |\n| Noctua NA-FC1 旋鈕 | 官方支援 5V PWM，可微調轉速 | 能否轉到 0 rpm 待確認；仍要另一個開關 |\n| AC Infinity CONTROLLER 1 | 溫控自動開關，5V USB，10 W 上限，US$19.99 | 官方只寫支援 AC Infinity 風扇；接 Noctua 待確認 |\n| USB 5V→12V 升壓線（Gebildet E1445） | 薄扇才需要，自帶開關＋旋鈕 | 0.4 A 上限，雜牌，品質待確認 |\n| 智慧插座控制 USB 充電頭 | 手機遠端開關 | 多一個裝置，沒必要 |\n\n- 電源：獨立的 USB 牆插（電視櫃內）或 5 V ≥1 A 的 USB 充電頭都行，風扇只吃 0.2–0.35 A。\n\n## 要先做的事\n- 量側板風扇區的實際淨尺寸：≥ 125 × 125 mm 才放得下 120 扇＋防震墊；深度要留 27 mm（扇 25＋防震墊）。\n- 風扇位置對齊 PS5 Pro 後方排風口，向外抽。\n- 跟 Patrick：電視櫃內預留一個 USB 牆插（或 13A 插座給充電頭），位置靠近風扇區，線走櫃內。\n",
+      "updated": "2026-11-29",
+      "summary": "Noctua NF-A14 5V PWM（USB 供電）＋USB 線中開關，裝電視櫃左側板，把 PS5 Pro 熱風往外排。",
+      "body": "## 結論\n- **選：Noctua NF-A14 5V PWM**（140 × 25，82.5 CFM，USB 供電）— PS5 Pro 遊戲約 230 W，要約 40 CFM 才壓得住櫃內溫升；隔格柵後 140 扇餘量最大。\n- **開關**：屋主自備 USB 線中開關；要調速可串 Noctua NA-FC1。\n- 買：[Noctua 官方經銷（Amazon SG）](https://www.noctua.at/en/products/nf-a14-5v-pwm/buy)。",
       "sources": [
-        {
-          "title": "Noctua NF-A12x25 5V PWM — specifications (Noctua)",
-          "url": "https://www.noctua.at/cn/products/nf-a12x25-5v-pwm/specifications"
-        },
-        {
-          "title": "Noctua NF-A12x25 5V — specifications, discontinued (Noctua)",
-          "url": "https://www.noctua.at/en/products/nf-a12x25-5v/specifications"
-        },
         {
           "title": "Noctua NF-A14 5V PWM — specifications (Noctua)",
           "url": "https://www.noctua.at/cn/products/nf-a14-5v-pwm/specifications"
@@ -24681,60 +22822,20 @@
           "url": "https://www.noctua.at/en/products/nf-a14-5v-pwm/buy"
         },
         {
-          "title": "Noctua NF-A14 5V — specifications, discontinued (Noctua)",
-          "url": "https://www.noctua.at/en/products/nf-a14-5v/specifications"
-        },
-        {
-          "title": "Noctua NF-A12x15 PWM — specifications (Noctua)",
-          "url": "https://www.noctua.at/en/products/nf-a12x15-pwm/specifications"
-        },
-        {
           "title": "Noctua FAQ — NA-FC1 with 5V USB fans",
           "url": "https://www.noctua.at/en/support/faqs/can-i-use-the-na-fc1-with-5v-usb-12v-and-24v-fans"
         },
         {
           "title": "Noctua NA-FC1 — specifications",
           "url": "https://www.noctua.at/en/products/na-fc1/specifications"
-        },
-        {
-          "title": "QuietPC — NF-A12x25 5V PWM (£28.96)",
-          "url": "https://www.quietpc.com/nf-a12x25-5v-pwm"
-        },
-        {
-          "title": "PCCaseGear — NF-A14 5V PWM (A$49)",
-          "url": "https://pccasegear.com/products/65800/noctua-nf-a14-5v-pwm-140mm-fan"
-        },
-        {
-          "title": "AC Infinity MULTIFAN S7 — specifications (AC Infinity)",
-          "url": "https://acinfinity.com/multifan-s7-quiet-usb-cooling-fan-dual-120mm/"
-        },
-        {
-          "title": "desertcart.sg — AC Infinity MULTIFAN S3 (S$51)",
-          "url": "https://www.desertcart.sg/products/48220191-ac-infinity-multifan-s3-quiet-120mm-usb-fan-ul-certified.md"
-        },
-        {
-          "title": "JB Hi-Fi — AC Infinity MULTIFAN S3 (52 CFM, 18 dBA)",
-          "url": "https://www.jbhifi.com.au/products/ac-infinity-multifan-s3-52-cfm-spot-cooler-usb-powered-quiet-fan-120mm"
-        },
-        {
-          "title": "AC Infinity CONTROLLER 1 — thermal trigger for USB fans",
-          "url": "https://www.acinfinity.com/smart-cooling/cabinet-fan-systems/controller-1-pre-set-thermal-trigger-for-usb-fans-and-devices/"
-        },
-        {
-          "title": "desertcart.sg — Gebildet USB 5V→12V step-up fan cable (E1445)",
-          "url": "https://www.desertcart.sg/products/681229496-12v-voltage-step-up-usb-to-3-pin-and-4"
-        },
-        {
-          "title": "Thermalright TL-C12015B — listing (59 CFM, 26.1 dBA)",
-          "url": "https://www.desertcart.com.cy/products/444458083-thermalrighttl-c12015b-120mm-slim-fan-15mm-thick-pwm-control-1800rpm"
         }
       ]
     },
     "audio-compare": {
       "title": "電視音響方案比較：KEF LS50 Wireless II + KC62 vs Soundbar／HomePod",
-      "updated": "2026-11-05",
-      "summary": "選 KEF LS50 Wireless II + KC62，KC62 對電影是必要的：LS50 WII −6 dB 到 40 Hz、50 Hz 以下有限，KC62 從 70 Hz 以下接手。代價是只有 PCM 雙聲道、沒有 Atmos／環繞；換到的是比 soundbar 明顯好的音樂與對白質感。最穩配置：喇叭間走牆內線、主喇叭接 Cat6、KC62 用 RCA、電視 eARC 輸出 PCM。加入 KEF XIO、Sennheiser AMBEO Plus 後推薦不變：XIO 只在以電影為主時才值得改選。",
-      "body": "## 結論\n- **KEF LS50 Wireless II + KC62 是這個客廳對的升級，KC62 要一起買，不是選配。** 單買 LS50 Wireless II 的低頻是 45 Hz（±3 dB）／40 Hz（−6 dB），Erin 實測說 50 Hz 以下有限、「excellent but not high output」；電影的 LFE 和開放式空間的低頻流失正好落在這段。KC62 11–200 Hz（±3 dB），讓 LS50 從 70 Hz 以下卸載，補足低頻也增加動態餘裕。\n- **「乾薄」主要是沒有超低音、或 Wall EQ 減太多造成的。** 喇叭不小，是 Uni-Q 同軸書架箱；問題在 40 Hz 以下和大音量時的餘裕，都是 KC62 補的。\n- **空間大小合適，但只適合中等音量**：本區約 5.6 × 3.25 × 2.6 ≈ 47 m³（天花 2.6 待確認），向過道與廚房開放所以實際更大；Sound & Vision 說 KC62「最適合小房間、中等音量」（測試房約 79 m³）。電影參考級音量（105 dB 峰值）做不到；家用低 10–15 dB 的音量可以。\n- **加入 KEF XIO 與 Sennheiser AMBEO Plus 後，推薦不變。** XIO 是唯一真正的替代方案：真中置、Atmos 和 DTS:X，也能接 KC62。但它的立體聲寬度只有 121 cm 的機身，LS50 WII 是 252.6 cm 分離擺放，音樂細節也較弱。AMBEO Plus 在 AMBEO 模式下人聲含糊，而且是 2022 年機種、正在清倉價，所以排除。\n- **真正的取捨：音質 vs 包圍感。** KEF 只有雙聲道：沒有中置、環繞、天空聲道，也不解碼 Dolby（TV 輸入只收 PCM 2.0，電視負責混成雙聲道）。換到的是音樂與對白的質感：比較的 soundbar 中，What Hi-Fi 給 KEF 音質 5／5，給 Sony HT-X8500 3／5。\n- **最穩配置**：兩支喇叭間走牆內線（Cable mode）＋主喇叭（右）接 Cat6 有線網路＋KC62 用 RCA 線接主喇叭 Sub Out（不用 KW1）＋電視 eARC 埠接主喇叭 HDMI、電視輸出設 PCM。\n\n## 1. LS50 Wireless II（+ KC62）在這個空間的實際表現\n| 項目 | 數據 | 來源／備註 |\n|---|---|---|\n| LS50 WII 頻響 | 45 Hz–28 kHz（±3 dB）；40 Hz–47 kHz（−6 dB） | KEF 官方，依 EQ 設定 |\n| LS50 WII 最大音壓 | 108 dB @1 m；功放 LF 280 W + HF 100 W／支 | KEF 官方 |\n| 實測音量 | 4 m 約 90 dB 上限；建議甜區「4 m 80–85 dB 或 2 m 90 dB」 | Erin's Audio Corner |\n| 2.5 m 推算 | 單支約 94 dB（由 4 m 90 dB 按距離反比推算；未計房間增益，**推算值**） | 本研究推算 |\n| KC62 | 11–200 Hz（±3 dB）、2 × 500 W、105 dB（量測條件待確認）、24.6 × 25.6 × 24.8 cm | KEF／經銷商規格 |\n| KC62 實測評價 | 25 Hz 以下有可用輸出；大音量時最低八度會到頭；「最適合小房間、中等音量」 | Sound & Vision |\n\n- **低頻延伸**：沒有 KC62 時，可用低頻到約 45 Hz（S&V：「clean, reasonably dynamic bass down to about 45 Hz」）；有 KC62 時延伸到 20 Hz 以下，LS50 也不再推 70 Hz 以下，中頻更乾淨、大音量更不容易壓縮。\n- **靠牆 8 cm**：LS50 WII 是後開孔，靠牆會增加低頻。KEF Connect 的牆距設定（< 10 cm 到 > 50 cm）會反向減低頻；選 < 10 cm 減得最多。**聽起來偏薄時，先把牆距改成 10–50 cm**，少減一點低頻。\n- **房間駐波（計算值）**：560 → 30.6 Hz、325 → 52.8 Hz、260 → 66 Hz。開放式格局讓駐波較不明顯，但低頻能量會流到過道和廚房，所以更需要 KC62。\n- **聆聽三角**：中心距 252.6、耳朵到喇叭平面約 1.8 m（沙發背離餐椅背 100、耳朵在沙發背前約 40）→ 夾角約 71°，比 60° 理想值寬一點，中央虛像仍穩；中央虛像（對白）沒問題。\n- **電影的限制**：\n  - HDMI 只收 PCM，最高 192 kHz/24 bit；KEF 要求電視輸出設「PCM 2.0」，不是 Dolby 或 Bitstream。\n  - Atmos／5.1 由電視混成雙聲道，沒有高度與環繞感。\n  - 對白靠中央虛像，沒有獨立中置聲道；坐偏時對白會偏向近側喇叭。\n  - 官方沒有提到對白增強模式（待確認）。\n- **KC62 整合**：在 KEF Connect 選擇 KC62 後會自動套用預設值，KEF 說高通 70 Hz、低通 45 Hz。KC62 設 LFE 模式（由 KEF Connect 處理分頻），音量旋鈕約 3 點鐘，再用 Sub gain 對齊。KEF 培訓專員在 Roon 論壇建議可試著把兩個頻率各調高 10–15 Hz（約 55／90 Hz）。\n\n> ⚠️ 2.5 m 約 94 dB 是由 Erin 的數據推算，不是實測。KC62 的 105 dB 沒有標明量測方式。\n\n## 2. 與其他方案比較\n| 方案 | 聲道／Atmos／低頻 | 音質評價（音樂／電影／對白） | 接小米電視・價格（SGD） |\n|---|---|---|---|\n| **KEF LS50 WII + KC62** | 2.1；不解碼 Atmos（PCM 2.0）；KC62 到 11 Hz | What Hi-Fi 音質 5／5；S&V 推薦搭 KC62；對白靠中央虛像 | HDMI eARC 直連＋CEC 音量；約 S$4,000 + S$2,500（tech360 上市時；現價待確認） |\n| Sony HT-X8500 | 2.1（內建雙低音）；虛擬 Atmos／DTS:X，無上射單體 | What Hi-Fi 音質 3／5：聲場大，但人聲「muffled」、音樂偏厚；HCC 評價高 CP | HDMI eARC；英國上市 £349；新加坡價待確認（2019 機種，可能停產） |\n| Samsung HW-S801D | 3.1.2（有上射單體＋獨立中置）；Dolby Atmos 解碼，無 DTS:X；無線低音（6.5 吋＋8 吋被動盆） | Expert Reviews：中置對白清楚、低音有力、偏前方聲場；SpaceFit 自動校正 | Mini HDMI eARC；Electromart S$524 特價／S$757 |\n| HomePod（第二代）單支／一對 | 單支：一顆 4 吋低音＋5 顆高音；一對可播 Atmos、Dolby 5.1／7.1；不能加超低音 | S&V Top Pick：音樂優秀，Atmos 有包圍感；最大音量有限 | 必須接 Apple TV 4K（第二代以上）走 eARC；S$429／支（2023 上市價） |\n| HomePod mini 一對 | 雙聲道；不支援 Dolby 環繞或 Atmos；沒有房間校正麥克風 | 低頻與音量最弱（RTINGS 比較） | Apple TV 4K eARC（Apple 說明含 mini）；S$139／支（2023） |\n| KEF XIO | 5.1.2（12 單體，含 6 顆 Uni-Q MX）；Atmos、DTS:X、MPEG-H；標稱可到 34 Hz（未確認量測條件）；有 Sub Out＋KW2 無線，可接 KC62 | What Hi-Fi 音質 5／5、Award：精準、低頻緊；低頻量比 Sennheiser 少，建議加超低音。Son-Vidéo：對白居中清楚，音樂寬但細節與人聲情感不如分離式喇叭 | 只有 1 個 HDMI 2.1 eARC，無直通（PS5 Pro 接電視即可）；內建麥克風自動校正；英國 £1,999，新加坡價待確認 |\n| Sennheiser AMBEO Soundbar Plus | 7.1.4（9 單體＋虛擬）；Atmos、DTS:X、360 RA；可加 AMBEO Sub（8 吋密閉，27 Hz） | What Hi-Fi 音質 5／5：聲場寬、音樂好；但 AMBEO 模式人聲「vague、echoey」 | 2 進（HDMI 2.0，無 4K/120、VRR）＋1 eARC；4 麥克風校正；Harvey Norman S$1,199 特價（原 S$2,299），AMBEO Sub S$1,099（2023） |\n\n- **Apple 方案的路徑**：PS5 Pro → 電視 → eARC → Apple TV → Wi-Fi → HomePod，多一層無線傳輸。玩遊戲時的延遲，以及和小米電視的 CEC／eARC 相容性都待確認；Apple 論壇有 tvOS 26.0.1 後 eARC 失效的回報（Samsung 電視）。\n- **小米電視**：同系列 S Mini LED 75 2025 的 eARC 只在 HDMI 2，4K 144 Hz 在 HDMI 1／2。S Pro 型號的埠位配置、Atmos 是否能從 eARC 傳出，都待確認。PS5 Pro 建議接 4K 144 Hz 埠，但不要佔用 eARC 埠。\n\n> ⚠️ RTINGS 的頁面內容無法讀取，HT-X8500／S801D 的低頻延伸 Hz 數待確認。各價格以來源頁面當時為準。\n\n## 3. 判斷與調校\n- **XIO vs LS50 WII**：\n  - 只有在「電影包圍感和對白」比音樂更重要時，才改選 XIO＋KC62。XIO 寬 121 cm，放得進 220 的櫃子。\n  - 以這個家音樂＋電影＋PS5 的用法，加上可擺到 252.6 cm 的條件，維持 LS50 WII＋KC62。\n  - XIO 是 2025 年新機，韌體與 eARC 穩定性還沒有長期回報（待確認）。\n- **判斷**：選 KEF LS50 WII + KC62。音樂、對白質感、外觀和線材整合都比上面的 soundbar 好；代價是沒有天空聲道和環繞感。若「電影包圍感」比音樂重要，就該選 Samsung S801D，不是 KEF。\n- **KC62 對電影是必要的**；只聽音樂才算選配。\n- **避免「乾薄」的三個設定**：\n  1. **牆距 EQ**：先選 < 10 cm（Wall Mode）；若偏薄，改 10–50 cm；Bass Extension 用 Standard，KC62 接上後交給它處理。\n  2. **KC62**：先用 KEF Connect 的預設值（高通 70 Hz／低通 45 Hz），KC62 設 LFE 模式、背板 EQ 選 Wall、音量約 3 點鐘。若仍嫌薄，把低通和高通各往上調 10–15 Hz，再用 Sub gain 調到「感覺得到但聽不出它在哪」。\n  3. **擺位與房間**：喇叭直放或微內轉（Uni-Q 偏軸平順；KEF 建議少內轉或不內轉），偏暗時再加 Treble Trim。硬地板在沙發與電視櫃之間鋪大地毯，陽台玻璃拉上厚窗簾，減少早期反射造成的刺耳與空洞感。\n\n## 4. 日常穩定性\n| 連線 | 最穩做法 | 依據 |\n|---|---|---|\n| 喇叭間 | 牆內線＋KEF Connect 開 Cable mode | 無線 24/96、有線 24/192（KEF 會重新取樣到連線速率）；What Hi-Fi 論壇的斷音都發生在無線配對，干擾源包括 mesh AP 距離約 2 m、充電器、DECT；改有線後就沒問題 |\n| 網路 | 主喇叭（右）接 Cat6 | v4.0／v4.1（2026-03／04）才更新 Wi-Fi 驅動「reduce dropouts with certain routers」；Roon 論壇有夜間掉 Wi-Fi 的回報 |\n| 電視 | eARC＋電視輸出 PCM | 多品牌回報 ARC 無聲、突然爆音、5.1 無聲；改 PCM、換 HDMI 2.1 認證線多數能解決 |\n| KC62 | RCA 線接主喇叭 Sub Out | KW1 無線轉接器有每幾秒斷一次的回報；KEF 建議遠離喇叭頂面、換頻段、改用電源變壓器、離冷氣 ≥ 50 cm |\n\n- **韌體歷程（KEF 官方 release notes）**：\n  - v1.1 起支援第二音源喚醒。\n  - v2.0（2021-07）縮短喚醒時間。\n  - v2.5（2022-08）修正開電視時 TV 音源靜音。\n  - v3.0（2023-10）開電視時自動切換到 TV 音源，並在偵測到非 PCM 訊號時於喇叭上提示。\n  - v3.1／v3.7 改善超低音在小音量時的自動喚醒。\n  - v3.5 修正 Spotify Connect 無聲。\n  - v4.0 修正 Google Cast 連線，新增 Qobuz Connect。\n  - v4.1.192（2026-09）修正 Roon 播放。\n  - 結論：主要問題都有持續修正，**但沒有任何一筆提到 eARC、CEC 或對嘴（lip-sync）**。\n- **殘留風險**：\n  - eARC／CEC 的喚醒、待機和音量是否穩定，取決於電視端；小米／Google TV 沒有找到專門回報（待確認）。\n  - KEF Connect 沒找到對嘴調整選項（待確認），只能用電視端的音訊延遲設定（待確認小米是否提供）。\n  - Sony 電視用戶曾因電視自動開啟動態範圍壓縮而音質變差，需檢查電視音訊設定。\n  - KC62 喚醒行為依賴 v3.7 之後的韌體。\n\n> ⚠️ 論壇回報屬個案，不代表故障率；KEF 官方 FAQ 頁面無法讀取，官方對有線／無線的建議待確認。",
+      "updated": "2026-11-29",
+      "summary": "選 KEF LS50 Wireless II＋KC62，不選 soundbar／HomePod：音樂與對白質感最好、左右分得開；代價是只有雙聲道、沒有 Atmos。",
+      "body": "## 結論\n- **選：KEF LS50 Wireless II＋KC62**\n  - 音質：What Hi-Fi 5／5；兩支喇叭中心距 252.6，立體聲比任何 soundbar 寬。\n  - KC62 一起買：LS50 Wireless II 只到約 45 Hz，電影低頻靠 KC62 補到 11 Hz。\n  - 代價：只收 PCM 2.0，沒有中置、環繞、Atmos。\n- **不選**：KEF XIO（寬 121、音樂細節較弱）；Samsung HW-S801D（包圍感好，音樂質感差）；Sennheiser AMBEO Soundbar Plus（人聲含糊、清倉機種）；HomePod（要經 Apple TV、不能加超低音）。",
       "sources": [
         {
           "title": "KEF LS50 Wireless II — specifications (KEF Canada): 45 Hz–28 kHz ±3 dB, 40 Hz −6 dB, 108 dB",
@@ -24761,132 +22862,32 @@
           "url": "https://us.kef.com/blogs/news/tips-for-integrating-a-subwoofer-with-your-ls-wireless-products"
         },
         {
-          "title": "KEF — LS50WII subwoofer setup tech note (LFE mode, 3 o'clock)",
-          "url": "https://assets.kef.com/documents/ls50/LS50WII-Subwoofer-Setup.pdf"
-        },
-        {
-          "title": "Roon Community — LS50 Wireless II + KC62 crossover presets (KEF trainer suggestion)",
-          "url": "https://community.roonlabs.com/t/kef-ls50-wireless-2-and-kc62-suggested-crossover-presets-values/180820"
-        },
-        {
-          "title": "Audio Affair — KEF KC62 specifications (11–200 Hz, 2 × 500 W, 105 dB)",
-          "url": "https://www.audioaffair.co.uk/kef-kc62-subwoofer"
-        },
-        {
           "title": "Sound & Vision — KEF KC62 subwoofer review",
           "url": "https://soundandvision.com/node/120905"
-        },
-        {
-          "title": "tech360.tv — KEF LS50 Wireless II Singapore price (~S$4,000; KC62 ~S$2,500)",
-          "url": "https://www.tech360.tv/kef-ls50-wireless-ii"
-        },
-        {
-          "title": "What Hi-Fi — Sony HT-X8500 review (sound 3/5)",
-          "url": "https://www.whathifi.com/reviews/sony-ht-x8500"
-        },
-        {
-          "title": "Home Cinema Choice — Sony HT-X8500 review",
-          "url": "https://homecinemachoice.com/node/121116"
         },
         {
           "title": "Expert Reviews — Samsung HW-S800D review (S801D white twin)",
           "url": "https://www.expertreviews.co.uk/soundbars/samsung-hw-s800d-review"
         },
         {
-          "title": "Electromart SG — Samsung HW-S801D price and specs",
-          "url": "https://electromart.sg/products/samsung-hw-s801d-xs-ch-soundbar"
-        },
-        {
-          "title": "Tænk — Samsung HW-S801D test page (eARC, no DTS:X)",
-          "url": "https://taenk.dk/test/soundbar/samsung-hw-s801d"
-        },
-        {
           "title": "Sound & Vision — Apple HomePod (2nd gen) review",
           "url": "https://www.soundandvision.com/content/apple-homepod-generation-2-review"
-        },
-        {
-          "title": "Apple Support — Use HomePod for stereo and home cinema sound on Apple TV",
-          "url": "https://support.apple.com/en-in/guide/tv/atvb66f63f15/tvos"
-        },
-        {
-          "title": "RTINGS — HomePod mini vs HomePod (2nd gen)",
-          "url": "https://www.rtings.com/speaker/tools/compare/apple-homepod-mini-apple-homepod-2nd-generation/19606/38366"
-        },
-        {
-          "title": "Home & Decor SG — HomePod S$429 / HomePod mini S$139 (Apr 2023)",
-          "url": "https://www.homeanddecor.com.sg/shopping/apple-homepod-mini-price-singapore-review"
-        },
-        {
-          "title": "Apple Community — eARC Samsung TV → Apple TV → HomePod broken after tvOS 26.0.1",
-          "url": "https://discussions-cn-prz.apple.com/thread/256153668"
-        },
-        {
-          "title": "Xiaomi SG — Xiaomi TV S Mini LED 75 2025 specs (eARC on HDMI 2)",
-          "url": "https://www.mi.com/sg/product/xiaomi-tv-s-mini-led-75-2025/specs"
-        },
-        {
-          "title": "KEF — firmware release notes (all models, LS50 Wireless II v1–v4.1.192)",
-          "url": "https://assets.kef.com/pm/pm_firmware/release_notes.html"
-        },
-        {
-          "title": "KEF — LS50 Wireless II firmware & app release note v1.0–1.2 (PDF)",
-          "url": "https://assets.kef.com/pdf_doc/LS50WII/LS50-Wireless-II-Firmware-and-APP-Release-Note.pdf"
-        },
-        {
-          "title": "Roon Community — LS50 Wireless II wired vs wireless inter-speaker (96 vs 192 kHz; KW1 dropouts)",
-          "url": "https://community.roonlabs.com/t/kef-ls50-wireless-ii-difference-between-wireless-and-wired-inter-speaker-cable/161027"
-        },
-        {
-          "title": "What Hi-Fi Forums — LS50 Wireless II pairing drops out constantly",
-          "url": "https://forums.whathifi.com/threads/kef-ls50-wireless-ii-pairing-drops-out-constantly.119744/"
-        },
-        {
-          "title": "Roon Community — LS50 Wireless II sound issue with TV (ARC)",
-          "url": "https://community.roonlabs.com/t/kef-ls50-wireless-ii-sound-issue-with-tv/135284?page=2"
-        },
-        {
-          "title": "Reddit r/LS50 — LS50 Wireless II eARC (PCM fix, HDMI 2.1 cable)",
-          "url": "https://lr.in.psf.lt/r/LS50/comments/qvwyip/ls50_wireless_ii_earc"
-        },
-        {
-          "title": "Roon Community — LS50 Wireless 2 losing Wi-Fi overnight",
-          "url": "https://community.roonlabs.com/t/ls50-wireless-2-loosing-wifi-overnight/161004"
         },
         {
           "title": "What Hi-Fi — KEF XIO review (sound 5/5, no HDMI passthrough, KW2)",
           "url": "https://www.whathifi.com/tv-home-cinema/soundbars/kef-xio"
         },
         {
-          "title": "What Hi-Fi — KEF XIO best premium Atmos soundbar (Award, £1,999)",
-          "url": "https://www.whathifi.com/tv-home-cinema/soundbars/the-kef-xio-is-the-best-premium-dolby-atmos-soundbar-regardless-of-black-friday-price-shenanigans"
-        },
-        {
-          "title": "Son-Vidéo — KEF XIO review (5.1.2, 12 drivers, 34 Hz, calibration, music vs movies)",
-          "url": "https://blog.son-video.com/en/2025/07/kef-xio-review-a-soundbar-thats-as-musical-as-it-is-immersive"
-        },
-        {
           "title": "What Hi-Fi — Sennheiser AMBEO Soundbar Plus review",
           "url": "https://www.whathifi.com/reviews/sennheiser-ambeo-soundbar-plus"
-        },
-        {
-          "title": "Expert Reviews — Sennheiser AMBEO Soundbar Plus launch specs (7.1.4, HDMI, AMBEO Sub 27 Hz)",
-          "url": "https://www.expertreviews.co.uk/technology/tvs-home-cinema/sennheiser-ambeo-soundbar-plus"
-        },
-        {
-          "title": "Harvey Norman SG — Sennheiser AMBEO Plus price",
-          "url": "https://www.harveynorman.com.sg/tv-and-audio/sound-systems/soundbars-en/sennheiser-ambeo-plus-7.1.4-soundbar-700145.html"
-        },
-        {
-          "title": "Techgoondu — AMBEO Soundbar Plus S$2,299, AMBEO Sub S$1,099 in Singapore",
-          "url": "https://www.techgoondu.com/2023/05/08/sennheiser-ambeo-soundbar-plus-to-cost-a-princely-s2299-in-singapore"
         }
       ]
     },
     "helper-door": {
       "title": "女傭房門：百葉折疊門",
-      "updated": "2026-11-12",
-      "summary": "選鋁製百葉折疊門（aluminium louvre bi-fold），白色烤漆，兩片對折，上吊滑輪、地面不設軌道。開門時伸出約 40，平開門要 80；關門時也通風，鋁材不怕潮濕。Ho Ho Door 百葉折門標價 S$599；隱私不夠就做上百葉、下實心。80 寬報價和實際伸出量待確認。",
-      "body": "## 結論\n- **選：鋁製百葉折疊門（aluminium louvre bi-fold door），白色粉體烤漆，兩片對折，上吊滑輪＋下方定位銷，地面不設軌道。**\n  - 開門時兩片疊在一側，伸出約半個門寬（約 40）；平開門要整整 80 的迴轉空間。實際伸出量依門片數與門框，待廠商確認。\n  - 百葉關門時也通風；鋁材不怕潮濕、不會發霉變形。\n  - 價格：Ho Ho Door 標價 Premium Louvre Bifold S$599；HDDoor 鋁製百葉 slide & swing S$610–690（含安裝）。80 寬門洞報價待確認。\n- **隱私不夠時：上半百葉、下半實心（或壓克力）**。全百葉在低角度或室內開燈時可能看得到裡面，實際透視程度待看樣品。\n- **不選：PVC 折疊（手風琴）門**：便宜但鬆垮、關門聲大，看起來像臨時隔間。\n- **不選：木作百葉折門**：新加坡潮濕易變形、百葉縫難清，價格待確認。\n- **不選：橫拉穀倉門／暗袋門**：穀倉門要門旁約 80 牆面，正好是電器櫃或洗衣塔；暗袋門要拆牆做夾層，公寓牆體與 MCST 規定待確認。\n\n## 這種門叫什麼、怎麼做\n- **英文名**：louvred / louvre bi-fold door（新加坡業界也寫 louver），用在浴室時叫 bifold toilet door with louvre。照片那款是兩片固定橫向百葉。\n- **材質**：\n  - 鋁框粉體烤漆：本地主流，防水、防鏽、防白蟻。\n  - PVC／uPVC：較便宜。\n  - 實木／MDF 百葉：通常由木工訂做。\n- **構造**：\n  - 上軌道：滑輪通常承重。\n  - 下方：門框底部一支固定定位銷，或一條短的下軌道。\n  - 兩片之間：中間鉸鏈，常附「關門卡扣」。\n  - 門框：鋁框另計。\n  - 鎖：內側插銷或雙面鎖，例如 HDDoor Alulux 附雙面鎖。\n  - 五金：門片建議 ≤ 10 kg（Gripwell 系統資料）。\n- **尺寸**：組屋浴室標準約 3 × 7 ft（約 91 × 213）；HDDoor 可做到 3 × 7 ft，其他尺寸訂做。80 寬可行，實際尺寸待量。\n\n## 方案比較\n| 方案 | 通風／隱私 | 耐用／噪音／清潔 | 價格（S$）／開門所需空間 |\n|---|---|---|---|\n| **鋁製百葉折疊門** | 通風最好；固定斜百葉擋正面視線，低角度可能看得到 | 不怕潮；滑輪久了可能鬆，要上油；百葉縫要用刷子清 | 約 599（Ho Ho 標價）；伸出約 40 |\n| PVC 折疊（手風琴）門 | 不通風（實心）或只有小縫；不透光 | 輕薄易鬆，網友反映關門聲大 | 約 299（Ho Ho 標價）；疊在門邊，幾乎不佔空間 |\n| 木作百葉折疊門 | 同鋁百葉 | 潮濕易變形，要封漆；百葉縫難清 | 待確認；伸出約 40 |\n| 鋁製 slide & swing（可選百葉款） | 百葉款通風；實心款不通風 | 地面無軌道；機構比折門複雜 | 百葉款 610–690、一般款 399–599；仍要擺動空間 |\n| 橫拉／暗袋門 | 實心，不通風 | 暗袋門可能脫軌、維修要拆 | 待確認；橫拉門要門旁約 80 牆面 |\n| 一般平開門 | 實心，門底留縫才通風 | 最耐用、最安靜 | 鋁平開 690–899；要整扇 80 的迴轉空間 |\n\n## 在哪裡看、在哪裡買\n- **Ho Ho Door**：194 Pandan Loop #07-07（Pantech Business Hub），週一至五 10:00–16:30、週六 10:00–14:00；有 Premium Louvre Bifold 和 PVC 折疊門。\n- **HDDoor**：601 MacPherson Road，Grantral Mall #01-13；Alulux 鋁折門 S$490（含運送、安裝，保固 18 個月），鋁製百葉 slide & swing S$610–690。\n- **Door Lab**：Blk 642 Rowell Road #02-115；slide & swing S$418–768，沒列百葉款。\n- **Speedy Decor**：61 Woodlands Industrial Park E9（E9 Premium）；鋁折門 S$189–269，價格含丈量、安裝、拆舊門，沒列百葉款。\n- **Goodhill Enterprise**：30 Kranji Loop #04-01 TimMac @ Kranji；網站列有「Lourved」bi-fold，價格未列，可能偏工程／批發，待確認。\n- **Laminate Door Pte Ltd**：有 Alulux 鋁折門和百葉 slide & swing，地址、價格待確認。\n- 要求中提到的 Doorstudio、Toplink、Lian Hin、Sliding door SG：未查到可驗證的百葉折門網頁，不列。\n\n## 問 Patrick／廠商\n- 現有 80 是門框內淨寬還是牆洞寬？鋁折門要不要拆原本的木門框？\n- 門片往房內還是往廚房折？伸出量多少？會不會碰到床、電器櫃拉出板、WashTower 門？\n- 上吊滑輪和底部定位銷：地面要不要鑽孔？磁磚怎麼處理？\n- 百葉角度與葉片間距：站著和坐著能不能看到床？能不能做上百葉、下實心？\n- 內側鎖：要能從裡面上鎖，外面可緊急打開。\n- 白色烤漆色號要和廚房櫃、牆色一致。\n- 保固年限、滑輪耗材費用、多久能裝好。\n- MCST 換門要不要申請。\n\n## 風險與待確認\n- 80 寬尺寸的實際報價，各家都待確認。\n- 全百葉的實際隱私，需看樣品。\n- 百葉會積灰；靠近廚房，油煙可能附著在葉片上。\n- 洗碗機自動開門會撞女傭房門的問題，換成折門後要重新檢查。\n",
+      "updated": "2026-11-29",
+      "summary": "建議鋁製百葉折疊門（白色烤漆、兩片對折、地面無軌道）：開門只伸出約 40，關門也通風、不怕潮；約 S$599。",
+      "body": "## 結論\n- **建議：鋁製百葉折疊門（aluminium louvre bi-fold door）**，白色粉體烤漆，兩片對折，上吊滑輪、地面不設軌道。\n  - 開門只伸出約 40（平開門要 80 迴轉）；關門也通風；鋁材不怕潮。\n  - 隱私不夠就做上半百葉、下半實心。\n- **不選**：PVC 折疊門（鬆垮、關門聲大）；木作百葉（潮濕變形）；穀倉門、暗袋門（沒牆面停門，或要拆牆）。\n\n## 比較\n| 方案 | 通風 | 開門空間 | 價格（S$） |\n|---|---|---|---|\n| **鋁百葉折門** | 最好 | 約 40 | 約 599 |\n| PVC 折疊門 | 差 | 幾乎不佔 | 約 299 |\n| 鋁 slide & swing 百葉 | 好 | 要擺動空間 | 610–690 |\n| 一般平開門 | 差 | 80 | 690–899 |\n\n## 在哪買\n- **Ho Ho Door**：194 Pandan Loop #07-07；Premium Louvre Bifold S$599。\n- **HDDoor**：601 MacPherson Road，Grantral Mall #01-13；鋁百葉 slide & swing S$610–690（含安裝）。",
       "sources": [
         {
           "title": "Ho Ho Door：浴室門（slide & swing、bifold、百葉、PVC）價目",
@@ -24911,58 +22912,18 @@
         {
           "title": "Speedy Decor：新加坡浴室門多少錢",
           "url": "https://www.speedydecor.com/how-much-is-a-toilet-door-in-singapore/"
-        },
-        {
-          "title": "Goodhill Enterprise：Bi-fold door",
-          "url": "https://www.gsearch.com.sg/products-and-services/bi-fold-door/"
-        },
-        {
-          "title": "Laminate Door：浴室門類型比較",
-          "url": "https://hdblaminatedoor.blogspot.com/2025/11/what-type-of-toilet-door-is-best-for.html"
-        },
-        {
-          "title": "Gripwell：GKF111-MH 折疊門五金",
-          "url": "https://www.gripwell.com.sg/image/catalog/Gripwell/Engineered Access Hardware/Door Systems/GKF111-MH Folding Door System/Gripwell - GKF111-MH Folding Door System.pdf"
-        },
-        {
-          "title": "Lazada 指南：折疊門滑輪構造與更換",
-          "url": "https://home.lazada.sg/bifold-door-roller-replacement-essential-measurements-and-specs-to-check-sg/"
-        },
-        {
-          "title": "Houzz：為什麼選百葉門",
-          "url": "https://www.houzz.com.sg/magazine/why-get-louvred-doors-stsetivw-vs~129220307"
-        },
-        {
-          "title": "Qanvast：門的種類入門",
-          "url": "https://qanvast.com/sg/articles/doors-101-a-homeowners-guide-to-popular-types-of-doors-and-designs-3362"
-        },
-        {
-          "title": "RenoTalk：PVC 折疊門與手風琴門討論",
-          "url": "https://renotalk.com/forum/topic/39799-pvc-bifold-and-accordion-doors"
-        },
-        {
-          "title": "SG Doors：鋁製浴室門（折門、slide & swing、百葉）",
-          "url": "https://hashnode-hub.vercel.app/posts/68a948bb7744d6fe2640f9ce"
-        },
-        {
-          "title": "Tiling.sg：2025 浴室門選擇",
-          "url": "https://tiling.sg/toilet-doors-singapore"
         }
       ]
     },
     "guest-bedframe": {
       "title": "客房床架",
-      "updated": "2026-11-13",
-      "summary": "選淘寶定製實木排骨架床架：外框 152 × 192（含床頭 ≤ 194）、排骨面高 27（床面約 48）、排骨寬 ≥ 7.5 間距 ≤ 7、有中樑中腳、梁下淨高 ≥ 11、無床尾板。新加坡現成 Queen 和 IKEA SG 床架都超過 154 × 194；Tempur 官方要求通風排骨底座、不可放地上、不用彈簧床座。",
-      "body": "## 結論\n- **選：淘寶/天貓「定製尺寸」實木排骨架床架（無床頭或貼牆薄床頭、帶腳、無床尾板），照下面規格下單。**\n  - 外框 152 × 192（含床頭 ≤ 194）；排骨面離地 27 → 床面約 48。\n  - 排骨條寬 ≥ 7.5、間距 ≤ 7（Tempur 英國上限 9）；中樑 + 中腳 ≥ 2；板條用橡膠托或卡扣，防異音。\n  - 邊梁、中樑下淨高 ≥ 11，掃地機器人可進。\n  - 側邊不高出排骨面，最多 1.5 擋邊，坐床沿不卡腿。\n  - 價格、集運費待確認。\n- **備選：新加坡木工照同規格訂做**（價格待確認），或原本看的淘寶 154 × 194 那款，只要它符合上面規格。\n- **不選：新加坡現成 Queen 床架。** 新加坡 Queen 床墊是 152 × 190，床架外框通常 162–167 × 200–205；IKEA SG Queen 是 150 × 200，外長 ≥ 200。兩者都超出 154 × 194。\n- **不選：200 長的床架或床座放 190 床墊。** 床尾會空出 10 的排骨，腳端踩到或坐到會凹。\n\n## Tempur 對床架的要求（官方）\n- **新加坡官方**：Tempur 床墊必須放在「通風底座，例如彈簧或排骨架」，防止濕氣累積；未依使用說明使用不在保固內。\n- **英國官方**：排骨間距 ≤ 9 cm；平台式底座也可以；要有腳、讓空氣流通，不要用床裙；直接放地上睡可能失去保固。\n- **美國官方**：排骨寬 ≥ 3 吋（7.6 cm）、間距 ≤ 4 吋（10 cm）；Queen 要有中間支撐、共 5–6 支腳；不要傳統彈簧床座（box spring），太軟；支撐不當可能讓保固失效。\n- **合起來的下單標準**：排骨寬 ≥ 7.5、間距 ≤ 7、有中樑和中腳、有腳離地、不用床裙、不用彈簧床座。\n- 保固：Harvey Norman SG 標示此款 10 年製造商保固。\n\n## 選項比較\n| 選項 | 外框（寬 × 長） | 床面高（+21） | 判斷 |\n|---|---|---|---|\n| 淘寶定製排骨架（推薦規格） | 152 × 192 | 約 48（排骨面 27） | 合格；價格待確認 |\n| 新加坡木工訂做 | 152 × 192（指定） | 約 48（指定） | 合格；價格待確認 |\n| 原淘寶 154 × 194 | 154 × 194 | 待確認 | 規格核對過才合格 |\n| IKEA LYNGÖR 排骨床座含腳 150 × 200（S$439） | 150 × 200 | 約 61（總高 40） | 太長、太高 |\n| IKEA TARVA 150 × 200（S$184） | 160 × 209 | 待確認 | 太寬、太長；床尾板 32 |\n| IKEA VEVELSTAD 150 × 200（S$169） | 156 × 207 | 待確認 | 太寬、太長；床尾板 27 |\n| HipVan Hiro Queen（S$199） | 176 × 202 | 約 41（排骨面 20） | 太寬、太長、太低 |\n| Castlery Miyo Queen（S$899 起） | 176 × 213 | 約 50（排骨面 29） | 太寬、太長 |\n| HipVan Leland Queen | 186 × 208 | 待確認 | 太寬、太長 |\n| TEMPUR Aspire 電動床座 Queen（HN S$3,599） | 150 × 190 | 待確認 | 尺寸合；貴、高度待確認，客房不需要 |\n\n## 高度怎麼算\n- 床面 46–50 減床墊 21 → 排骨面 25–29，取 27（床面約 48）。\n- 岳母約 164 cm，小腿長約 42–45，坐床沿腳平踩地、膝蓋略高於髖，起身最省力。\n- 記憶棉坐下會下陷約 2–3，實際坐高比 48 略低，所以不取下限 25。\n\n## 下單前確認\n- **外框**：寬 ≤ 152、長 ≤ 192；有床頭的話含床頭 ≤ 194（床頭厚 ≤ 2，或改掛牆床頭）。\n- **內淨尺寸**：若四周有擋邊，內淨 ≥ 151 × 191，Tempur 150 × 190 才放得進。\n- **排骨面高**：27（± 1），不是「床架總高」。\n- **淨高**：最低的梁（含中樑）下 ≥ 11；量自家掃地機器人機身高度（含雷射頭）再加 1。\n- **排骨**：寬 ≥ 7.5、間距 ≤ 7、厚 ≥ 1.5；實木或多層板，不要彎曲彈簧條。\n- **結構**：中樑 + 至少 2 支中腳；金屬接頭用螺栓不用卡扣；腳底加防滑墊。\n- **防異音**：排骨兩端有橡膠托或塑膠卡座；收貨後螺絲一週後再鎖一次。\n- **防滑**：沒有擋邊時，加一片透氣網格止滑墊；不要用不透氣的床墊保護板或床裙。\n- **運送**：淘寶集運到新加坡的運費、時間，及大件是否拆裝出貨，待確認。\n\n## 風險與待確認\n- 淘寶定製價格、運費、交期待確認。\n- 原淘寶 154 × 194 那款的排骨間距、排骨面高、梁下淨高待確認。\n- 掃地機器人型號與機身高度待確認。",
+      "updated": "2026-11-29",
+      "summary": "建議淘寶定製實木排骨架床架：外框 152 × 192、排骨面高 27（床面約 48）、排骨寬 ≥ 7.5 間距 ≤ 7、有中樑中腳、梁下淨高 ≥ 11。新加坡現成 Queen 與 IKEA 都超過 154 × 194。",
+      "body": "## 結論\n- **建議：淘寶／天貓「定製尺寸」實木排骨架床架**（帶腳、無床尾板），照下列規格下單：\n  - 外框 152 × 192（含床頭 ≤ 194）；排骨面高 27 → 床面約 48。\n  - 排骨寬 ≥ 7.5、間距 ≤ 7；中樑＋中腳 ≥ 2 — Tempur 要求通風排骨底座。\n  - 邊梁、中樑下淨高 ≥ 11，掃地機器人進得去。\n- **備選**：新加坡木工照同規格訂做。\n- **不選**：新加坡現成 Queen（外框 162–167 × 200–205）、IKEA SG 150 × 200 床架 — 都放不進 154 × 194。\n\n## 比較\n| 選項 | 外框 | 判斷 |\n|---|---|---|\n| **淘寶定製排骨架** | 152 × 192 | 建議 |\n| 新加坡木工訂做 | 152 × 192 | 備選 |\n| IKEA LYNGÖR 150 × 200（S$439） | 150 × 200 | 太長、太高 |\n| Castlery Miyo Queen（S$899 起） | 176 × 213 | 太寬、太長 |",
       "sources": [
         {
           "title": "TEMPUR 新加坡保固條款（2021 年 9 月，通風底座要求）",
           "url": "https://sg.tempur.com/on/demandware.static/-/Sites-tem_sg-Library/default/dw0f1d49b6/guarantee/SG-EN_TEMPUR_Guarantee_September_2021.pdf"
-        },
-        {
-          "title": "TEMPUR 新加坡產品保養與使用",
-          "url": "https://sg.tempur.com/your-new-product.html"
         },
         {
           "title": "TEMPUR 英國：選擇床座（排骨間距 ≤ 9 cm）",
@@ -24973,36 +22934,12 @@
           "url": "https://help.tempurpedic.com/hc/en-us/articles/27172950284567-What-base-foundation-can-I-use-to-support-my-mattress"
         },
         {
-          "title": "Tempur Sealy 美國：核准的支撐系統（中間支撐、腳數）",
-          "url": "https://service.tempursealy.com/hc/en-us/articles/41783446550551-Approved-Support-Systems-for-Tempur-Pedic-Mattresses"
-        },
-        {
           "title": "Harvey Norman SG：Tempur Prima SmartCool Firm Queen 150 × 190 × 21",
           "url": "https://www.harveynorman.com.sg/bed-frames-and-mattresses/bedroom/mattresses-en/queen-en/tempur-prima-smartcool-firm-mattress-queen-size.html"
         },
         {
-          "title": "Harvey Norman SG：TEMPUR Aspire 電動床座 Queen",
-          "url": "https://www.harveynorman.com.sg/bed-frames-and-mattresses/bedroom/mattresses-en/queen-en/tempur-aspire-adjustable-bed-base-valid-for-purchase-with-a-tempur-mattress-queen-size.html"
-        },
-        {
           "title": "IKEA SG：LYNGÖR 排骨床座含腳 150 × 200",
           "url": "https://www.ikea.com/sg/en/p/lyngoer-slatted-mattress-base-incl-leg-dark-grey-s99608240/"
-        },
-        {
-          "title": "IKEA SG：TARVA 床架 150 × 200",
-          "url": "https://www.ikea.com/sg/en/p/tarva-bed-frame-pine-s39198514/"
-        },
-        {
-          "title": "IKEA SG：VEVELSTAD 床架 150 × 200",
-          "url": "https://www.ikea.com/sg/en/p/vevelstad-bed-frame-white-60506394"
-        },
-        {
-          "title": "HipVan：Hiro Queen 實木平台床",
-          "url": "https://www.hipvan.com/products/hiro-queen-wooden-platform-bed"
-        },
-        {
-          "title": "HipVan：Leland Queen 平台床",
-          "url": "https://www.hipvan.com/products/leland-queen-platform-bed"
         },
         {
           "title": "Castlery SG：Miyo Build-Your-Own Bed",
@@ -25017,84 +22954,39 @@
     "lighting-design": {
       "title": "全屋燈光設計",
       "updated": "2026-11-29",
-      "summary": "色溫固定（客餐廳與書房 3500K、廚房與浴室 4000K、臥室走廊陽台 3000K）；嵌燈同一款深藏防眩 10 W Ø75；臥室與書房不做假天花，原有燈位明裝 IKEA NYMÅNE 4 燈白色軌道燈；客廳吊扇 2 葉不帶燈、光不穿過扇葉；陽台吊扇 44″ 帶燈。",
-      "body": "## 結論\n> 2026-11-25：全屋牆面開關改由 Patrick 規劃位置、鍵數與型號；本頁原本的開關編號與位置已移除，其餘照舊。\n\n- **色溫固定**：客餐廳、書房 3500K；廚房、浴室 4000K；臥室、走廊、陽台 3000K；女傭房與閱讀燈 2700K；化妝燈、衣櫃燈、鏡櫃燈帶 4000K。屋主只按實體開關，可調色溫要靠 App，不採用。\n- **嵌燈同一款**（客餐廳、廚房、浴室、走廊）：深藏防眩 10 W、開孔 Ø75、光束約 50°、切光 35°、CRI ≥ 90（R9 > 50）、UGR < 19、無頻閃、SDCM ≤ 3；只差色溫（A 3500K／B 4000K／C 3000K）與防水（E IP65）。\n- **主臥、小孩房、客房、書房不做假天花**：原有燈位明裝 **IKEA NYMÅNE 4 燈白色軌道燈**（73 cm，S$49.90），不打槽、不降天花；燈頭打牆、衣櫃、書桌，不朝床頭。\n- **燈泡 GU10**：臥室 **Philips MASTER LED ExpertColor GU10 5.5-50W 930 36D**（3000K、CRI 97、375 lm，RS S$33.51 未稅）；書房 3500K：Philips 與 LEDVANCE 都沒有 3500K 高顯色 GU10 → 淘寶 GU10 3500K Ra ≥ 90（型號待確認）。\n- **吊扇**：客廳 56″ 2 葉不帶燈；客廳陽台 44″ 帶燈（戶外防潮 IP44 以上、3000K）。\n- **只開關、不調光**：要調亮度的只有兩條 Aqara LED Strip T1：電視牆洗牆燈（PS5 時 20%）、主臥床頭燈條（雙按 5% 夜燈）。\n- **亮度**：客廳 300、餐桌 400、檯面 500、洗手台 300、臥室 100–150、走廊 100 lux，都高於 IES 最低值。\n- **下單前先買嵌燈 A、B 各 1–2 盞樣品**，晚上現場看眩光與色溫。\n\n## 客餐廳\n- **構圖**：兩排嵌燈平行落地窗，離窗簾盒 20、離後側 40，對稱於電視與沙發中線；每排 3 盞、間距 170：餐區兩角（對稱於餐桌中線）＋沙發旁。餐桌 2 盞沿桌長對稱、往牆偏離餐桌中線 10（屋主 2026-11-29：餐廳 4 盞往牆移 10），吊扇在兩區之間留白。\n- **沙發與電視**：沙發上方、沙發到電視之間不放燈（拿掉電視櫃前 2 盞）；電視牆由洗牆燈照亮，看電視的視線裡沒有燈。\n- **電視牆雙頭洗牆燈**：天花 260，離牆 60、對準電視中線；2 × 7 W、24°、俯仰 ≥ 55°，兩頭外擺 40°、俯 55°，光斑在螢幕上緣以上；燈在螢幕的鏡像點約離地 234，沙發看不到反光。自己一個迴路（電視牆洗牆燈）；T1 留著當可調光背光。\n- **牆面亮**：兩排用可調角度款，往窗簾和牆偏 15–20°；鋼琴 1 盞在鋼琴正中（7 W ≈ 438 lm）。\n- **亮度**：9 × 650＋鋼琴 438 ≈ 6,290 lm；加洗牆燈 T1 ≈ 850、雙頭洗牆燈 ≈ 880 → ≈ 8,000 lm，現居 CWT（≈ 6,000 lm，屋主覺得 9 成夠）的 1.3 倍。\n\n| 場景 | 按鍵 |\n|---|---|\n| 看電視、PS5 | 洗牆燈（PS5 調 20%） |\n| 放鬆 | 客廳燈（電視兩側 2＋走道 2＋鋼琴 1）＋電視牆燈 |\n| 吃飯 | 餐廳燈（四角 4＋餐桌 2） |\n| 全亮 | 五鍵全開 |\n\n## 軌道燈（臥室、書房）\n| 型號 | 規格 | 價格 | 結論 |\n|---|---|---|---|\n| NYMÅNE 4 燈 白 | 73 cm、GU10 ×4 另購、每燈可轉 | S$49.90 | **選** |\n| KRUSNATE 4 燈 白 | 52 cm、GU10 ×4 | S$19.90 | 備選：短 21，燈頭擠 |\n| BÄVE LED 3／5 燈 白 | 內建 LED 2700K、不能換、未標 CRI | S$69.90／79.90 | 不選：色溫不對 |\n| SKURUP 3 燈 | 96 cm、GU10 | S$29.90 | 不選：只有黑色 |\n\n- 中心對準原有燈位，接線盒直接接燈座，不打槽；燈頭往外打，躺床只看到燈罩背面。\n- 每房 4 × 375 lm ≈ 1,500 lm，約 9 m² ≈ 150 lux。\n\n| 房間 | 方向 | 4 盞打哪裡 | 色溫 |\n|---|---|---|---|\n| 主臥 | 橫跨床寬 | 陽台門、床尾牆、入口、衣櫃走道 | 3000K |\n| 小孩房 | 平行窗 | 兩側牆、衣櫃、門口 | 3000K |\n| 客房 | 順著床 | 門口、床尾牆、書桌、衣櫃 | 3000K |\n| 書房 | 平行書桌 | 書桌 ×2 交叉、門口、窗簾 | 3500K |\n\n## 吊扇與光\n- **客廳**：葉片面離地約 225，在假天花 260 下 35。切光 35° 的光錐在葉片面半徑 25；扇 56″ 半徑 71 → 嵌燈離扇心 < 96 光才穿過扇葉。餐廳 4 盞已往牆移 10，最近的嵌燈 133.5 → 全過；安全線 101（葉尖外 30）。洗牆燈與日光不經過扇葉上方。\n- **2 葉 vs 3 葉**：閃的頻率 = 葉片數 × 每秒轉數；2 葉轉得快但每圈只遮 2 次，兩者都在約 5–10 Hz，看得到。所以重點是光不穿過扇葉，跟葉片數無關；2 葉每次遮光較久，穿過時更明顯。\n- **陽台**：44″（Ø112），陽台正中往鞦韆側 13；葉尖離曬衣架 34、離鞦韆繩（擺到 ±100，葉片高度偏離吊點約 19）約 68、離外緣與玻璃牆各 27（48″ 只剩 22）。帶燈取代靠曬衣架那盞筒燈。燈、扇分兩路接線，選扇要支援。\n\n## 原則\n- **色溫交界**：相鄰空間最多差 500K；浴室關門看不到。\n- **眩光**：坐沙發、躺床、躺按摩椅的視線範圍內不放燈、不打燈頭；嵌燈離牆 40–80，照牆和櫃面。\n- **電視**：沙發正上方不放燈；打 PS5 只留洗牆燈 20%。\n- **頻閃**：驅動要無頻閃（IEEE 1789 無風險區，或 Pst ≤ 1、SVM ≤ 0.4），手機慢動作錄影檢查樣品。\n\n## 各房間\n| 房間 | 燈具 | 迴路 | 色溫 |\n|---|---|---|---|\n| 客餐廳 | 嵌燈 A ×9（鋼琴 7 W）、雙頭洗牆燈、洗牆燈 T1、電視櫃底燈、吊扇 56″ | 客廳燈、餐廳燈、電視牆洗牆燈、電視牆燈條、電視櫃底燈 | 3500K |\n| 玄關 | 現有 skylight ×3（型號未知） | 玄關燈 | 未知 |\n| 廚房 | 嵌燈 B ×6、吊櫃下燈帶 | 廚房主燈、吊櫃下燈 | 4000K |\n| 女傭房 | 吸頂無葉風扇燈（型號待選）、NYMÅNE 閱讀燈 | 風扇燈電源、閱讀壁燈 | 3000K／閱讀 2700K |\n| 主臥 | 軌道燈、床頭 T1、衣櫃 PIR | 主臥燈、床頭燈條 | 3000K |\n| 衛浴 1 | 嵌燈 B ×2、E ×1、鏡櫃燈帶、化妝燈 | 燈、化妝燈、抽風機 | 4000K |\n| 衛浴 2 | 嵌燈 B ×2、E ×1、鏡櫃燈帶 | 燈、抽風機 | 4000K |\n| 小孩房 | 軌道燈 | 主燈 | 3000K |\n| 客房 | 軌道燈、NYMÅNE 閱讀燈、衣櫃 PIR | 主燈；閱讀燈用燈上開關 | 3000K |\n| 書房 | 軌道燈 | 主燈 | 3500K |\n| 走廊 | 嵌燈 C ×3 | 走廊燈 | 3000K |\n| 客廳陽台 | 吊扇燈、明裝筒燈 F ×1 | 吊扇燈、吊扇、筒燈（原有開關） | 3000K |\n| 主臥陽台 | 明裝筒燈 F ×1 | 原有 | 3000K |\n\n## 燈具表\n| 型號 | 規格 | 數量 | 參考 |\n|---|---|---|---|\n| A 嵌燈 3500K | 深藏防眩 10 W、Ø75、≈ 50°、CRI ≥ 90 | 9（鋼琴 7 W ×1） | 西顿 CDN 深杯防眩嵌入式筒灯（淘寶 ¥90–100），開孔待確認 |\n| B 嵌燈 4000K | 同 A，IP44 面蓋 | 10 | 同 A |\n| C 嵌燈 3000K | 同 A | 3 | 同 A |\n| E 淋浴嵌燈 4000K | 同 A，IP65 | 2 | 同品牌防水款 |\n| K 軌道燈 | IKEA NYMÅNE 4 燈 白 | 4 | S$49.90 |\n| G 燈泡 GU10 | 930 CRI 97 ×12；3500K Ra ≥ 90 ×4 | 16 | Philips ExpertColor／淘寶 |\n| U 燈帶 | 24 V COB CRI ≥ 90，鋁槽；廚房 4000K、電視櫃 3000K | ≈ 3 m | 淘寶 |\n| T 智能燈帶 | Aqara LED Strip T1 | 2 | S$69／2 m |\n| W 雙頭洗牆燈 3500K | 嵌入式雙頭可調 2 × 7 W、24°、俯仰 ≥ 55°、CRI ≥ 90、深藏防眩 | 1 | 淘寶雙頭格柵燈，型號待確認 |\n| S 天窗燈（現有） | PeseTech Skylight 系列；datasheet 30120W 每盞最高 3,600 lm，實際型號未知 | 3 | 已裝 |\n| P 衣櫃燈 | 24 V 鋁槽燈＋PIR 4000K | 3 | 木作附 |\n| R 閱讀壁燈 | IKEA NYMÅNE 接線式＋SOLHETTA 2700K | 2 | S$25.90＋燈泡 |\n| H 吸頂無葉風扇燈 | 全包覆、厚 ≤ 13（見吊扇調研） | 1 | 待選 |\n| F 陽台筒燈 | 明裝 IP65 3000K ≈ 10 W | 2 | 待確認 |\n| V 陽台吊扇 | 44″ 帶燈、IP44 以上 | 1 | 待選 |\n\n## 預算（燈具，不含電工）\n| 項目 | 估價 S$ | 備註 |\n|---|---|---|\n| 嵌燈 A/B/C/E 24 盞 | 480–590 | 淘寶＋9% GST＋運費 |\n| 雙頭洗牆燈 ×1 | 40–80 | 淘寶 |\n| IKEA NYMÅNE 4 燈 ×4 | ≈ 200 | |\n| GU10 燈泡 16 顆 | ≈ 480 | Philips 12 × 36.5（含 GST）＋淘寶 4 顆 |\n| 燈帶 U＋驅動 | 100–150 | |\n| T1 ×2＋延長 | ≈ 165 | |\n| IKEA 閱讀燈、吸頂燈 | ≈ 70 | |\n| 陽台筒燈 F ×2 | 40–80 | |\n| 陽台吊扇帶燈 | 300–600 | 待選 |\n| **合計** | **≈ 2,000–2,500** | |\n\n## 待確認\n- 嵌燈實際開孔、R9、頻閃，靠樣品驗證。\n- 玄關現有 skylight：型號、版本、原有接線未知；走廊亮度是否夠由屋主決定。\n- 雙頭洗牆燈要找俯仰 ≥ 55° 的款（多數只到 30°，30° 光會落在螢幕上）。\n- 原有天花燈位：圖上畫在房間中心，軌道燈中心對準實際燈位。\n- 陽台樓板高度（以 280 計）。\n- 書房 3500K GU10 高顯色型號。",
+      "summary": "客餐廳嵌燈已安裝，可調光、可調色溫；臥室與書房原燈位明裝 IKEA NYMÅNE 4 燈軌道燈；客廳吊扇 2 葉不帶燈，陽台吊扇 44″ 帶燈。",
+      "body": "## 結論\n- **客餐廳嵌燈**：已安裝，可調光、可調色溫。\n- **主臥、小孩房、客房、書房**：不做假天花，原燈位明裝 **IKEA NYMÅNE 4 燈白色軌道燈**（73 cm，S$49.90，[IKEA SG](https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/)）×4；燈頭打牆、衣櫃、書桌，不朝床頭。\n  - 燈泡 GU10：臥室 **Philips MASTER LED ExpertColor GU10 5.5-50W 930 36D**（3000K、CRI 97）；書房 3500K Ra ≥ 90（淘寶）。\n- **智能燈條：Aqara LED Strip T1 ×2**：電視牆、主臥床頭。\n- **閱讀壁燈**：客房、女傭房 IKEA NYMÅNE 接線式＋SOLHETTA 2700K。\n- **吊扇**：客廳 56″ 2 葉不帶燈；客廳陽台 44″ 帶燈（IP44 以上，型號待選）。\n- **女傭房**：吸頂無葉風扇燈，見「女傭房吸頂風扇比較」。",
       "sources": [
-        {
-          "title": "US DOE Building America：High-Performance Lighting Strategy Guideline（引 IES Lighting Handbook 10th ed. 住宅照度表）",
-          "url": "https://www1.eere.energy.gov/buildings/publications/pdfs/building_america/strategy_guideline_high_perf_lighting.pdf"
-        },
         {
           "title": "Aqara LED Strip T1 規格（600 lm／2 m、2700–6500K、5 W/m）",
           "url": "https://www.domadoo.fr/en/lighting/6736-led-strip-t1-aqara-6975833350933.html"
-        },
-        {
-          "title": "Philips GreenSpace G6 嵌燈（新加坡 Signify，UGR 19、CRI 90）",
-          "url": "https://www.signify.com/en-sg/prof/indoor-luminaires/downlights/philips-greenspace-g6/LP_CF_9427277_EU/family"
-        },
-        {
-          "title": "西顿 CDN 深杯防眩嵌入式筒灯（價格參考）",
-          "url": "https://m.maigoo.com/news/674597.html"
         },
         {
           "title": "IKEA NYMÅNE wall/reading lamp, wired-in – IKEA SG",
           "url": "https://www.ikea.com/sg/en/p/nymane-wall-reading-lamp-wired-in-inst-white-90356963/"
         },
         {
-          "title": "IKEA BARLAST LED ceiling/wall lamp, white, 25 cm – IKEA SG",
-          "url": "https://www.ikea.com/sg/en/p/barlast-led-ceiling-wall-lamp-white-50525996/"
+          "url": "https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/",
+          "title": "IKEA SG · NYMÅNE ceiling spotlight with 4 spots, white"
         },
         {
-          "title": "Aqara H1 EU (with neutral)",
-          "url": "https://www.aqara.com/en/product/smart-wall-switch-h1-with-neutral/"
-        },
-        {
-          "label": "IKEA SG · NYMÅNE ceiling spotlight with 4 spots, white",
-          "url": "https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/"
-        },
-        {
-          "label": "IKEA SG · KRUSNATE ceiling spotlight with 4 spots, white",
-          "url": "https://www.ikea.com/sg/en/p/krusnate-ceiling-spotlight-with-4-spots-white-70564190/"
-        },
-        {
-          "label": "IKEA SG · BÄVE LED ceiling track, 3 spots, white",
-          "url": "https://www.ikea.com/sg/en/p/baeve-led-ceiling-track-3-spots-white-40399719/"
-        },
-        {
-          "label": "IKEA SG · BÄVE LED ceiling track, 5 spots, white",
-          "url": "https://www.ikea.com/sg/en/p/baeve-led-ceiling-track-5-spots-white-30399729/"
-        },
-        {
-          "label": "IKEA SG · SKURUP ceiling track, 3 spots, black",
-          "url": "https://www.ikea.com/sg/en/p/skurup-ceiling-track-3-spots-black-10395925/"
-        },
-        {
-          "label": "IKEA SG · spotlights",
-          "url": "https://www.ikea.com/sg/en/cat/spotlights-20506/"
-        },
-        {
-          "label": "RS SG · Philips MASTER LED ExpertColor GU10 5.5 W 3000K (930)",
-          "url": "https://sg.rs-online.com/web/p/led-bulbs/1383516"
+          "url": "https://sg.rs-online.com/web/p/led-bulbs/1383516",
+          "title": "RS SG · Philips MASTER LED ExpertColor GU10 5.5 W 3000K (930)"
         }
       ]
     },
     "study-door": {
       "title": "書房門做法",
-      "updated": "2026-11-20",
-      "summary": "選 A 向內平開門（鉸鏈在側牆那邊）：隔音隱私最好、插座都不動、門旁 145 牆空出來放櫃；B 保留現況房內拉門最省但漏聲且吃掉 105 牆面；C 走廊側拉門淨開只剩 80、擋衛浴 2 門旁牆面；D 暗袋門要拆牆。",
-      "body": "## 結論\n> 2026-11-25：全屋牆面開關改由 Patrick 規劃位置、鍵數與型號；本頁原本的開關編號與位置已移除，其餘照舊。\n\n- **選 A：向內平開門，鉸鏈在側牆那邊。** laminate 實心門＋門框四周膠條＋門底自動落下密封條（automatic drop seal）。\n  - 按摩椅聲音、深夜燈光不漏到正對面的小孩房（兩門相距 110）。\n  - 書桌、按摩椅插座都在對面牆，不用動；門旁 145 牆空出來，書房櫃可放這裡。\n  - 開門貼側牆空牆，書桌在對面牆；費用約 S$500–800（Patrick 報價）。\n- **不選 B（保留房內明裝拉門）**：免費，但四周有縫；門片停放吃掉 105 牆面，門楣盒疊在冷氣箱下。\n- **不選 C（拉門改到走廊側）**：走廊側只有 85 牆可停，淨開剩約 80；擋住衛浴 2 門旁牆面；走廊多一條門楣盒。\n- **不選 D（暗袋門）**：要拆牆重做（Eclisse 有 100 mm 牆用套件），還動到主臥門框；約 S$1,800–3,000。\n\n## 比較\n| 方案 | 淨開 | 隔音 | 費用（S$） |\n|---|---|---|---|\n| **A 平開門（向內）** | ≈86 | 最好 | 500–800 |\n| B 現況拉門（房內） | ≈97 | 差 | 0–150 |\n| C 走廊側拉門 | ≈80 | 差 | 200–400 |\n| D 暗袋門 | ≈89 | 普通 | 1,800–3,000 |\n\n## 圖面量測\n- 現況：拉門裝在房內；從房內面向門洞，門片往左停在 145 牆上（往牆角那側）。\n- 門洞牆到牆 100、牆厚 10；門洞一側到牆角 145，書桌那側到側牆 5。\n- 書桌離門牆 95；走廊 110；走廊牆往衛浴 2 門框 85、往主臥門 35。\n\n## 待確認\n- 現有拉門門片寬（估 105）。\n- 冷氣箱底離地高度：平開門框頂要在它下方。\n- 門牆材質（只有 D 需要）。\n",
-      "sources": [
-        {
-          "title": "Eclisse Single Pocket Door Kit – 100mm finished wall, 926 × 2040 door",
-          "url": "https://www.ironmongerydirect.co.uk/product/eclisse-single-pocket-door-kit-100mm-finished-wall-thickness-926-x-2040mm-door-size-263450"
-        }
-      ]
+      "updated": "2026-11-29",
+      "summary": "已定 A：向內平開門，鉸鏈在側牆那邊。",
+      "body": "## 結論\n- **A：向內平開門，鉸鏈在側牆那邊**；laminate 實心門、門底自動落下密封條。\n  - 按摩椅聲音與深夜燈光不漏到對面小孩房。\n  - 門旁 145 牆空出來放書房櫃；插座都不動。",
+      "sources": []
     },
     "cctv-wifi": {
       "title": "攝影機與 Wi-Fi 配置",
-      "updated": "2026-11-25",
-      "summary": "依屋主 2026-11-25 決策文件：Wi-Fi 用 UCG Ultra＋TP-Link TL-SG1005P＋U7 Lite ×3（190 櫃、走廊、主臥），電視櫃 5 口交換器，約 S$801；攝影機 Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房），24 小時本機錄影像加聲音、回家鏡頭收起，約 S$1,683；合計約 S$2,484。",
-      "body": "## 結論\n- **決策來源：[《SKG 網路與攝影機方案比較》（2026-11-25）](https://claude.ai/artifact/NSt4hhZJ8LPt6ygBvWEGh4)**，本頁與圖面依它同步。\n- **Wi-Fi：UCG Ultra＋TL-SG1005P＋U7 Lite ×3，電視櫃另加一台 5 口交換器，約 S$801。** 手機 App 管、不用一直開著的電腦；每台 AP 的 2.4 GHz 能各自鎖頻道避開 Zigbee；AP 33 mm 薄；訪客 Wi-Fi 獨立網段。\n- **攝影機：Aqara Camera Hub G350 ×3，含變壓器和記憶卡約 S$1,683（不含吸頂支架）。** 三台都 24 小時錄影像加聲音、只存 microSD；回家時鏡頭捲進機身、停止錄影；用 Aqara App，跟 Zigbee 開關同一套場景。\n- **合計約 S$2,484。**\n- **不裝**：玄關（屋主 2026-11-25 拿掉）、女傭房、兩間浴室、客房、主臥、書房、走廊、兩個陽台；也不拍門外公共走廊。\n\n## Wi-Fi 前提\n- ISP：StarHub 5 Gbps（最便宜的方案，附 TP-Link HB615 路由器）；實際只需要約 1 Gbps。\n- 優先順序：智能家居穩定第一，AP 吸頂薄、好看第二；另外要少管理、預算合理。\n- 全屋 Aqara Zigbee 開關，透過有線的 Aqara Hub M3 連線。\n- helper 的手機用獨立的訪客 Wi-Fi，碰不到燈和攝影機設定就好，不要求完全隔離；方案 A 本身就是完整隔離。\n\n## Wi-Fi 比較\n| 方案 | 總價 | 2.4 GHz 鎖頻道 | 主要問題 |\n|---|---|---|---|\n| **A. UCG Ultra＋TL-SG1005P＋U7 Lite ×3（選）** | **約 S$801** | 可以，每台各自鎖 | 比 B 多 S$219 |\n| B. U7 Lite ×3＋TL-SG1005P＋Mac mini 跑 UniFi OS Server | 約 S$582 | 可以 | 停電後 Mac 卡在登入畫面；管理軟體手動更新、搶先體驗版；訪客只擋同一台 AP |\n| C. Deco X50-PoE ×3（AP 模式） | 約 S$569 | 不行（新加坡版 V1 韌體） | 68.6 mm 厚；頻道自動跳 |\n| D. Omada EAP613 ×3＋免費雲端 | 約 S$514 | 能否逐台鎖查不到 | Wi-Fi 6；靠 TP-Link 雲端 |\n| E. UCG Ultra＋USW Lite 8 PoE＋U7 Lite ×3＋Flex Mini（原規劃） | S$944 | 可以 | 比 A 貴 S$143，多的功能用不到 |\n\n- **少管理**：B 便宜 S$219，但不符合「設好就不用管」。\n- **智能家居穩定**：Aqara M3 的 Zigbee 頻道使用者改不了；萬一撞頻，A 只要在 App 改 AP 頻道，C 只能碰運氣或全屋開關重新配對。加分項，不是決定性因素。\n- **便宜的交換器就夠**：TL-SG1005P 是不網管交換器，會讓帶 VLAN 標籤的封包直接通過，不用買 S$186 的 USW Lite 8 PoE；三台 AP 共 39 W，在 65 W 以內。\n\n## 放哪裡、接什麼\n| 位置 | 設備 | 接法 | 插座 |\n|---|---|---|---|\n| 弱電箱旁的櫃子 | 光纖 ONT（已裝） | 光纖進來 | 要（S-46） |\n| 同上 | UCG Ultra | WAN 接 ONT | 要（S-46） |\n| 同上 | TL-SG1005P | 第 5 埠上聯 UCG Ultra；第 1–3 埠各一條線到 AP1／2／3，同時供電 | 要（S-46） |\n| 走道口 190 櫃最上格後牆 | U7 Lite（AP1） | PoE | 不用 |\n| 三房走道中間的天花 | U7 Lite（AP2） | PoE | 不用 |\n| 主臥門內、開門範圍正上方的天花 | U7 Lite（AP3） | PoE | 不用 |\n| 電視櫃左格 | 5 口交換器 | 一條線回 UCG Ultra；下面接電視、PS5 Pro、Hub M3、Apple TV（用滿） | 要（S-22） |\n\n| 設備 | 埠 | 接到 |\n|---|---|---|\n| UCG Ultra | WAN | 光纖 ONT |\n| UCG Ultra | LAN 1／2 | TL-SG1005P、電視櫃 |\n| UCG Ultra | LAN 3／4 | 客房 D-02、書房 D-03 |\n| TL-SG1005P | 1／2／3（PoE+） | AP1、AP2、AP3 |\n| TL-SG1005P | 4／5 | 空；上聯 |\n\n- **新拉 Cat6 只有 3 條（2026-11-25）**：弱電箱經假天花各自拉到 AP1、AP2、AP3，PoE、不串接，兩端貼同一標籤。\n- **電視櫃 D-01、客房 D-02、書房 D-03 用發展商原有網路孔**：線已預埋到弱電箱（屋主 2026-11-25），在弱電箱跳線，不用新拉、圖上不畫。\n- **攝影機只走 Wi-Fi（2026-11-25）**：不拉 Cat6，天花只留 13A 插座供電。\n- **原規劃的 TV2（KEF）取消**：KEF 主喇叭、Switch 2 走 Wi-Fi。\n- **StarHub 附的 HB615** 用不到，收好；合約結束時可能要歸還。\n- **ONT 已裝在櫃子裡**；StarHub 開通時確認不會換成光貓路由一體機。\n- **弱電箱電源與散熱**：現場已有 4 個插座（S-46）、隔板、排風扇（屋主 2026-11-25）：ONT、UCG Ultra、TL-SG1005P 各一孔，留一孔；排風扇已有，不用改百葉門；平放、不疊放；不放進配電盤本體。配線架 FORTEQ D1–D13＋SP：D1 貼 TV，study room 那格在 D11／D12。\n\n## 裝好後設定一次\n1. 開三個 Wi-Fi：家、家電（勾選 IoT 相容模式）、訪客（helper 用）。\n2. 在 Aqara M3 的 Network Information 查 Zigbee 頻道（使用者改不了），三台 AP 的 2.4 GHz 鎖在避開 Zigbee、彼此也不重疊的頻道，頻寬 20 MHz。\n3. 關掉韌體自動更新和夜間自動換頻道。\n4. 用手機連一次訪客 Wi-Fi，確認拿到的是訪客網段的 IP。\n\n## 攝影機需求\n- 三個位置：客餐廳、廚房（女傭房門那端往外拍）、小孩房（窗邊天花角、背對窗）。都裝天花，每個位置有 UK 插座，走 Wi-Fi。\n- 三台都錄影像加聲音，24 小時連續錄，只存本機，不上雲、不付月費。\n- 鏡頭能遠端轉動。\n- 回家時看不到鏡頭對著家人，而且不錄；場景要能只關其中幾台。\n- 人在外面能看即時畫面和回放；屋主、太太和其他家人都能看。\n\n## 攝影機比較\n| | **Aqara G350（選）** | Tapo C225 | Aqara E1 |\n|---|---|---|---|\n| 三台價格（不含配件） | S$897 | S$207 | S$297 |\n| 回家時看不到鏡頭 | **可以**：鏡頭捲進機身 | **可以**：鏡頭轉進機身 | **不行**：只是轉向 |\n| 隱私時停止錄影 | 是 | 是 | 是（轉開並休眠） |\n| 場景只關其中幾台 | 可以，每個動作指定一台 | 可以 | 可以 |\n| 依家人到家／離家觸發 | 每人各建一份；「最後一人離開」是實驗功能 | 任何一人離家就解除隱私 | 同 G350 |\n| Wi-Fi | **2.4 和 5 GHz** | 只有 2.4 GHz | 只有 2.4 GHz |\n| 天花倒裝 | 可翻轉；沒附支架；倒裝預設點會跑掉 | 官方支援吸頂 | 附吊頂支架 |\n| 24 小時本機錄影 | microSD 最大 512GB | 512GB 約 32 天 | microSD 最大 512GB |\n| 家人共用 | 管理員和成員 | 看回放要給管理員權限 | 同 G350 |\n| 本機串流 | 預設關閉 | 要設帳號密碼 | 沒有 |\n| 跟 Aqara 開關同一套場景 | 是 | 否 | 是 |\n\n- **排除**：UniFi Protect 可轉的機型三台功耗超過錄影主機供電，也做不到回家自動關；Reolink 沒有回家自動進隱私模式；Eufy 有 2022 年沒開雲端也上傳資料的紀錄。\n\n## 推薦：Aqara G350 ×3，約 S$1,683\n| 品項 | 數量 | 價格 |\n|---|---|---|\n| Aqara Camera Hub G350 | 3 | S$897 |\n| Apple 20W USB-C 變壓器（英規） | 3 | S$87 |\n| SanDisk High Endurance 512GB microSD | 3 | S$698.70 |\n| 吸頂支架（1/4\" 通用款） | 3 | 未找到合適商品 |\n| **合計** | | **約 S$1,683** |\n\n- **回家看不到鏡頭**：鏡頭實體捲進機身，不靠有 bug 的預設點。\n- **只關某幾台**：在 Aqara App 跟 Zigbee 開關同一套場景裡設定，每台分開控制。\n- **不佔 2.4 GHz**：三款裡唯一能走 5 GHz 的，不跟 Zigbee 搶頻段；連「家」Wi-Fi。\n- **錄影和共用**：影像加聲音、24 小時本機錄、不付月費；家人共用分管理員和成員。\n- **helper 網路**：本機串流預設關閉；她在訪客網段。\n- **次選 Tapo C225**（三台加記憶卡約 S$906，附變壓器）：預算最優先時選。代價是只有 2.4 GHz、任何一人離家就解除隱私、家人要看回放得給管理員權限、不能跟 Aqara 場景連動。\n- **Apple Home 不用在攝影機**：HKSV 錄影存 iCloud 且只錄片段，不符合需求；回家自動關鏡頭也要在 Aqara App 裡做。\n\n## 注意\n- 記憶卡佔了一大半花費，512GB 是上限，不是必須；容量可以等實際錄了幾天再決定。\n- 裝好後實測：自動化觸發隱私模式時，從下方確認鏡頭完全藏起來；Apple 20W 變壓器能穩定供電給 G350；倒裝後預設點會跑掉（已知 bug）。\n- 不要打開攝影機的 RTSP（本機串流）。\n- 依人力部規定，告知 helper 每台攝影機的位置，連同錄音一起告知。\n\n## 攝影機配置\n| 編號 | 位置 · 朝向 | 看什麼 | 供電 |\n|---|---|---|---|\n| CAM-01 客餐廳 | 陽台門旁天花角，朝客廳斜對角 | 沙發、餐桌、電視、玄關走道口 | P-01 |\n| CAM-03 小孩房 | 靠窗天花角（清淨機那側），背對窗朝房門 | 全房、房門、床（不正對床；不逆光） | P-03 |\n| CAM-04 廚房 | 廚房天花 240，女傭房門那端、離門牆 10、對準門中線，朝廚房門 | 爐具、水槽、廚房門；背後是女傭房門牆 | P-08 |\n\n- 三台都是 G350，天花倒裝、App 內翻轉畫面；每點天花內 13A 插座＋Apple 20W USB-C 變壓器，走 Wi-Fi、不拉 Cat6。\n- CAM-04 放在女傭房門那端、背對門：鏡頭轉到底也只轉到門上方的牆，看不進她房間。\n\n## 法規：家中攝影機與女傭\n| 規定 | 來源 | 本案做法 |\n|---|---|---|\n| 雇主必須告知女傭家中所有攝影機的存在與位置 | MOM 國會書面答覆 2026-05-06 | 入職第一天書面列出 3 台位置、錄影時段，並說明三台都錄聲音，請她簽收 |\n| 不可裝在會損害女傭隱私的地方（換衣處、浴室） | MOM／SPF 回覆 2015 | 女傭房、兩間浴室不裝；廚房機背對女傭房門 |\n| 未經同意觀看、拍攝他人私密行為屬窺淫罪，最高監禁 2 年 | Penal Code s377BB | 同上；客房也不裝 |\n| 個人或家庭用途不受 PDPA 義務約束 | PDPA s4(1)(a) | 家用不必貼告示，但上面三條照樣適用 |\n| 不可對鄰居造成不合理干擾；門外公共區要守 MCST by-laws | CDRA 2015（PropertyGuru 整理） | 大門不裝攝影機，門外公共走廊不拍 |\n\n## Wi-Fi 覆蓋：U7 Lite ×3\n| 位置 | AP | 原估 | 混凝土牆估 |\n|---|---|---|---|\n| 客廳、餐桌、電視 | AP-01 | −35 至 −41 | −35 至 −41 |\n| 廚房 | AP-01 背面 | −50 至 −57 | −65 至 −66 |\n| 女傭房床 | AP-01 背面 | −37 至 −45 | −45 至 −53 |\n| 大門 | AP-01 | −57 | −69 |\n| 小孩房、客房、書房 | AP-02 | −40 至 −44 | −44 至 −48 |\n| 主臥床頭 | AP-03 | 約 −44 | 約 −44 |\n| 主浴 | AP-03 | 約 −57 | 約 −65 |\n| 主臥陽台 | AP-03 | 約 −61 | 約 −65 |\n\n- 單位 dBm、5 GHz；沿用電與智能家居的估算法，每道牆由 8 改 12 dB（混凝土）；牆材待確認。\n- AP-01 直立鎖在走道口 190 櫃最上格背板、盤面朝客廳（格內淨寬、淨高 ≥ 20，櫃門木作、留通風）；AP-02 走廊假天花、三間臥室門正中；AP-03 主臥門開門扇正上方的假天花。\n- 客廳 Wi-Fi 只給手機、平板：電視、PS5 Pro、Apple TV、Hub M3 接電視櫃 5 口交換器。\n\n## 點位（木作前給 Patrick）\n| 點位 | 動作 | 位置 · 做法 | 理由 |\n|---|---|---|---|\n| NET-01 弱電箱 | 放 UCG Ultra＋TL-SG1005P | ONT 旁；現有 4 個插座（S-46）、排風扇；配線架 D1–D13 | 所有網路線匯集於此 |\n| AP-01／02／03 | U7 Lite，PoE | 190 櫃最上格背板／走廊天花／主臥門扇上方天花；各一條 Cat6 | AP 不用插座 |\n| D-01／NET-00 | 原有網路孔 | 電視牆原孔，已預埋到弱電箱；左格 5 口交換器插 S-22 | TV2 取消 |\n| D-02、D-03 | 原有網路孔，保留 | 客房書桌下、書房電腦桌旁；已預埋到弱電箱；接 UCG Ultra LAN 3／4 | 發展商已做 |\n| P-01／03／08 | 天花 13A | Apple 20W 變壓器供 G350；走 Wi-Fi，不拉 Cat6 | 三台 G350 |\n| CAM-02／P-02 | 不做 | 玄關 | 屋主拿掉 |\n\n## 預算\n| 項目 | 數量 | 約價（含 GST） |\n|---|---|---|\n| UCG Ultra | 1 | S$219 |\n| TP-Link TL-SG1005P | 1 | S$70 |\n| UniFi U7 Lite | 3 | S$492 |\n| 電視櫃 5 口交換器（如 TL-SG105） | 1 | 約 S$20 |\n| **Wi-Fi 小計** | | **約 S$801** |\n| Aqara Camera Hub G350 | 3 | S$897 |\n| Apple 20W USB-C 變壓器（英規） | 3 | S$87 |\n| SanDisk High Endurance 512GB | 3 | S$698.70 |\n| **攝影機小計** | | **約 S$1,683** |\n| **設備合計** | | **約 S$2,484** |\n\n- 另計：新拉 Cat6 3 條（約 S$100–120／點）、天花 13A × 3 與弱電箱 13A 雙孔 × 2 依 Patrick 報價；Apple TV 4K S$399 見智能家居。\n",
+      "updated": "2026-11-29",
+      "summary": "網路：UCG Ultra＋TL-SG1005P＋U7 Lite ×3＋電視櫃 5 口交換器（約 S$801）；攝影機：Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房，約 S$1,683）。",
+      "body": "## 結論\n- **決策文件：[《SKG 網路與攝影機方案比較》](https://claude.ai/artifact/NSt4hhZJ8LPt6ygBvWEGh4)**。\n- **Wi-Fi：UniFi Cloud Gateway Ultra＋TP-Link TL-SG1005P＋U7 Lite ×3**，電視櫃另加 5 口交換器（接電視、PS5 Pro、Hub M3）— 手機 App 管、設好不用顧；每台 AP 的 2.4 GHz 可鎖頻道避開 Zigbee。\n  - AP 位置：走道口 190 櫃最上格、三房走道天花、主臥門上方天花。\n- **攝影機：Aqara Camera Hub G350 ×3** — 回家時鏡頭捲進機身、停止錄影；24 小時錄影像加聲音到 microSD；走 5 GHz Wi-Fi。\n  - 位置：客餐廳（陽台門旁天花角）、廚房（女傭房門那端，朝廚房門）、小孩房（靠窗天花角，背對窗）。\n  - 不裝：玄關、女傭房、浴室、客房、主臥、書房、走廊、陽台。\n- **helper 入職第一天**：書面告知 3 台攝影機位置與錄音，請她簽收（MOM 規定）。\n\n## 購買清單\n| 品項 | 數量 | 約價 |\n|---|---|---|\n| UniFi Cloud Gateway Ultra | 1 | S$219 |\n| TP-Link TL-SG1005P | 1 | S$70 |\n| UniFi U7 Lite | 3 | S$492 |\n| 5 口交換器（如 TL-SG105） | 1 | 約 S$20 |\n| Aqara Camera Hub G350 | 3 | S$897 |\n| 20W USB-C 英規變壓器（有 Safety Mark 即可） | 3 | 約 S$87 |\n| SanDisk High Endurance 512GB | 3 | S$698.70 |\n| **合計** | | **約 S$2,484** |\n\n- 買：UniFi 在 [UI Store SG](https://sg.store.ui.com/sg/en/products/ucg-ultra)；記憶卡在 Challenger。",
       "sources": [
         {
           "title": "決策文件：SKG 網路與攝影機方案比較（2026-11-25）",
@@ -25109,32 +23001,8 @@
           "url": "https://www.aware.org.sg/2015/11/filming-domestic-workers-mom-and-spf-reply/"
         },
         {
-          "title": "Penal Code s377BB 窺淫罪",
-          "url": "https://lawplayer.com/sg/act/PC1871/377BB"
-        },
-        {
-          "title": "PDPA 2012（s4(1)(a) 個人或家庭用途）",
-          "url": "https://sso.agc.gov.sg/Act/PDPA2012?WholeDoc=1"
-        },
-        {
-          "title": "PropertyGuru：家裡內外裝 CCTV 的規定",
-          "url": "https://www.propertyguru.com.sg/property-guides/can-you-install-cctv-camera-outside-and-in-your-home-47274"
-        },
-        {
-          "title": "TSMP Law：Maid Cameras: Naughty Or Nice?",
-          "url": "https://www.tsmplaw.com/forefront/maid-cameras-naughty-or-nice/"
-        },
-        {
-          "title": "Singapore Legal Advice：CCTV 是否侵犯隱私",
-          "url": "https://singaporelegaladvice.com/cctvs-invasion-privacy/"
-        },
-        {
           "title": "UniFi Cloud Gateway Ultra 規格",
           "url": "https://techspecs.ui.com/unifi/cloud-gateways/ucg-ultra"
-        },
-        {
-          "title": "MacRumors: Anker Eufy camera security",
-          "url": "https://www.macrumors.com/2023/01/31/anker-eufy-camera-security"
         },
         {
           "title": "UniFi 新加坡官網：UCG Ultra",
@@ -25157,30 +23025,6 @@
           "url": "https://www.tp-link.com/sg/home-networking/soho-switch/tl-sg105/"
         },
         {
-          "title": "TP-Link 社群：不網管交換器會直接轉送 VLAN 封包",
-          "url": "https://community.tp-link.com/en/home/forum/topic/667574"
-        },
-        {
-          "title": "UniFi：UniFi OS Server",
-          "url": "https://help.ui.com/hc/en-us/articles/34210126298775"
-        },
-        {
-          "title": "TP-Link：Deco X50-PoE 新加坡下載頁",
-          "url": "https://www.tp-link.com/sg/support/download/deco-x50-poe/"
-        },
-        {
-          "title": "TP-Link 社群：Deco 頻道設定討論",
-          "url": "https://community.tp-link.com/en/home/forum/topic/863736"
-        },
-        {
-          "title": "Home Assistant 社群：Deco X50 與 Zigbee 衝突案例",
-          "url": "https://community.home-assistant.io/t/troubleshooting-zigbee2mqtt-issues-with-tp-link-deco-x50-routers-my-experience/783892"
-        },
-        {
-          "title": "Aqara 論壇：M3 改 Zigbee 頻道",
-          "url": "https://forum.aqara.com/t/changing-zigbee-channel-on-m3/208012"
-        },
-        {
           "title": "Aqara：G350 產品頁",
           "url": "https://www.aqara.com/en/product/camera-hub-g350/"
         },
@@ -25189,42 +23033,18 @@
           "url": "https://gizmodo.com/aqara-camera-hub-g350-review-an-excellent-indoor-matter-camera-2000748785"
         },
         {
-          "title": "Aqara 論壇：G350 倒裝預設點 bug",
-          "url": "https://forum.aqara.com/t/g350-bug-preset-inverted-when-mounted-upside-down/306980"
-        },
-        {
-          "title": "TP-Link：Tapo C225",
-          "url": "https://www.tp-link.com/sg/products/details/tapo-c225.html"
-        },
-        {
-          "title": "TP-Link 社群：Tapo 多人定位討論",
-          "url": "https://community.tp-link.com/en/home/forum/topic/823482"
-        },
-        {
-          "title": "iCulture：E1 評測",
-          "url": "https://www.iculture.nl/reviews/aqara-camera-e1-review/"
-        },
-        {
           "title": "Challenger：SanDisk High Endurance 512GB",
           "url": "https://online.challenger.sg/products/sandisk-high-endurance-microsdxc-512gb-uhs-i-card"
-        },
-        {
-          "title": "Apple：20W USB-C 變壓器",
-          "url": "https://www.apple.com/sg/shop/product/muvt3"
         }
       ]
     },
     "helper-fan": {
       "title": "女傭房吸頂風扇比較",
       "short": "吊扇調研",
-      "updated": "2026-11-25",
-      "summary": "屋主 2026-11-25 拍板：吸頂無葉風扇燈，原吸頂燈位留天花出線點，型號後選。只能用全包覆、厚 ≤ 13 cm 的貫流式：首選風生 風影標準款（50 × 50 × 13），次選雷士 NVC 2026 款（先確認厚度）；淘寶款都附燈、沒有新加坡 Safety Mark。",
-      "body": "## 屋主決定（2026-11-25）\n\n> 2026-11-25：全屋牆面開關改由 Patrick 規劃位置、鍵數與型號；本頁原本的開關編號與位置已移除，其餘照舊。\n\n- **用吸頂無葉風扇燈**：水電階段在原吸頂燈位 (442.2, 312.2) 留一個天花出線點（開孔＋電源），型號之後從下表首選 1／2 挑（厚 ≤ 13、全包覆、低噪、可調風）。\n- 取消壁扇 HLP-02、插座 S-14、IKEA BARLAST；保留 NYMÅNE 閱讀壁燈。\n- 風扇燈電源一路（常開），風扇與燈用遙控；閱讀壁燈一路。\n\n## 先講重點\n\n- **這間能用的吸頂扇只有一種：全罩式、機身厚度 ≤ 13 cm 的「吸頂無葉風扇燈」，而且要是貫流式、出風口有格柵。**\n  - 露葉吊扇、隱形（收合）扇葉、吸頂擺頭扇、Exhale 都不合格（原因見下方淨空計算）。\n- **淘寶這一類商品全部附燈、只有 CCC 認證，沒有新加坡 Safety Mark。** 吊扇屬於新加坡 CPS 列管商品，CPS 也勸消費者不要從海外買吊扇。買淘寶款等於接受這兩點。\n- 新加坡買得到、有認證的全罩薄型吸頂扇：**這次沒有找到。** 有 Safety Mark 的安全退路是現有設計的壁扇（表格第 16 項）。\n\n## 本房淨空（天花 240：屋主說與廚房同高，未實測）\n\n| 項目 | 計算 | 結果 |\n|---|---|---|\n| 站立面 | 牆到牆床台 38＋三折床墊 10 | 48 |\n| 站在床上的頭頂 | 48＋155／165 | 203／213 |\n| 舉手最高 | 48＋1.33 × 身高 | 254–267：**整片天花都摸得到 → 必須全罩** |\n| 坐起來的頭頂 | 48＋坐高約 0.52 × 身高 | 129–134 |\n| 能接受的機身厚度 | 240 − 213 − 頭頂至少留 14 | **≤ 13 cm** |\n| IEC 60335-2-80 第 7.12.1 條 | 葉片離站立面 > 230 → 天花要 ≥ 278 | 露葉吊扇不合格 |\n\n## 產品比較（16 項）\n\n淘寶連結都是**搜尋連結**（淘寶商品頁會變動）。運送一律用淘寶集運到新加坡：約 5–11 kg，海運估 S$15–35，另加 9% GST。\n\n| 產品 | 類型 · 尺寸 | 規格（低速噪音 · 電機 · 風速段數 · 遙控 · 燈） | 價格 · 運送 · 本房判定 |\n|---|---|---|---|\n| 1. **風生 風影 吸頂無葉風扇燈（標準款）** · [規格頁](https://b2b.alighting.com/exh/94PP3H8C4E/goodsinfo-452181.html) · [淘寶搜尋](https://s.taobao.com/search?q=%E9%A3%8E%E7%94%9F%20%E9%A3%8E%E5%BD%B1%20%E5%90%B8%E9%A1%B6%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF) | 全罩貫流式 · 50 × 50 × **13**，4.2 kg | < 40 dB（廠商自稱）· DC · 6 段＋60° 擺風 · 2.4G 遙控＋定時 · 有燈（55 W，3000–5700K） | 價格未標 · 集運 · **合格**（扇底 227，頭頂淨空 14） |\n| 2. 風生 風影 大長款 · [規格頁](https://b2b.alighting.com/exh/94PP3H8C4E/goodsinfo-452188.html) | 全罩貫流式 · 94 × 62 × 13 | < 40 dB · DC · 6 段＋60° 擺風 · 遙控 · 有燈（108 W） | 價格未標 · 集運 · **不合格**：長 94 > 房寬 107 扣兩側餘量 |\n| 3. **雷士 NVC 無葉風扇燈（2026 款，卧室）** · [蘇寧規格](https://www.suning.com/itemcanshu/0070131346/12439030411.html) · [淘寶搜尋](https://s.taobao.com/search?q=%E9%9B%B7%E5%A3%AB%20%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF%20%E5%8D%A7%E5%AE%A4) | 全罩（無葉）· 圓形，厚度未標 | 雷士無葉款自稱 27.4 dB（[評測](https://m.sohu.com/a/970332212_122471764)）· DC · 段數未標 · 遙控 · 有燈；31–40 W，適用 10–15 m²，保固 3 年 | ¥859（約 S$155）· 集運 · **待確認**：厚度要 ≤ 13 才可用 |\n| 4. 歐普 OPPLE 客棲 無葉風扇燈 · [淘寶搜尋](https://s.taobao.com/search?q=%E6%AC%A7%E6%99%AE%20%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF%20%E5%AE%A2%E6%A0%96) | 全罩（無葉）· 尺寸未標 | 變頻 · 噪音、段數未標 · 遙控 · 有燈 | 價格未標 · 集運 · **待確認**：客廳款，可能太大 |\n| 5. 公牛 GONEO ATTO GF19AT 無葉風扇燈 · [HomePro 規格](https://www.homepro.co.th/p/888232100001) · [淘寶搜尋](https://s.taobao.com/search?q=%E5%85%AC%E7%89%9B%20GONEO%20%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF%20GF19AT) | 全罩（無葉）· 厚 **24.6**，9 kg | 噪音未標 · 段數未標 · 遙控 · 有燈（70 W） | 價格未標 · 集運 · **不合格**：扇底 215，正好在頭頂 |\n| 6. 公牛 GF39AT 強風無葉風扇燈 · [京東列表](https://www.jd.com/chanpin/445458.html) | 全罩 · 尺寸未標（比 GF19 大） | 91 W · 有燈 | 價格未標 · 集運 · **不合格**（推估比 GF19 更厚） |\n| 7. 三雄極光 御風 無葉風扇燈 · [介紹](https://www.sohu.com/a/1099454754_122950386) · [淘寶搜尋](https://s.taobao.com/search?q=%E4%B8%89%E9%9B%84%E6%9E%81%E5%85%89%20%E5%BE%A1%E9%A3%8E%20%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF) | 無葉、360° 出風 · 尺寸未標 | 自稱高速仍很安靜（無 dB）· 有燈 | 價格未標 · 集運 · **不合格**：廠商建議層高 2.5–2.8 m |\n| 8. 松下中國 HHLZ8616 隱形風扇燈 · [京東列表](https://www.jd.com/hotitem/9855d629a624eaca9db0.html) | 隱形（收合）扇葉 | 自稱低噪 · 遙控調光 · 有燈 | 價格未標 · 集運 · **不合格**：扇葉轉動時展開外露 |\n| 9. 松下中國 HHLZ8321 風扇燈 · [介紹](https://www.sohu.com/a/1099454754_122950386) | 8 片露葉 · 厚約 18 | 56 W · 4 段 · App · 有燈 | 價格未標 · 集運 · **不合格**：露葉，建議層高 ≥ 2.4 m |\n| 10. 美的 隱形風扇燈（天貓）· [什麼值得買](https://www.smzdm.com/p/174817033/) | 隱形（收合）扇葉 · 尺寸未標 | 自稱靜音 · 有燈 | 約 ¥247（特價，已過期）· 集運 · **不合格**：扇葉外露 |\n| 11. 米家風扇燈 36 吋 · [小米 HK](https://www.mi.com/hk/product/mijia-ceiling-fan-with-light-36/) | 收合式扇葉 | 最低 23 dB(A) · 睡眠模式 · App · 有燈 | 價格未標 · 小米 HK 官網有售 · **不合格**：原廠要求天花 ≥ 2.6 m、葉片離地 ≥ 2.33 m |\n| 12. 美的 凉霸 B8P · [實測](https://post.smzdm.com/p/a4q7dvk7/) · [淘寶搜尋](https://s.taobao.com/search?q=%E7%BE%8E%E7%9A%84%20%E5%87%89%E9%9C%B8%20B8P) | 嵌入假天花 · 30 × 60，與天花齊平 | < 45 dB（實測運轉）· 185 m³/h · 125° 擺風 · 遙控 · 有燈 | ¥331–549 · 集運 · **條件式**：要有假天花，而且風弱、偏吵 |\n| 13. 奧普 AUPU 凉霸 F130 · [蘇寧規格](https://m.suning.com/itemcanshu/0000000000/000000012360189731.html) · [淘寶搜尋](https://s.taobao.com/search?q=%E5%A5%A5%E6%99%AE%20%E5%87%89%E9%9C%B8%20F130) | 嵌入假天花 · 30 × 30 | 56 W · 噪音未標 · 遙控 | 價格未標 · 集運 · **條件式**：同上，是廚房用 |\n| 14. 艾美特 Airmate FL4005／鑽石 FD-40 吸頂擺頭扇 · [淘寶搜尋](https://s.taobao.com/search?q=%E8%89%BE%E7%BE%8E%E7%89%B9%20%E5%90%B8%E9%A1%B6%E6%89%87%20FL4005) | 網罩式 16 吋 · 厚度約 30+（推估） | AC · 3 段／調速器 · 多數無遙控 · 無燈 | 約 ¥150–180 · 集運 · **不合格**：太厚、AC 吵 |\n| 15. KDK M40RS 吸頂擺頭扇（新加坡）· [KDK SG](https://www.kdk.sg/products/orbital-fan-m40rs) | 網罩式 · Ø40 × **35** | AC · 5 段調速器 · 無遙控 · 無燈 | S$174–180 · 新加坡有 Safety Mark · **不合格**：扇底 205，會撞頭 |\n| 16. **Mistral MWF1454DR-G 14 吋 DC 壁扇（現有設計）** · [Harvey Norman](https://www.harveynorman.com.sg/home-appliances/fans/dc-motor-fans/mistral-mwf1454dr-g-14-dc-wall-fan-with-remote-control.html) | 網罩式 · 壁掛 33 × 35.5 × 52.7 | dB 未公布 · DC · 5 段 · 遙控＋定時 · 無燈 | S$129 · 新加坡有 Safety Mark · **合格**（掛在床尾 180–233） |\n\n- 也查過但不列入：\n  - **Exhale 無葉吊扇**（新加坡 Elmark／Azora）：Ø86 × 18、11.4 kg、27–40 dB、無燈款 €690（[規格](https://exhale-fans.uk/ceiling-fan.html)）。旋轉盤外露，扇底 222 只離頭頂 9。\n  - **Mistral FLEXA 16 吋 DC 吸頂／壁掛兩用**：12 段＋睡眠模式、S$239（[Harvey Norman](https://www.harveynorman.com.sg/home-appliances/fans/ceiling-fans-en/mistral-16-inch-dc-ceiling-wall-fan-with-remote-gun-metal-flexa-gm.html)），但機身長 54。\n  - **Lazada SG 雜牌無葉風扇燈**（ADDLON、NSWR、OSIZA，S$100–136，[列表](https://decoration.lazada.sg/bladeless-fan-light-in-a-26m-hdb-bedroom-clearance-fit-and-installation-guide-sg)）：厚度、dB、Safety Mark 都沒有標示。\n- **先鋒、格力**：淘寶只有落地扇、壁扇或露葉吊扇，沒有全罩吸頂款。搜尋連結：[先鋒](https://s.taobao.com/search?q=%E5%85%88%E9%94%8B%20%E5%90%B8%E9%A1%B6%E6%89%87)、[格力](https://s.taobao.com/search?q=%E6%A0%BC%E5%8A%9B%20%E5%90%B8%E9%A1%B6%E6%89%87)。\n- 想自己挑同類商品，可用這個[淘寶搜尋](https://s.taobao.com/search?q=%E5%90%B8%E9%A1%B6%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF%20%E8%B4%AF%E6%B5%81%20%E8%B6%85%E8%96%84%20%E7%9B%B4%E6%B5%81)。條件：厚度 ≤ 13 cm、邊長 ≤ 55、出風口是格柵、不是隱形扇葉、DC、6 段以上、220 V。\n\n## 首選 3 款\n\n1. **風生 風影 吸頂無葉風扇燈（標準款）**：首選。這次查到的產品裡，只有它明確標示厚 13 且邊長 50，塞得進 107 寬的房間。另外是 DC、6 段、擺風、< 40 dB、遙控定時。缺點是小廠、有燈、沒有 Safety Mark。\n2. **雷士 NVC 無葉風扇燈 2026 款**（¥859）：大品牌，保固 3 年，評測中自稱 27.4 dB 最安靜。下單前一定要跟客服確認厚度 ≤ 13、直徑 ≤ 55，否則不買。\n3. **退路：Mistral MWF1454DR-G 壁扇**（S$129，現有設計）：全表唯一有新加坡 Safety Mark、又合格的選項。如果屋主不想接受「淘寶無認證＋附燈」，就維持壁扇。\n\n## 安裝位置（以首選 1 或 2 為準）\n\n- **位置**：用現有吸頂燈位 (442.2, 312.2) pt，取代 IKEA BARLAST。\n  - 離西牆、東牆各 53.5；離床頭牆 101、離床尾牆 105。\n  - 50 × 50 機身佔離床頭 76–126 的範圍，在胸腹上方，不在臉的正上方（枕頭在離床頭 15–45）。\n- **高度**：機身底 227。人站在床上時頭頂淨空 14（165 cm）至 24（155 cm）；坐起來約 93。\n- **周邊距離**：離窗所在的範圍（西牆、離床尾 2.5–45）水平約 34；離床尾層架 59。門頂 210 低於機身底，百葉折門不會碰到。\n- **風向**：擺風設 60°，左右擺，涵蓋 107 的床寬；風往床尾方向吹，不對臉。\n- **電源**：接現有吸頂燈出線，不用新增出線點。刪除 S-14（壁扇插座）與 HLP-02（壁扇）。\n- **控制**：這類產品的燈和風扇共用電源，牆上開關一關，風扇也停。\n  - 風扇燈電源維持常開，燈和風扇都用遙控。\n  - 不另設無線同控鍵。\n- **淨空檢查**：門、窗、層架都不衝突。房內沒有冷氣。\n\n## 跟 Patrick 說\n\n- 吸頂燈出線改接 4–5 kg 的風扇燈：要鎖到樓板。如果天花是假天花，就用吊筋鎖樓板，或在假天花內加夾板補強，不能只鎖在石膏板上。\n- 不用裝 S-14；床尾牆只留層架。\n- 確認女傭房天花實際高度、有沒有假天花；如果實際高度 < 238，就改回壁扇。\n\n## 待拍板\n\n- 型號：首選 1 或首選 2（壁扇已不採用）。\n\n## 跟現有設計的衝突\n\n- 改吸頂款會取代 BARLAST：色溫從 2700K 變成 3000–5700K（可設成 3000K）。造型也是屋主說過不喜歡的「風扇燈」。\n- 原本同控吸頂燈的無線鍵用途會消失。\n- 吊扇是 CPS 列管商品；淘寶款沒有 Safety Mark，海外購買也沒有本地保固（[CPS 列管清單](https://www.consumerproductsafety.gov.sg/suppliers/cpsr/list-of-controlled-goods/)、[CPS 吊扇安全須知](https://www.consumerproductsafety.gov.sg/images/product-safety-tips/safety-tips-on-ceiling-fans.pdf)）。",
+      "updated": "2026-11-29",
+      "summary": "吸頂無葉風扇燈（全包覆、厚 ≤ 13 cm），裝原吸頂燈位；首選風生 風影標準款（50 × 50 × 13），次選雷士 NVC 2026 款（厚度 ≤ 13 才合格）。",
+      "body": "## 結論\n- **類型（已定）**：吸頂無葉風扇燈，全包覆、機身厚 ≤ 13，裝原吸頂燈位；風扇與燈用遙控。天花 240，站在床上舉手摸得到天花，露葉、隱形扇葉都不行。\n- **型號（待選）**：建議 1 — 唯一明確標示厚 13、邊長 50 的款式。\n\n| 產品 | 尺寸 | 規格 | 價格 |\n|---|---|---|---|\n| **1. 風生 風影 吸頂無葉風扇燈（標準款）** · [規格](https://b2b.alighting.com/exh/94PP3H8C4E/goodsinfo-452181.html) · [淘寶](https://s.taobao.com/search?q=%E9%A3%8E%E7%94%9F%20%E9%A3%8E%E5%BD%B1%20%E5%90%B8%E9%A1%B6%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF) | 50 × 50 × 13 | DC、6 段、擺風、< 40 dB、遙控定時 | 未標 |\n| 2. 雷士 NVC 無葉風扇燈 2026 款（卧室）· [規格](https://www.suning.com/itemcanshu/0070131346/12439030411.html) · [淘寶](https://s.taobao.com/search?q=%E9%9B%B7%E5%A3%AB%20%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF%20%E5%8D%A7%E5%AE%A4) | 圓形，厚度未標（≤ 13 才合格） | DC、自稱 27.4 dB、保固 3 年 | ¥859（約 S$155） |\n\n- 兩款都是淘寶貨：附燈、沒有新加坡 Safety Mark；集運加 9% GST。",
       "sources": [
-        {
-          "title": "IEC 60335-2-80:2015 樣本（7.12.1：葉片離地 > 2.3 m）",
-          "url": "https://cdn.standards.iteh.ai/samples/21527/cced7ce02f104623922fa30a8058f8af/IEC-60335-2-80-2015.pdf"
-        },
         {
           "title": "CPS：列管商品清單",
           "url": "https://www.consumerproductsafety.gov.sg/suppliers/cpsr/list-of-controlled-goods/"
@@ -25240,91 +23060,23 @@
         {
           "title": "蘇寧：雷士 NVC 無葉風扇燈規格",
           "url": "https://www.suning.com/itemcanshu/0070131346/12439030411.html"
-        },
-        {
-          "title": "KDK SG：M40RS 吸頂擺頭扇",
-          "url": "https://www.kdk.sg/products/orbital-fan-m40rs"
-        },
-        {
-          "title": "Harvey Norman SG：Mistral MWF1454DR-G 14 吋 DC 壁扇",
-          "url": "https://www.harveynorman.com.sg/home-appliances/fans/dc-motor-fans/mistral-mwf1454dr-g-14-dc-wall-fan-with-remote-control.html"
-        },
-        {
-          "title": "小米 HK：米家風扇燈 36 吋",
-          "url": "https://www.mi.com/hk/product/mijia-ceiling-fan-with-light-36/"
-        },
-        {
-          "title": "Exhale 無葉吊扇規格",
-          "url": "https://exhale-fans.uk/ceiling-fan.html"
         }
       ]
     },
     "balcony-swing": {
       "title": "客廳陽台鞦韆",
       "short": "鞦韆調研",
-      "updated": "2026-11-27",
-      "summary": "選單人「兩點吊」實木鞦韆：帶靠背、扶手、可拆兒童護欄，座寬 45–55，承重 ≥ 150 kg，淘寶買，連五金到手約 S$70–145。兩個吊環間距 48，只放得下單人兩點式。面向西坐，擺幅 ±15°（座椅前後 ±60）：背後離端牆 32，繩離吊扇葉 ≥ 78，座緣離玻璃與外緣各 57。備選：Lillagunga Grand（S$284）加一個幼兒座。最省：淘寶幼兒高背鞦韆。",
-      "body": "## 結論\n\n- **選：單人「兩點吊」實木鞦韆，帶靠背、扶手和可拆兒童護欄（成人兒童兩用）。** 規格：座寬 45–55，承重 ≥ 150 kg，繩可放到 ≥ 230，戶外繩。\n  - 淘寶買（[淘寶搜尋](https://s.taobao.com/search?q=%E5%AE%9E%E6%9C%A8%E7%A7%8B%E5%8D%83%20%E5%B8%A6%E9%9D%A0%E8%83%8C%E6%89%B6%E6%89%8B%20%E5%8F%AF%E6%8B%86%E6%8A%A4%E6%A0%8F%20%E6%88%90%E4%BA%BA%E5%84%BF%E7%AB%A5%E4%B8%A4%E7%94%A8)），常見 ¥200–450。加集運、9% GST 和五金，到手約 S$70–145。\n  - 為什麼：兩個吊環間距 48，正好配單人座的兩條繩，不用另加橫桿。靠背和扶手讓大人坐得久，裝上護欄言言也能坐。大人抱著言言一起坐約 110 kg，也在承重內。\n- **備選：Lillagunga Grand 橡木款**（[Finnish Design Shop SG](https://www.finnishdesignshop.com/en-sg/product/lillagunga-grand-swing-oak-grey)，S$284 含 GST），再加一個言言用的幼兒高背座，兩個座椅用同一組快扣換。\n  - 優點：新加坡買得到、做工好、繩長適用 2–2.8 m 天花、附轉環。\n  - 缺點：只承重 90 kg、沒有靠背、標示 14 歲以上，大人不能抱小孩一起坐。\n- **最省：淘寶幼兒高背三合一鞦韆**（[淘寶搜尋](https://s.taobao.com/search?q=%E5%84%BF%E7%AB%A5%E9%AB%98%E8%83%8C%E7%A7%8B%E5%8D%83%20%E4%B8%89%E5%90%88%E4%B8%80%20%E5%AE%A4%E5%86%85)），約 ¥60–150，先給言言用。大人要坐時，再加一塊實木平板座。\n- **不選**：雙人鞦韆、蛋椅、鳥巢鞦韆、吊床椅。這些都要 75 cm 以上的寬度，或者會原地轉，離玻璃門不到 50。\n\n## 吊點與陽台幾何\n\n圖面比例 1 pt = 3.528 cm；天花以 280 計（陽台沒有假天花）。\n\n| 項目 | 距離 | 說明 |\n|---|---|---|\n| 兩吊環間距 | 48 | 連線垂直玻璃門，鞦韆沿陽台長邊（東西）擺 |\n| 吊環中心到端牆（靠電視牆那端） | 120 | 往後擺的限制 |\n| 北吊環到外緣（隱形鐵窗） | 58.6 | |\n| 南吊環到玻璃門 | 58.6 | 門扇那段 63.6 |\n| 吊環中心到吊扇中心／葉尖 | 142／86 | 葉片離地約 240 |\n| 吊環中心到曬衣架近端 | 232 | 天花式曬衣架 |\n| 吊環中心到收納櫃、拖地機 | 365 | 在陽台另一端 |\n| 鞦韆旁 IP65 筒燈 | 往東 52，在北繩外 33 | 裝在天花上，不在擺動範圍 |\n\n## 擺動淨空\n\n- 吊環＋快扣＋轉環約 10 → 支點約在 270。座面離地 45 → 擺長 225。\n- 面向西坐（朝曬衣架和吊扇那側），背對端牆。座椅後緣加靠背約在繩後 30。\n\n| 擺角 | 座椅前後位移 | 座椅升高 | 背後離端牆 |\n|---|---|---|---|\n| 10° | 39 | 3 | 51 |\n| **15°** | **58** | **8** | **32** |\n| 20° | 77 | 14 | 13 |\n| 25° | 95 | 21 | 撞牆 |\n\n- **擺幅以 ±15° 為上限。** 這是坐著輕晃、推小孩的幅度。原本圖面畫的 ±100 會讓椅背撞到端牆，平面圖的擺動範圍已改成 ±15°。\n- **前方（西）**：擺到 15° 時腳伸到吊環前約 130，365 內地面上沒有東西。曬衣架降下來晾被子時，不要同時盪鞦韆。\n- **兩側**：座寬 50 時，座緣離外緣和玻璃門各 57.5，符合 ≥ 50（Lillagunga 手冊）。座寬 ≤ 65 都還合格。\n- **吊扇**：繩在 240 高的位置只偏 8（15°）到 14（25°），離葉尖 78–72。\n  - 坐著時頭頂約 140；3 歲站在座上舉手約 170。都碰不到葉片。\n  - 推鞦韆的人站在前方（西）面對面推，那裡就在吊扇下方，不要舉手過頭（180 cm 舉手約 239）。背後只剩 32，不能站人推。\n- **受力**：兩個吊點各分一半。擺到 15° 時，最低點張力是體重的 1.07 倍。\n  - 大人 85＋言言 15＋座椅 10 = 110 kg，每點約 59 kg；猛然坐下或跳上，衝擊算兩倍，約 120 kg。\n  - **每點額定 ≥ 200 kg**，才有餘裕。\n\n## 產品比較（18 項）\n\n淘寶連結都是**搜尋連結**（商品頁會變動），規格要以下單的那一頁為準。集運約 5–8 kg，海運估 S$10–20，另加 9% GST。\n\n| 產品 · 連結 | 類型 · 吊點 · 尺寸 | 承重 · 材質 · 繩長 | 價格 · 本陽台判定 |\n|---|---|---|---|\n| 1. **淘寶 实木秋千 带靠背扶手 可拆护栏** · [淘寶搜尋](https://s.taobao.com/search?q=%E5%AE%9E%E6%9C%A8%E7%A7%8B%E5%8D%83%20%E5%B8%A6%E9%9D%A0%E8%83%8C%E6%89%B6%E6%89%8B%20%E5%8F%AF%E6%8B%86%E6%8A%A4%E6%A0%8F%20%E6%88%90%E4%BA%BA%E5%84%BF%E7%AB%A5%E4%B8%A4%E7%94%A8) | 兩點 · 單人帶靠背扶手，座寬約 45–55（逐件看） | 多標 150–200 kg · 實木／碳化木 · 要能放到 ≥ 230 | ¥200–450 · **首選** |\n| 2. **Lillagunga Grand 橡木** · [Finnish Design Shop SG](https://www.finnishdesignshop.com/en-sg/product/lillagunga-grand-swing-oak-grey) | 兩點 · 平板 51.6 × 21.1，無靠背 | 90 kg · 上油橡木＋PP 繩 · 適用 2–2.8 m 天花，附轉環 | S$284 · **備選**（大人用，14 歲以上） |\n| 3. **淘寶 儿童高背秋千 三合一** · [淘寶搜尋](https://s.taobao.com/search?q=%E5%84%BF%E7%AB%A5%E9%AB%98%E8%83%8C%E7%A7%8B%E5%8D%83%20%E4%B8%89%E5%90%88%E4%B8%80%20%E5%AE%A4%E5%86%85) | 兩點 · 高背桶座＋前擋桿 | 參考 IFOYO 3-in-1：120 kg、繩 120–182（[Walmart](https://www.walmart.com/ip/IFOYO-3-in-1-Kids-Swing-Seat-Secure-Swing-Seat-High-Back-T-Bar-Detachable-Playground-Outdoor-Loaded-120kg-3-10-Years-Kids-Pink/5478846172)）· 塑膠＋尼龍 | ¥60–150 · **最省**（給言言；要加鏈放到 ≈ 235） |\n| 4. **淘寶 室内秋千 成人 实木 平板** · [淘寶搜尋](https://s.taobao.com/search?q=%E5%AE%A4%E5%86%85%E7%A7%8B%E5%8D%83%20%E6%88%90%E4%BA%BA%20%E5%AE%9E%E6%9C%A8%20%E5%B9%B3%E6%9D%BF) | 兩點 · 平板，無靠背 | 例：實木＋麻繩 200 kg、繩 135–220（[ManoMano](https://www.manomano.co.uk/p/solid-wood-swing-with-adjustable-jute-rope-length-135-220-cm-max-weight-200-kg-for-children-and-adults-v7110c-224838516)） | ¥50–100 · 可用；麻繩要換 PE 繩（濕氣會發霉） |\n| 5. **Lillagunga Classic** · [手冊 PDF](https://cdn.shopify.com/s/files/1/0687/0197/8853/files/Classic_manual.pdf) | 兩點 · 平板 46 × 18 | 60 kg · 樺木／橡木 · 繩 3.2–5.2 m | 不選：大人不能坐，不建議 3 歲以下 |\n| 6. **Freifrau Leya Swing Seat** · [einrichten-design](https://einrichten-design.com/leya-swing-seat-swing-chair-freifrau-manufaktur.html) · [手冊](https://Freifrau.com/PIM/Produkte/2022_FF_Swing%20Seat_Info.pdf) | 兩點 · 78 × 71 × 62 有扶手 | 110 kg · 鋼架＋布／皮 · 兩點吊要天花 ≥ 2.2 m | 約 US$2,160 起（未稅）· 不選：兩側只剩 44，自家手冊要 70 |\n| 7. **IKEA PS SVINGA** · [Gardenista](https://gardenista.com/products/ikea-ps-svinga-hanging-seat) | 座 74 × 39，吊繩 3 m，附橡膠減震 | 100 kg（220 lb） | US$69.99（舊款，IKEA SG 這次查不到）· 不選：座寬 74 |\n| 8. **relaxdays 鳥巢鞦韆 Ø100** · [ManoMano](https://www.manomano.co.uk/p/relaxdays-nest-swing-100-cm-round-kids-adults-max-load-150-kg-height-adjustable-outdoor-toy-multicoloured-71827018) | 兩繩 · 圓形 Ø100 | 150 kg · 鋼框＋Oxford 布 · 繩 91–163 | 不選：兩側只剩 32 |\n| 9. **淘寶 鸟巢秋千 儿童 室内** · [淘寶搜尋](https://s.taobao.com/search?q=%E9%B8%9F%E5%B7%A2%E7%A7%8B%E5%8D%83%20%E5%84%BF%E7%AB%A5%20%E5%AE%A4%E5%86%85) | 多為 Ø80–100 | — | 不選：同上 |\n| 10. **Outsunny 藤編蛋椅（附安裝包）** · [ManoMano](https://www.manomano.co.uk/p/outsunny-rattan-egg-chair-with-installation-kit-indoor-outdoor-swing-chair-87708357) | 單點 · 74 × 68 × 105，籃重 12 kg | 150 kg · 鋼＋PE 藤 · 附 150 鏈、360° 轉環、混凝土膨脹螺絲 | 不選：會轉，寬 74，離玻璃只剩 46 |\n| 11. **淘寶 藤编吊篮 吊椅 阳台** · [淘寶搜尋](https://s.taobao.com/search?q=%E8%97%A4%E7%BC%96%E5%90%8A%E7%AF%AE%20%E5%90%8A%E6%A4%85%20%E9%98%B3%E5%8F%B0) | 單點 · 約 Ø90–105，多附落地架 | 多標 150 kg · PE 藤 | 不選：同上，支架佔地 Ø100 以上 |\n| 12. **Y-STOP 編織吊床椅** · [desertcart SG](https://www.desertcart.sg/products/388358778-y-stop-hammock-chair-macrame-swing-max-330-lbs-hanging.md) | 單點 · 80 × 60 | 150 kg · 棉繩 | S$43（缺貨）· 不選：會轉；棉繩吸濕 |\n| 13. **Byer of Maine Panama 吊床椅** · [Massdrop](https://www.massdrop.com/buy/byer-of-maine-panama-hammock-chair) | 單點 · 橫桿寬 99，掛起來長 150 | 109 kg · 棉＋聚酯 | 不選：橫桿轉起來會碰玻璃 |\n| 14. **淘寶 吊床椅 阳台 成人** · [淘寶搜尋](https://s.taobao.com/search?q=%E5%90%8A%E5%BA%8A%E6%A4%85%20%E9%98%B3%E5%8F%B0%20%E6%88%90%E4%BA%BA) | 單點 · 約 80–100 寬 | — | 不選：同上 |\n| 15. **淘寶 双人秋千 吊椅 阳台** · [淘寶搜尋](https://s.taobao.com/search?q=%E5%8F%8C%E4%BA%BA%E7%A7%8B%E5%8D%83%20%E5%90%8A%E6%A4%85%20%E9%98%B3%E5%8F%B0) | 兩點 · 座寬 ≥ 110，吊點約 120 | — | 不選：吊環只有 48；兩側只剩約 22 |\n| 16. **HipVan Brianna Cocoon Swing Chair** · [HipVan](https://hipvan.com/products/brianna-cocoon-swing-chair) | 落地架 · 130 × 94 × 194 | 承重未標 · 鋼＋合成藤，可放有遮蔽的戶外 | S$499 · 不選：用不到吊環，架子寬 130 |\n| 17. **Lifestyle Garden ANCONA Hanging Egg Swing Chair** · [Harvey Norman SG](https://www.harveynorman.com.sg/furniture-en/outdoor-furniture/outdoor-lounges/lifestyle-garden-ancona-hanging-egg-swing-chair-black.html) | 蛋椅 · 76 × 74，高 200（含架） | 承重未標 · 粉體烤漆鋼＋聚酯編繩 | S$499（缺貨）· 不選：寬 76 |\n| 18. **Shopee SG／Lazada SG** · [Shopee 搜尋](https://shopee.sg/search?keyword=indoor%20swing%20chair) · [Lazada 搜尋](https://www.lazada.sg/catalog/?q=indoor%20swing) | 多為淘寶同款轉賣 | — | 通常比淘寶＋集運貴，同款直接買淘寶 |\n\nCastlery 這次沒有吊椅或鞦韆。IKEA SG 網站擋爬蟲，沒查到在售的吊椅。\n\n## 五金：吊環到座椅\n\n每個吊環由上往下：\n\n1. **吊環**（Patrick 已裝）。\n2. **316 不鏽鋼螺口快扣**，額定 ≥ 300 kg（[淘寶搜尋](https://s.taobao.com/search?q=316%E4%B8%8D%E9%94%88%E9%92%A2%20%E8%9E%BA%E5%8F%A3%20%E5%BF%AB%E6%8C%82%20%E6%89%BF%E9%87%8D)），鎖口要轉緊。\n3. **316 鞦韆轉環**，額定 ≥ 300 kg（[淘寶搜尋](https://s.taobao.com/search?q=316%E4%B8%8D%E9%94%88%E9%92%A2%20%E7%A7%8B%E5%8D%83%20%E8%BD%AC%E7%8E%AF%20%E6%89%BF%E9%87%8D)）：繩不會扭、不會吱吱響；Lillagunga 也附兩個。\n4. **316 短鏈約 30**（線徑 ≥ 5 mm）：掛在不同鏈環上就能調高低 ±15。鏈子在 200 以上，小孩摸不到，不會夾手。\n5. **座椅繩**：PE 或聚酯戶外繩，≥ 12 mm。不要棉繩、麻繩：濕氣會發霉、拉長。\n\n- **兩點鞦韆不加彈簧**：兩邊彈性不一樣，座椅會歪、上下彈。彈簧只給單點吊椅用（[吊椅安裝包例](https://www.bobshop.co.za/stainless-steel-hammock-chair-hanging-kit-ceiling-mount-spring-swivel-snap-hook-accessories/p/615144578)）。\n- **總長**：天花 280 − 五金約 10 − 座高 45，繩加座椅要約 225。很多商品附的繩只有 150–180，要加鏈或換繩。\n- 繩長兩邊要一樣，座椅要水平。吊點距等於或略寬於座椅兩繩距（[POLYWOOD](https://www.polywood.com/blog/outdoor-living/diy/how-to-hang-a-porch-swing/)）。\n\n## 言言的安全\n\n- 3 歲：裝上護欄（前擋桿、靠背、側欄），大人抱上去。座高放到 35–40（鏈子往下放一兩格），腳踩得到地。\n- 擺幅不超過 ±15°，只從前面推。\n- 手抓的是繩，不是鏈；邊角要圓；靠背不能有外露金屬。\n- 座椅離外緣 57，不要讓他把座椅當踏腳去攀欄杆。隱形鐵窗不算護欄（BCA），用完就收。\n\n## 收納\n\n- 兩個快扣一解，座椅連繩收進陽台收納櫃（105 × 65 × 104.5，座椅 50 × 40 放得下）。吊環留在 280 的天花，不顯眼。\n- 大雨、出國前收起來；靠墊不要整晚放在陽台。\n\n## 跟 Patrick 說\n\n- 確認兩個吊環都錨進結構樓板，不是只鎖在粉刷層。每點額定（WLL）≥ 200 kg，請他給吊環和錨栓的型號與額定。\n- 吊環面要南北向，也就是和兩環連線同方向，鞦韆才會順著東西擺。Freifrau 手冊：吊環要和擺動方向垂直（[手冊](https://Freifrau.com/PIM/Produkte/2022_FF_Swing%20Seat_Info.pdf)）。\n- 如果吊環的額定查不到，就換成 316 鞦韆吊座（底板加 4 顆膨脹螺栓）。\n\n## 待拍板\n\n- 首選（淘寶兩用實木鞦韆）或備選（Lillagunga Grand 加幼兒座）。\n",
+      "updated": "2026-11-29",
+      "summary": "建議單人「兩點吊」實木鞦韆（帶靠背、扶手、可拆兒童護欄，座寬 45–55，承重 ≥ 150 kg），淘寶到手約 S$70–145；備選 Lillagunga Grand（S$284）。",
+      "body": "## 結論\n- **建議：淘寶單人兩點吊實木鞦韆**，帶靠背、扶手、可拆兒童護欄；座寬 45–55、承重 ≥ 150 kg、繩可放到 ≥ 230、戶外繩（[淘寶搜尋](https://s.taobao.com/search?q=%E5%AE%9E%E6%9C%A8%E7%A7%8B%E5%8D%83%20%E5%B8%A6%E9%9D%A0%E8%83%8C%E6%89%B6%E6%89%8B%20%E5%8F%AF%E6%8B%86%E6%8A%A4%E6%A0%8F%20%E6%88%90%E4%BA%BA%E5%84%BF%E7%AB%A5%E4%B8%A4%E7%94%A8)）。¥200–450，到手約 S$70–145。\n  - 兩吊環間距 48，正好配單人座兩條繩；裝上護欄言言也能坐，大人抱著一起坐約 110 kg 也在承重內。\n- **備選：Lillagunga Grand 橡木**（S$284，[Finnish Design Shop SG](https://www.finnishdesignshop.com/en-sg/product/lillagunga-grand-swing-oak-grey)）＋幼兒高背座；做工好，但只承重 90 kg、沒有靠背。\n- **最省：淘寶幼兒高背三合一鞦韆**（[淘寶搜尋](https://s.taobao.com/search?q=%E5%84%BF%E7%AB%A5%E9%AB%98%E8%83%8C%E7%A7%8B%E5%8D%83%20%E4%B8%89%E5%90%88%E4%B8%80%20%E5%AE%A4%E5%86%85)，¥60–150），先給言言用。\n- **不選**：雙人鞦韆、蛋椅、鳥巢、吊床椅 — 太寬或會轉，離玻璃門不到 50。\n- **五金**：每個吊環掛 316 不鏽鋼螺口快扣＋鞦韆轉環，各額定 ≥ 300 kg（[淘寶搜尋](https://s.taobao.com/search?q=316%E4%B8%8D%E9%94%88%E9%92%A2%20%E7%A7%8B%E5%8D%83%20%E8%BD%AC%E7%8E%AF%20%E6%89%BF%E9%87%8D)）。\n- **擺幅 ±15° 以內**：再大椅背會撞端牆。\n\n## 比較\n| 選項 | 承重 | 靠背／兒童 | 價格 |\n|---|---|---|---|\n| **淘寶實木兩用鞦韆** | 150–200 kg | 有／可拆護欄 | 約 S$70–145 |\n| Lillagunga Grand | 90 kg | 無／14 歲以上 | S$284 |\n| 淘寶幼兒高背三合一 | 約 120 kg | 高背／幼兒 | ¥60–150 |",
       "sources": [
-        {
-          "title": "Lillagunga Classic 手冊（承重 60 kg、兩側 ≥ 50、座高 ≥ 45、3 歲以下不適用）",
-          "url": "https://cdn.shopify.com/s/files/1/0687/0197/8853/files/Classic_manual.pdf"
-        },
         {
           "title": "Finnish Design Shop SG：Lillagunga Grand 橡木（S$284、90 kg、51.6 × 21.1）",
           "url": "https://www.finnishdesignshop.com/en-sg/product/lillagunga-grand-swing-oak-grey"
         },
         {
-          "title": "Freifrau 鞦韆座安裝說明（110 kg、兩點／單點、淨空 70／100、吊環方向）",
-          "url": "https://Freifrau.com/PIM/Produkte/2022_FF_Swing%20Seat_Info.pdf"
-        },
-        {
-          "title": "einrichten-design：Freifrau Leya Swing Seat",
-          "url": "https://einrichten-design.com/leya-swing-seat-swing-chair-freifrau-manufaktur.html"
-        },
-        {
-          "title": "Gardenista：IKEA PS SVINGA",
-          "url": "https://gardenista.com/products/ikea-ps-svinga-hanging-seat"
-        },
-        {
           "title": "Walmart：IFOYO 3-in-1 幼兒鞦韆（120 kg、繩 120–182）",
           "url": "https://www.walmart.com/ip/IFOYO-3-in-1-Kids-Swing-Seat-Secure-Swing-Seat-High-Back-T-Bar-Detachable-Playground-Outdoor-Loaded-120kg-3-10-Years-Kids-Pink/5478846172"
-        },
-        {
-          "title": "ManoMano：實木平板鞦韆（200 kg、繩 135–220）",
-          "url": "https://www.manomano.co.uk/p/solid-wood-swing-with-adjustable-jute-rope-length-135-220-cm-max-weight-200-kg-for-children-and-adults-v7110c-224838516"
-        },
-        {
-          "title": "ManoMano：relaxdays 鳥巢鞦韆 Ø100（150 kg）",
-          "url": "https://www.manomano.co.uk/p/relaxdays-nest-swing-100-cm-round-kids-adults-max-load-150-kg-height-adjustable-outdoor-toy-multicoloured-71827018"
-        },
-        {
-          "title": "ManoMano：Outsunny 藤編蛋椅（150 kg、附安裝包）",
-          "url": "https://www.manomano.co.uk/p/outsunny-rattan-egg-chair-with-installation-kit-indoor-outdoor-swing-chair-87708357"
-        },
-        {
-          "title": "desertcart SG：Y-STOP 編織吊床椅",
-          "url": "https://www.desertcart.sg/products/388358778-y-stop-hammock-chair-macrame-swing-max-330-lbs-hanging.md"
-        },
-        {
-          "title": "Massdrop：Byer of Maine Panama 吊床椅",
-          "url": "https://www.massdrop.com/buy/byer-of-maine-panama-hammock-chair"
-        },
-        {
-          "title": "HipVan：Brianna Cocoon Swing Chair",
-          "url": "https://hipvan.com/products/brianna-cocoon-swing-chair"
-        },
-        {
-          "title": "Harvey Norman SG：Lifestyle Garden ANCONA Hanging Egg Swing Chair",
-          "url": "https://www.harveynorman.com.sg/furniture-en/outdoor-furniture/outdoor-lounges/lifestyle-garden-ancona-hanging-egg-swing-chair-black.html"
-        },
-        {
-          "title": "POLYWOOD：鞦韆怎麼吊（吊點距、前後淨空）",
-          "url": "https://www.polywood.com/blog/outdoor-living/diy/how-to-hang-a-porch-swing/"
-        },
-        {
-          "title": "吊椅安裝包例（304 底板、彈簧、轉環，約 227 kg）",
-          "url": "https://www.bobshop.co.za/stainless-steel-hammock-chair-hanging-kit-ceiling-mount-spring-swivel-snap-hook-accessories/p/615144578"
         },
         {
           "title": "淘寶搜尋：实木秋千 带靠背扶手 可拆护栏",
@@ -25337,14 +23089,6 @@
         {
           "title": "淘寶搜尋：316 不鏽鋼鞦韆轉環",
           "url": "https://s.taobao.com/search?q=316%E4%B8%8D%E9%94%88%E9%92%A2%20%E7%A7%8B%E5%8D%83%20%E8%BD%AC%E7%8E%AF%20%E6%89%BF%E9%87%8D"
-        },
-        {
-          "title": "Shopee SG 搜尋：indoor swing chair",
-          "url": "https://shopee.sg/search?keyword=indoor%20swing%20chair"
-        },
-        {
-          "title": "Lazada SG 搜尋：indoor swing",
-          "url": "https://www.lazada.sg/catalog/?q=indoor%20swing"
         }
       ]
     },
@@ -25352,8 +23096,8 @@
       "title": "陽台隱形鐵窗",
       "short": "隱形鐵窗調研",
       "updated": "2026-11-29",
-      "summary": "選 Endo Grilles 的 All Weather Cables：316 鋼芯、2.5 mm、直向、5 cm 間距、地到天花全高，兩個陽台一起做。鋼索終身保固生鏽與鬆弛，S$9.50 psf 起，兩個陽台約 250–320 sq ft，估 S$2,350–3,020。要最強：Diamond Grille Systems 單芯硬線（每條破斷 ≥ 1,000 kg、15 年防鏽，價錢約兩倍）。要評價最多：Legate（Google 4.9／7,879 則）。三家都要報價，要求附拉力報告，並代送 MCST 申請。",
-      "body": "## 結論\n\n- **選：Endo Grilles「All Weather Cables™」，兩個陽台都做直向、5 cm 間距、地到天花全高。**\n  - 規格：316 不鏽鋼芯，2.5 mm（陽台、大跨度用），多層包覆膜。鋼索**終身保固生鏽和鬆弛**，包覆膜 3 年；前 3 年工料全包。[Endo All Weather](https://endogrilles.com/all-weather-cables)\n  - 價格：S$9.50 psf 起，公寓陽台 S$600 起，含安裝。[Endo 價目（2026-11-28 更新）](https://endogrilles.com/invisible-grilles-pricing-in-singapore-3)\n  - 口碑：Google 4.8（410 則）；HardwareZone 屋主說隔天就來量、當場報價，All Weather 用了 3 年仍像新的。\n  - 為什麼選它：隱形鐵窗壞，多半是**生鏽和鬆弛**。這兩項 Endo 終身保，價錢又是中段，CP 值最高。\n- **備選一：Diamond Grille Systems（DGS）**。單芯實心瑞士線，不包膜。每條最低破斷 1,000 kg（廠商自述），線 15 年防鏽，框和軌道 3 年。Google 5.0（146 則）。\n  - 不公開價格，同類單芯產品（Endo Swiss Diamond Rods）是 S$18–22 psf，約兩倍價。\n  - 適合要最硬、最不會鬆的情況。缺點是貴，而且水平線單跨最長 3 m。\n- **備選二：Legate**。Google 4.9（7,879 則），評價數最多。SETSCO 測試 > 200 kg，S$6.94（促銷）–12.94 psf，促銷時保固寫終身。\n  - 缺點：線種多、不好比較。HardwareZone 有屋主說報價要追三次，也有人因為建議不周，鐵窗擋到冷氣機要重做。\n- **不選 Endo 基本尼龍線**（S$4.90–6.80 psf）：Endo 自己寫明不建議用在露天陽台。\n- **買法**：只能找本地廠商，要現場量、安裝和保固，沒有淘寶選項。\n\n## 我們的兩個陽台\n\n天花高以 280 計（陽台沒有假天花），全高安裝；寬度依圖面比例估算，最後以廠商現場量為準。\n\n| 陽台 | 要封的開口 | 面積 | Endo AW 估價 |\n|---|---|---|---|\n| 客廳陽台 | 外緣 550；西端短邊約 75（圖面看是欄杆時才算） | 166–189 sq ft | S$1,575–1,795 |\n| 主臥陽台 | 外緣 270；西側 158（圖面看是欄杆時才算） | 81–129 sq ft | S$770–1,225 |\n| **合計** | | **247–318 sq ft** | **S$2,350–3,020** |\n\n- 其他廠商同面積：Legate 約 S$1,715–4,115；DGS 估 S$4,450–7,000；市場行情 S$8–18 psf，約 S$1,975–5,720。\n- 價格是否含 9% GST 待確認，報價時問清楚。\n\n## 規格怎麼選\n\n| 項目 | 選 | 為什麼 |\n|---|---|---|\n| 鋼種 | 316 | 含鉬，抗氯化物點蝕；304 在戶外容易出茶鏽 |\n| 粗細 | 2.5 mm | Endo 建議陽台、大跨度用 2.5；2.0 是窗戶用 |\n| 股數 | 7×7（或單芯） | 1×19 最硬，7×19 最軟、最會伸長；7×7 居中 |\n| 破斷力 | 每條 ≥ 200 kg，附報告 | 市面 2.0 mm 約 200 kg，2.5 mm 包膜約 388 kg |\n| 包覆 | 抗 UV 多層膜或鐵氟龍 | 尼龍日曬會老化；單芯線不包膜 |\n| 間距 | 5 cm 中心距 | Legate：7 歲以下用 2 吋 |\n| 方向 | 直向 | 沒有可踩的橫線；550 跨距不用加中柱 |\n| 軌道 | 鋁 6063 烤漆，配窗框色 | 不鏽鋼螺絲鎖進混凝土，加絕緣墊防電位腐蝕 |\n| 保固 | 線防鏽和防鬆弛 ≥ 10 年 | 含首次免費回拉緊（裝好 1–3 個月） |\n\n- **拉力數字多半是廠商自述**，DGS 的 1,000 kg 和 SkyGrilles 2 mm 測到 202 kg 斷都沒有公開報告。合約要附實際鋼索的 SETSCO 或 TÜV 報告。\n- **為什麼直向**：BCA 把間距 > 30 mm 的橫向構件視為可攀爬的腳點。橫線全高雖然翻不出去，但言言爬上 1–2 m 再摔回陽台也危險。直向沒有腳點；水平線單跨超過 3 m 還要加中柱。\n- **如果 MCST 規定橫向**：照規定做，維持全高和 5 cm 間距，客廳陽台中間加一支柱。\n\n## 小孩安全\n\n- **全高**：從地到天花，裝在原有欄杆內側。欄杆和鐵窗之間不留空隙，椅子、鞦韆座推過去也翻不出去。\n- **5 cm**：3 歲小孩的頭和身體都過不去。BCA 護欄標準是 100 mm 球不能通過，5 cm 只有一半。\n- **原有欄杆不能拆**：BCA 明講，屋主自己加裝的隱形鐵窗不算法定安全護欄。\n- **鞦韆和曬衣架**：鞦韆東西向擺，座緣離外緣約 57；曬衣架、吊扇、鞦韆吊環先裝，上軌貼外緣，不和它們打架。\n- **不做可開扇**：冷氣室外機在另外的 A/C 平台，不在陽台，維修不經過這裡。可開扇每 psf 貴約一倍，還多一個要上鎖的地方。\n\n## 公寓規定與 MCST 申請\n\n- **法律面**：\n  - 分層地契的規定 by-law 寫明，不能阻止住戶裝防止小孩受傷的設施（BCA 2016 年回應 19 Shelford 案）。\n  - STB 2017 年判 19 Shelford 的 MCST 要准裝；MCST 可以定外觀準則，像顏色、方向、間距。\n  - 2026 年 East Palm 案：裝在公共產業上的框架，由管委會逐案審。\n  - 例：Ris Grandeur 規定隱形鐵窗必須直向，間距 1／2／3／4 吋。\n- **消防**：MHA 說住宅防火靠防火分區和樓梯疏散，陽台不是法定逃生口。本研究沒有找到 SCDF 要求住宅鐵窗必須可開啟的條文；消防員可以剪斷鋼索。\n- **申請步驟**：\n  1. 向 Sengkang Grand 管理處要裝修指引和「核准的隱形鐵窗規格」（方向、顏色、間距、裝在欄杆內側的位置）。\n  2. 選定廠商，請他出圖：立面、位置、軌道顏色和鋼索規格，並附公司登記和公共責任險（常見要求 ≥ S$1M）。\n  3. 送裝修申請表和押金（常見 S$500–3,000；手續費約 S$100–500），施工前 1–2 週送，審核約 2–4 週。\n  4. 在核准時段施工（每個陽台約半天），完工由管理處驗收，退押金。\n\n## 什麼時候裝\n\n- **順序**：天花和牆面油漆 → 曬衣架、吊扇、鞦韆吊環、陽台燈 → 隱形鐵窗 → 入住。鐵窗最後裝，免得油漆和搬運弄髒、刮到鋼索。\n- **時程**：現場量完到安裝約 1–2 週；MCST 審核 2–4 週，和量尺寸同步進行。\n- **裝好 1–3 個月**：鋼索會「坐位」變鬆，約廠商回來免費拉緊一次。\n\n## 報價清單（照這張問三家）\n\n- 地點：Sengkang Grand Residences 公寓，兩個陽台，外緣約 550 和 270，地到天花約 280，側邊短邊請現場判斷要不要封。\n- 鋼索：鋼種、芯徑和外徑、股數結構（或單芯），包覆材料和顏色。\n- 每條破斷力，附 SETSCO 或 TÜV 測試報告。\n- 直向、5 cm 中心距、全高；另報橫向價格做比較，並說明要不要加中柱。\n- 軌道：鋁合金牌號和厚度、烤漆顏色（配窗框）、錨栓材質；地軌怎麼處理防水（打膠封孔）。\n- 保固：鋼索防鏽、防鬆弛、包覆膜、軌道各幾年；免費回拉緊幾次。\n- 價格：每 psf、面積怎麼算、最低收費、是否含 GST、高樓層加價。\n- MCST：是否代為出圖和送件，費用是否包含。\n- 交期、施工時間，以及日後拆裝和更換單條鋼索的費用。\n\n## 其他廠商\n\n| 廠商 | 口碑 | 規格／保固 | 價格 |\n|---|---|---|---|\n| I-HSING | Google 5.0（212） | 316 線、鋁框；保固未公開 | 報價 |\n| Encompass Homes | Google 4.9（175） | 316 包膜，間距 1.5 吋起 | S$150–250／窗 |\n| SkyGrilles | Google 4.7（162） | 316、2 mm（自測 202 kg 斷） | 報價；有回拉緊的差評 |\n| CSA Invisible Grille | 未見大量評價 | 316，常見 2 mm | S$10–18 psf |\n\n- 委託清單裡的 Grille Factory、Aluminium Pro、Invisible Grille SG、GrillePro、Kentec、Mr Grille、Hup Seng：在本次查到的評比、論壇和廠商名單裡都沒有出現，不列入。\n- Secret Furnishing、Meridian、Invisible Grille Concept、Elelaurels 有網站和少量評價，但規格或保固資料不足，不列為首選。\n- Reddit r/singapore 和 r/askSingapore 沒有找到可引用的討論串；口碑以 Google 評分和 HardwareZone 為準。\n",
+      "summary": "建議 Endo Grilles All Weather Cables：316 鋼芯 2.5 mm、直向、5 cm 間距、地到天花全高，兩個陽台估 S$2,350–3,020；同時向 Diamond Grille Systems、Legate 報價。",
+      "body": "## 結論\n- **建議：Endo Grilles「All Weather Cables」**（[Endo](https://endogrilles.com/all-weather-cables)）— 鋼索終身保固生鏽與鬆弛（隱形鐵窗最常壞的兩項），S$9.50 psf 起，Google 4.8。\n- **規格**：316 不鏽鋼芯 2.5 mm、直向、5 cm 中心距、地到天花全高，裝在原有欄杆內側；兩個陽台都做，不做可開扇。直向沒有可踩的腳點。\n- **報價要附**：每條鋼索破斷力的 SETSCO／TÜV 報告；是否含 GST；是否代送 MCST 申請。\n\n## 三家比較\n| 廠商 | 線材／保固 | 口碑 | 兩陽台估價（S$） |\n|---|---|---|---|\n| **Endo All Weather** | 316 包膜 2.5 mm；鏽與鬆弛終身保 | Google 4.8（410） | 2,350–3,020 |\n| Diamond Grille Systems | 單芯硬線，破斷 ≥ 1,000 kg；防鏽 15 年 | Google 5.0（146） | 約 4,450–7,000 |\n| Legate | 多線種；SETSCO > 200 kg | Google 4.9（7,879） | 約 1,715–4,115 |\n\n- 面積：客廳陽台 166–189 sq ft、主臥陽台 81–129 sq ft，以廠商現場量為準。",
       "sources": [
         {
           "title": "Endo Grilles：2026 價目（各線種 psf、保固、公寓陽台起價）",
@@ -25362,14 +23106,6 @@
         {
           "title": "Endo Grilles：All Weather Cables（316 芯、2.0／2.5 mm、終身防鏽防鬆）",
           "url": "https://endogrilles.com/all-weather-cables"
-        },
-        {
-          "title": "Endo Grilles：尼龍／鐵氟龍線（不建議露天陽台）",
-          "url": "https://endogrilles.com/nylon-coated-invisible-grilles-cables"
-        },
-        {
-          "title": "Endo Grilles：Swiss Diamond Rods（2 mm 單芯、S$18–22 psf、15 年）",
-          "url": "https://endogrilles.com/invisible-grilles-swiss-diamond-rods"
         },
         {
           "title": "Diamond Grille Systems：首頁（1,000 kg、15 年防鏽、框軌 3 年）",
@@ -25388,20 +23124,8 @@
           "url": "https://morebetter.sg/blog/invisible-grille-singapore"
         },
         {
-          "title": "FindIt.sg：2026 鐵窗廠商（Legate SETSCO > 200 kg、價格）",
-          "url": "https://findit.sg/best-window-grilles-invisible-grilles-singapore/"
-        },
-        {
           "title": "HardwareZone：invisible grilles / diamond grilles 討論串（Endo、Legate、Invisys）",
           "url": "https://forums.hardwarezone.com.sg/threads/invisible-grilles-diamond-grilles.6597971/"
-        },
-        {
-          "title": "weelookang：新加坡鐵窗廠商比較（2025）",
-          "url": "https://weelookang.blogspot.com/2025/04/a-comparative-analysis-of-window.html?m=1"
-        },
-        {
-          "title": "Uchify：隱形鐵窗指南（廠商、鬆弛與生鏽）",
-          "url": "https://uchify.com/guide-to-invisible-grilles/"
         },
         {
           "title": "Home & Decor：19 Shelford 案（BCA：不能阻止防兒童受傷設施，2016）",
@@ -25412,48 +23136,20 @@
           "url": "https://www.leenlee.com.sg/wp-content/uploads/2017/04/19-Shelford-Case-Update.pdf"
         },
         {
-          "title": "STB：East Palm 判決（2026，公共產業上的鐵窗框架逐案審）",
-          "url": "https://isomer-user-content.by.gov.sg/369/86a00fdf-c6e1-4ced-ae9e-7cacf2a3914c/Grounds%20of%20Decision%20-%20East%20Palm%20(redacted).pdf"
-        },
-        {
-          "title": "Ris Grandeur 住戶守則（隱形鐵窗須直向、間距 1–4 吋）",
-          "url": "https://www.risgrandeur.com.sg/houserules"
-        },
-        {
           "title": "FixFirst：公寓隱形鐵窗 MCST 申請指南（文件、押金、時程）",
           "url": "https://fixfirst.sg/service-blog/invisible-grille-condo-mcst-approval-guide/"
         },
         {
-          "title": "CSA：HDB 與公寓隱形鐵窗規定（核准設計、顏色）",
-          "url": "https://csagroup.com.sg/hdb-vs-condo-invisible-grilles-understanding-singapores-installation-rules/"
-        },
-        {
           "title": "BCA BPM 年度分享會 2022（S/N 15：屋主加裝的隱形鐵窗不算安全護欄）",
           "url": "https://www1.bca.gov.sg/docs/default-source/docs-corp-news-and-publications/circulars/bca_bpm_annual_sharing_session_2022---finalfe39b8755ae7413fabb6d9f1511be945.pdf"
-        },
-        {
-          "title": "BCA《Understanding the Approved Document》v3.0（H 條款：100 mm 球、可攀爬腳點）",
-          "url": "https://www1.bca.gov.sg/docs/default-source/docs-corp-regulatory/building-control/understanding-the-approved-document-v3-0.pdf"
-        },
-        {
-          "title": "MHA：新加坡住宅防火做法",
-          "url": "https://www.mha.gov.sg/media-room/newsroom/singapores-approach-towards-fire-safety-for-residential-buildings/"
-        },
-        {
-          "title": "Sakysteel：不鏽鋼鋼索結構 1×19／7×7／7×19",
-          "url": "https://www.sakysteel.com/news/stainless-steel-wire-rope-construction-guide-1x19-vs-7x7-vs-7x19"
-        },
-        {
-          "title": "GS Products：316 鋼索 2.5 mm 包尼龍至 3.5 mm（破斷 388 kg）",
-          "url": "https://gsproducts.co.uk/2-5mm-3-5mm-7x7-clear-nylon-stainless-steel-wire"
         }
       ]
     },
     "hob": {
       "title": "電磁爐：LG CI5Z2420BN",
       "updated": "2026-11-29",
-      "summary": "2026-11-29 屋主定 LG CI5Z2420BN：59 × 52 × 5.6，開孔 56 × 48；3 口（左前 15、左後 21、右中 28 cm 雙圈），總 7.4 kW → 維持 32A 專用迴路＋32A 雙極隔離開關 S-42。",
-      "body": "## 屋主決定（2026-11-29）\n- **定 LG CI5Z2420BN**（屋主比較後選定）：60 cm、3 口、7.4 kW、亮面黑玻璃，3 條滑條各管一口（15 段＋Power Boost）。\n- 圖面已照它畫：右中 28 cm 雙圈大爐、左前 15、左後 21；機身 59 × 52 置中於爐下櫃 80（兩側各空 10.5），離門端 35.5。\n\n## 官方規格（LG 新加坡）\n| 項目 | 數值 |\n|---|---|\n| 機身 | 59 × 52 × 5.6 |\n| 開孔 | 56 × 48，高 6.1（手冊容差 56–56.2 × 48–48.2） |\n| 左前 | 15 cm · 1.4 → 2.0 kW |\n| 左後 | 21 cm · 2.3 → 3.3 kW |\n| 右中 | 28 cm 雙圈 · 2.8 → 3.7 kW |\n| 總功率 | 7.4 kW · 220–240 V 單相（或 380–415 V 3N） |\n| 操控 | 3 條獨立滑條、15 段＋Power Boost、Stop & Go、童鎖 |\n| 其他 | ThinQ（可連動排油煙機）、11.2 kg、中國製 |\n| 價格 | Mega Discount Store S$1,229（原價 S$1,819），LG 2 年保固 |\n\n## 電力\n- **維持 32A**：7.4 kW ÷ 230 V ≈ 32 A → 32A 專用迴路（32A 斷路器、6 mm² 線）＋32A 雙極隔離開關 S-42（爐左側後牆 @110，離爐緣 13.2）。\n- LG 頁面與手冊都沒寫安培數與線徑，只要求全極斷路（接點間隙 ≥ 3 mm）、裝在使用者伸手可及處 → S-42 符合。\n- 直接接線、不用插頭；附線長度手冊未列 → 待確認，Patrick 依手冊接線圖接單相 230 V。\n\n## 檯面與淨空\n- 岩板開孔 56 × 48、四角 R 角，離櫃前緣 5.75；開孔前先對實機。\n- 手冊：開孔四周到牆 ≥ 5 → 門端 37、後牆約 6，都符合。\n- 備菜區（爐緣到水槽開孔緣）103.05（水槽 Franke Box 54，R167）；S-25 離爐 42.35、離水槽開孔 46.1（≥ 30）。\n- 爐底在檯面下 6.1：爐下餐具抽屜箱頂離爐底 ≥ 2、上方加隔熱板（手冊）；烤箱櫃底後留風口。\n- 上方無吊櫃，排油煙機薄型 90、底 160，距離依排油煙機手冊。\n\n## 風險與待確認\n- 附線長度與線徑待確認（手冊未列）。\n- 「3 Single Zones」標題與規格表的「Dual」不一致；以規格表為準：右中 28 cm 為雙圈。\n",
+      "summary": "已買 LG CI5Z2420BN：59 × 52 × 5.6，開孔 56 × 48；3 口（左前 15、左後 21、右中 28 cm 雙圈），7.4 kW、32A。",
+      "body": "## 結論\n- **已買：LG CI5Z2420BN**（Mega Discount Store S$1,229，LG 2 年保固）— 60 cm、3 口、7.4 kW，3 條滑條各管一口。\n- 機身 59 × 52 × 5.6；開孔 56 × 48；32A 專用迴路。\n- 置中於爐下櫃 80。",
       "sources": [
         {
           "title": "LG Singapore — CI5Z2420BN 60cm Induction Hob with 3 Single Zones",
@@ -25482,6 +23178,9 @@
     },
     "Happie Miracle": {
       "url": "https://happie.sg/miracle/"
+    },
+    "N-Believa 3 N-Shield BE": {
+      "url": "https://www.nitori.com.sg/products/3p-electric-sofa-n-believa-3-n-shield-be"
     }
   },
   "sizeList": [
