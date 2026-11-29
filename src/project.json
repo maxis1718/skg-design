@@ -22481,6 +22481,40 @@
       "status": "open",
       "kind": "furn",
       "priority": 2
+    },
+    {
+      "id": "todo-floor-colours-1129",
+      "room": "floor",
+      "text": "今天（11/29）確認櫥櫃內部顏色與油漆顏色，傳給 Patrick",
+      "status": "open",
+      "kind": "reno",
+      "priority": 1,
+      "pin": true
+    },
+    {
+      "id": "todo-floor-carpentry-meeting",
+      "room": "floor",
+      "text": "12/1（二）19:30 跟 Patrick 討論木工",
+      "status": "open",
+      "kind": "reno",
+      "priority": 1,
+      "pin": true
+    },
+    {
+      "id": "todo-smart-aqara-showroom",
+      "room": "smart",
+      "text": "去看 Aqara 開關實品（時間未定）",
+      "status": "open",
+      "kind": "furn",
+      "priority": 2
+    },
+    {
+      "id": "todo-kitchen-hob-delivery",
+      "room": "kitchen",
+      "text": "電磁爐選好後先送到新家",
+      "status": "open",
+      "kind": "reno",
+      "priority": 2
     }
   ],
   "research": {
