@@ -1208,7 +1208,7 @@ function renderSection(elev, view, state) {
 // worktop front edge (0, bottom) to the back wall (view.depth, top). view.run [{x, w, label, main}] = cabinets under the worktop
 // (main = under-hob cabinet, drawn with its side boards view.board); view.hood {x, w, d} = hood above (dashed);
 // view.hob {x, y, w, d, label, cut {x, y, w, d, label}, zones [{shape 'circle' {x, y, r} | 'rect' {x, y, w, h}}],
-// bridges [{x, y, w, h}], control {x, y, w, h}} — zone/control coordinates are relative to the hob's front-left corner.
+// bridges [{x, y, w, h}], control {x, y, w, h} | [{x, y, w, h}…] (R164: one strip per slider)} — zone/control coordinates are relative to the hob's front-left corner.
 // Dimensions: hob width + side margins to the main cabinet, cabinet cuts, cut-out depth chain (front / cut-out / back) and
 // hob depth on the right, cut-out + hood widths above the wall; view.interior adds the main cabinet's clear width.
 function renderPlanTop(elev, view) {
@@ -1242,7 +1242,7 @@ function renderPlanTop(elev, view) {
     if (z.shape === 'circle') { g.out.push(`<circle cx="${h.x + z.x}" cy="${g.Y(h.y + z.y)}" r="${z.r}" ${attrs(zs)}/>`); g.out.push(`<circle cx="${h.x + z.x}" cy="${g.Y(h.y + z.y)}" r="${+(z.r * .62).toFixed(2)}" ${attrs({...zs, 'stroke-width':.2, 'stroke-opacity':.6})}/>`); }
     else g.rect(h.x + z.x, h.y + z.y, z.w, z.h, {...zs, rx:1.4});
   }
-  if (h.control) { const k = h.control; g.rect(h.x + k.x, h.y + k.y, k.w, k.h, {fill:'#46504c', stroke:'#8d9993', 'stroke-width':.2, rx:.8}); for (let i = 1; i < 6; i++) g.rect(h.x + k.x + k.w * i / 6 - .5, h.y + k.y + k.h / 2 - .5, 1, 1, {fill:'#d9dfdb'}); }
+  for (const k of [].concat(h.control || [])) { g.rect(h.x + k.x, h.y + k.y, k.w, k.h, {fill:'#46504c', stroke:'#8d9993', 'stroke-width':.2, rx:.8}); for (let i = 1; i < 6; i++) g.rect(h.x + k.x + k.w * i / 6 - .5, h.y + k.y + k.h / 2 - .5, 1, 1, {fill:'#d9dfdb'}); }
   g.rect(c.x, c.y, c.w, c.d, {fill:'none', stroke:C.warm, 'stroke-width':.4, 'stroke-dasharray':'1.6 1'});
   // Hood above the hob (dashed, against the wall), drawn over everything below it
   if (hood) g.rect(hood.x, D - hood.d, hood.w, hood.d, {fill:'none', stroke:'#a9c2b5', 'stroke-width':.35, 'stroke-dasharray':'2.4 1.4'});

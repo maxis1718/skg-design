@@ -280,15 +280,15 @@ function powerSummary(){
   return `<h2>${esc(head)}</h2><div class="power-counts">${counts||esc(t('沒有電點'))}</div>${roomId==='floor'?`<p class="inspector-text">${esc(el.summary)}</p>`:''}<div class="power-list">${rows}</div>${roomId==='floor'?`<p class="power-sources">${el.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join(' · ')}</p>`:''}`;
 }
 function bindPowerRows(){$$('[data-power-open]').forEach(b=>b.onclick=()=>selectPower(b.dataset.powerOpen));}
-// R134 hob: Brandt BPI2638UB 58 × 51 drawn from its object bounds — black glass, front control strip, 3 zones
-// (front left Ø21, rear left Ø16, centre right Ø28). Hob-local u = cm from the hob's left as seen from the front (door end),
+// R164 hob: LG CI5Z2420BN 59 × 52 drawn from its object bounds — black glass, 3 front sliders, 3 zones
+// (left front Ø15, left rear Ø21, right middle Ø28 dual). Hob-local u = cm from the hob's left as seen from the front (door end),
 // v = cm from its front edge; the worktop front is towards smaller plan y and the door end towards larger plan x.
-const HOB_ZONES=[[13.5,17,10.5],[13.5,40,8],[41,26.5,14]],HOB_W=58;
+const HOB_ZONES=[[15,14,7.5],[15,36.5,10.5],[42.5,26,14]],HOB_SLIDERS=[[3.5,1.4,13,2.6],[23,1.4,13,2.6],[42.5,1.4,13,2.6]],HOB_W=59;
 function drawHob(){
  const g=$('#kitchen-hob-geometry');if(!g)return;g.replaceChildren();g.removeAttribute('transform');
  const[x0,y0,x1,y1]=object('kitchen-hob').bounds_pt,s=(x1-x0)/HOB_W,P=(u,v)=>[x1-u*s,y0+v*s];
  g.append(svgEl('rect',{x:x0,y:y0,width:x1-x0,height:y1-y0,rx:.35,fill:'#2e3532',stroke:'#1c211f','stroke-width':.3}));
- const[cx,cy]=P(17+24,1.5);g.append(svgEl('rect',{x:cx,y:cy,width:24*s,height:4.5*s,rx:.2,fill:'#46504c'}));
+ for(const[u,v,w,h]of HOB_SLIDERS){const[cx,cy]=P(u+w,v);g.append(svgEl('rect',{x:cx,y:cy,width:w*s,height:h*s,rx:.2,fill:'#46504c'}));}
  for(const[u,v,r]of HOB_ZONES){const[x,y]=P(u,v);g.append(svgEl('circle',{cx:x,cy:y,r:r*s,fill:'none',stroke:'#c9d2cd','stroke-width':.22}));g.append(svgEl('circle',{cx:x,cy:y,r:r*s*.62,fill:'none',stroke:'#c9d2cd','stroke-width':.14,'stroke-opacity':.6}));}
 }
 function renderKitchenVersion(){
