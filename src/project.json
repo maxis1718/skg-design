@@ -2916,7 +2916,7 @@
         "brand": null,
         "model": null
       },
-      "source_note": "床架 154 × 194（淘寶）· 床墊 Tempur Queen 150 × 190",
+      "source_note": "床架 154 × 194（淘寶）\n床墊 Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21",
       "status": "user-design",
       "onlyGuest": [
         "guest-a"
@@ -3045,9 +3045,9 @@
         "d": 194,
         "h": null,
         "brand": "Tempur",
-        "model": "Tempur® Prima SmartCool™ Firm Mattress - Queen Size"
+        "model": null
       },
-      "source_note": "床架 154 × 194（淘寶）",
+      "source_note": "床架 154 × 194（淘寶）\n床墊 Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21",
       "status": "user-design",
       "onlyLayout": [
         "layout-b"
@@ -3570,7 +3570,7 @@
         "brand": null,
         "model": null
       },
-      "source_note": "床架 154 × 194（淘寶）· 床墊 Tempur Queen 150 × 190",
+      "source_note": "床架 154 × 194（淘寶）\n床墊 Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21",
       "status": "user-design",
       "onlyGuest": [
         "guest-b"
@@ -23207,6 +23207,9 @@
     },
     "Ponkor 2500mAh": {
       "url": "https://www.amazon.sg/Ponkor-Reclining-Furniture-Rechargeable-Connection/dp/B08LYXPL34"
+    },
+    "Tempur® Prima SmartCool™ Firm Mattress": {
+      "url": "https://www.harveynorman.com.sg/bed-frames-and-mattresses/bedroom/mattresses-en/queen-en/tempur-prima-smartcool-firm-mattress-queen-size.html"
     }
   },
   "sizeList": [
