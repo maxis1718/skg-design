@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": {
     "name": "SKG 空間規劃",
-    "revision": "R163",
+    "revision": "R164",
     "unit": "cm",
     "date": "2026-11-03"
   },
@@ -5029,6 +5029,10 @@
     {
       "id": "C171",
       "text": "重點清單：電磁爐與水槽定案、熱水器開關用 Aqara H1 20A；水槽改不鏽鋼（品牌待定）；面板標題改「重點」"
+    },
+    {
+      "id": "C172",
+      "text": "兩個陽台加「隱形鐵窗調研」：建議 Endo All Weather（316 鋼芯 2.5 mm、直向 5 cm、終身保鏽），備選 Diamond Grille Systems、Legate；附報價清單與 MCST 申請步驟"
     }
   ],
   "measurement_policy": {
