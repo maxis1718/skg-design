@@ -33,7 +33,7 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | KIT-02 | `fridge` | 冰箱 F | 80 × 70 |
 | KIT-03 | `kitchen-upper-worktop` | Dry kitchen | 167.5 × 65 |
 | KIT-21 | `coffee-machine` | 咖啡機 | 8.4 × 33 |
-| KIT-22 | `water-purifier` | 淨水器 Wells The One | 8.8 × 8.8 |
+| KIT-22 | `water-purifier` | 飲水機 | 8.8 × 8.8 |
 | KIT-04 | `kitchen-lower-worktop` | Wet kitchen | 320.5 × 65 |
 | HLP-01 | `helper-bed` | 女傭房收納床台 | 107 × 205 |
 | HLP-03 | `helper-wall-cabinet` | 女傭房床尾層架 | 59 × 20 |
@@ -58,7 +58,7 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | STD-04 | `study-wardrobe` | 書房衣櫃 | 120 × 60 |
 | STD-05 | `study-desk` | 書房電腦桌 | 100 × 50 |
 | STD-03 | `massage-chair` | 按摩椅 OSIM uLove 3 | 76 × 127 |
-| GST-04 | `guest-bed-a` | 客房床 A · MALM Queen | 166 × 209 |
+| GST-04 | `guest-bed-a` | 客房床 A | 166 × 209 |
 | GST-05 | `guest-desk-a` | 客房書桌 A | 70 × 40 |
 | GST-06 | `guest-wardrobe-a` | 客房衣櫃 A | 70 × 60 |
 | GST-07 | `guest-bed-lb` | 客房床 | 154 × 194 |
@@ -71,7 +71,7 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | GST-14 | `guest-wardrobe-b` | 客房訂製衣櫃（B） | 80 × 60 |
 | GST-15 | `guest-desk-b` | 客房木作書桌（B） | 60 × 40 |
 | GST-16 | `guest-chair-b` | 客房書椅（B） | 45 × 45 |
-| GST-20 | `guest-bed-b` | 客房床 B · MALM Queen | 166 × 209 |
+| GST-20 | `guest-bed-b` | 客房床 B | 166 × 209 |
 | LBL-03 | `balcony-cabinet` | 陽台收納櫃 | 105 × 65 |
 | LBL-01 | `swing-hooks` | 鞦韆 · 天花吊點 ×2 | 50 × 40 |
 | LIV-08 | `air-purifier` | 空氣清淨機 Electrolux UltimateHome 300 | 23.4 × 23.4 |
