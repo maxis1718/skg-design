@@ -228,7 +228,7 @@ function buildLight(){
         sk.append(svgEl('text',{class:'lsk-label',x:-w*.12,y:0,transform:`rotate(${(l.dir||0)>90&&(l.dir||0)<270?90:-90} ${-w*.12} 0)`,fill:c},'Skylight'));g.append(sk);}
       if(l.tag&&l.tagAt)top.append(svgEl('text',{class:'ll-tag',x:l.tagAt[0],y:l.tagAt[1],fill:c,'text-anchor':l.tagAnchor||'middle'},t(l.tag)));
     }
-    if(r.cct)top.append(svgEl('text',{class:'lc-cct',x:r.cct.at[0],y:r.cct.at[1]},r.cct.k));
+    if(r.cct)top.append(svgEl('text',{class:'lc-cct',x:r.cct.at[0],y:r.cct.at[1]},t(r.cct.k)));
     g.append(top);layer.append(g);
   }
   renderLightLayer();
@@ -244,7 +244,7 @@ function renderLightLayer(){
   else for(const gr of L.groups){const ls=all.filter(l=>l.group===gr.id),k=gr.name;for(const[ty,nm]of TYPES){const n=ls.filter(l=>l.type===ty).length;if(n)chips.push(chip(ty,gr.color,ty==='down'||ty==='surface'||ty==='track'||ty==='skylight'?`${t(nm)} ${n} · ${k}`:`${t(nm)} · ${k}`));}}
   if(here.some(id=>lightRooms()[id].fan))chips.push(chip('fan','#24443b',t('吊扇 · 外圈內不放燈')));
   lg.innerHTML=chips.join('');
-  const cct=lr=>lr.cct?` · ${esc(lr.cct.k)}`:'';
+  const cct=lr=>lr.cct?` · ${esc(t(lr.cct.k))}`:'';
   blk.innerHTML=(isHome(roomId)&&L.principles?`<section><h3>${esc(t('燈光原則'))}</h3><ul>${L.principles.map(n=>`<li>${esc(n)}</li>`).join('')}</ul></section>`:'')+here.map(id=>{const lr=lightRooms()[id];return `<section><h3>${esc(L.title)}${isHome(roomId)?` · ${esc(lr.name||room(id)?.name||id)}`:''}${cct(lr)}</h3><ul>${(lr.notes||[]).map(n=>`<li>${esc(n)}</li>`).join('')}</ul></section>`;}).join('');
 }
 // 電與智能家居 record: shown under the plan on the whole-home view while ⚡ is on. `auto` sections are tables built from the visible points.
