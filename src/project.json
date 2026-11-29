@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": {
     "name": "SKG 空間規劃",
-    "revision": "R170",
+    "revision": "R171",
     "unit": "cm",
     "date": "2026-11-03"
   },
@@ -623,7 +623,8 @@
       "name": "客餐廳",
       "english": "Living & dining",
       "number": "01",
-      "focus": "電視牆、電視櫃、沙發、餐桌、曬衣架"
+      "focus": "電視牆、電視櫃、沙發、餐桌、曬衣架",
+      "key": "電視櫃三格 220 · 電動沙發用電池包"
     },
     {
       "id": "kitchen",
@@ -681,7 +682,8 @@
       "name": "廚房",
       "english": "Kitchen",
       "number": "02",
-      "focus": "檯面代碼、laminate 與家電尺寸"
+      "focus": "檯面代碼、laminate 與家電尺寸",
+      "key": "LG 電磁爐、Franke 水槽已買 · 櫃 Cashmere"
     },
     {
       "id": "master",
@@ -785,7 +787,8 @@
       "name": "主臥",
       "english": "Master bedroom",
       "number": "03",
-      "focus": "衣櫃設計與臥室配置"
+      "focus": "衣櫃設計與臥室配置",
+      "key": "衣櫃到頂＋感應燈 · 牆貼壁布"
     },
     {
       "id": "kid",
@@ -853,7 +856,8 @@
         ],
         "clearances": [],
         "build": []
-      }
+      },
+      "key": "Natty 床試放在窗邊"
     },
     {
       "id": "study",
@@ -900,7 +904,8 @@
       "name": "書房",
       "english": "Study",
       "number": "05",
-      "focus": "按摩椅、電腦桌與衣櫃"
+      "focus": "按摩椅、電腦桌與衣櫃",
+      "key": "平開門 · 按摩椅＋100 書桌"
     },
     {
       "id": "guest",
@@ -947,7 +952,8 @@
       "name": "客房",
       "english": "Guest room",
       "number": "06",
-      "focus": "雙人床＋書桌＋衣櫃（A／B）"
+      "focus": "雙人床＋書桌＋衣櫃（A／B）",
+      "key": "Queen 床＋70 衣櫃＋活動書桌"
     },
     {
       "id": "helper",
@@ -1063,7 +1069,8 @@
       },
       "research": [
         "helper-fan"
-      ]
+      ],
+      "key": "收納床台＋吸頂無葉風扇燈"
     },
     {
       "id": "bath1",
@@ -1175,7 +1182,8 @@
           }
         ],
         "build": []
-      }
+      },
+      "key": "3 門鏡櫃到頂"
     },
     {
       "id": "bath2",
@@ -1310,7 +1318,8 @@
           }
         ],
         "build": []
-      }
+      },
+      "key": "整面 4 門鏡櫃 · 平開門"
     },
     {
       "id": "living-balcony",
@@ -1467,7 +1476,8 @@
       "research": [
         "balcony-swing",
         "balcony-grille"
-      ]
+      ],
+      "key": "隱形鐵窗、鞦韆、曬衣架"
     },
     {
       "id": "master-balcony",
@@ -1542,7 +1552,8 @@
       },
       "research": [
         "balcony-grille"
-      ]
+      ],
+      "key": "隱形鐵窗"
     }
   ],
   "objects": [
@@ -4982,6 +4993,10 @@
     {
       "id": "C178",
       "text": "全站精簡：調研只留結論；智能家居、電點、立面、待辦刪掉施工細節與過程；主臥只留方案 A；水槽圖刪掉 50／60 對照；中樞改 HomePod mini；沙發記為 NITORI N-Believa 3 電動沙發"
+    },
+    {
+      "id": "C179",
+      "text": "全屋頁重新設計：只放最重要待辦、各房間一句重點與待拍板數、材質；燈光、電點、網路細節不再堆在全屋頁，點房間看"
     }
   ],
   "measurement_policy": {
@@ -22559,7 +22574,7 @@
       "text": "12/1（二）19:30 跟 Patrick 討論木工",
       "status": "open",
       "kind": "reno",
-      "priority": 1,
+      "priority": 0,
       "pin": true
     },
     {

@@ -958,7 +958,6 @@
   "衣櫃感應燈": "Wardrobe PIR light",
   "明裝筒燈": "Surface downlight",
   "防水": "IP65",
-  "燈光原則": "Lighting principles",
   "全屋燈光設計一次定案：各空間色溫、全屋同款防眩嵌燈、吊扇不帶燈、無假天花房間用局部 L-box、開關對應；新增研究「全屋燈光」。": "Whole-home lighting decided once: CCT per space, one anti-glare downlight model, fans without light kits, partial L-box where no false ceiling, switch mapping; new research \"Lighting design\".",
   "確定書房櫃子怎麼做": "Decide the study cabinet design",
   "新增三項重要待拍板：書房櫃子做法、全屋 laminate 色號、全屋插座／CCTV／網路位置。": "Three key decisions added: study cabinet, whole-home laminate colours, all socket/CCTV/data positions.",
@@ -1588,6 +1587,18 @@
   "全站精簡：調研只留結論；智能家居、電點、立面、待辦刪掉施工細節與過程；主臥只留方案 A；水槽圖刪掉 50／60 對照；中樞改 HomePod mini；沙發記為 NITORI N-Believa 3 電動沙發": "Site-wide trim: research kept to conclusions; smart home, power points, elevations and to-dos stripped of construction detail and process; master scheme A only; sink 50/60 comparisons removed; hub = HomePod mini; sofa recorded as NITORI N-Believa 3 power sofa",
   "小孩房窗簾下床頭角加一個 double": "Kid room: add a double socket at the bed-head corner under the curtain",
   "210 × 97 · NITORI N-Believa 3 電動（Kaidi 29V）；用電池包，不拉線": "210 × 97 · NITORI N-Believa 3 power sofa (Kaidi 29V); battery pack, no cable",
-  "買沙發電池包：Ponkor 2500mAh（2 pin，Amazon.sg）；不合用再拉線經餐桌下接 S-02": "Buy sofa battery pack: Ponkor 2500mAh (2-pin, Amazon.sg); if unsuitable, run the cable under the dining table to S-02"
+  "買沙發電池包：Ponkor 2500mAh（2 pin，Amazon.sg）；不合用再拉線經餐桌下接 S-02": "Buy sofa battery pack: Ponkor 2500mAh (2-pin, Amazon.sg); if unsuitable, run the cable under the dining table to S-02",
+  "電視櫃三格 220 · 電動沙發用電池包": "TV console 3 bays 220 · power sofa on battery",
+  "LG 電磁爐、Franke 水槽已買 · 櫃 Cashmere": "LG hob and Franke sink bought · cabinets Cashmere",
+  "衣櫃到頂＋感應燈 · 牆貼壁布": "Full-height wardrobes + sensor lights · wallcovering",
+  "Natty 床試放在窗邊": "Natty bed trial by the window",
+  "平開門 · 按摩椅＋100 書桌": "Swing door · massage chair + 100 desk",
+  "Queen 床＋70 衣櫃＋活動書桌": "Queen bed + 70 wardrobe + movable desk",
+  "收納床台＋吸頂無葉風扇燈": "Storage bed platform + bladeless ceiling fan-light",
+  "3 門鏡櫃到頂": "3-door mirror cabinet to the ceiling",
+  "整面 4 門鏡櫃 · 平開門": "Full-wall 4-door mirror cabinet · swing door",
+  "隱形鐵窗、鞦韆、曬衣架": "Invisible grille, swing, drying rack",
+  "隱形鐵窗": "Invisible grille",
+  "全屋頁重新設計：只放最重要待辦、各房間一句重點與待拍板數、材質；燈光、電點、網路細節不再堆在全屋頁，點房間看": "Home redesigned: only the most important to-dos, one key line + to-decide count per room, and finishes; lighting, power and network details live in the rooms"
  }
 }
