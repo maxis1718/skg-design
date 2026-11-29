@@ -22522,7 +22522,7 @@
     {
       "id": "todo-kid-socket-window",
       "room": "kid",
-      "text": "請 Patrick 在小孩房窗簾下床頭角加 1 個 13A 雙孔",
+      "text": "小孩房窗簾下床頭角加一個 double",
       "status": "open",
       "kind": "reno",
       "priority": 1
