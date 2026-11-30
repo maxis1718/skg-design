@@ -1437,7 +1437,7 @@
           },
           {
             "label": "曬衣架",
-            "value": "113 × 40 · 型號重選中",
+            "value": "女傭房原有的移過來",
             "object": "drying-rack"
           },
           {
@@ -1771,7 +1771,7 @@
       "uncertainty_cm": null,
       "notes": "YU HOME SMARTLUX LITE ceiling rack, 113 x 40 x 6.6 cm, one-piece hanging frame (no telescopic rods), no fan or heater. R121: long axis E-W (parallel to the glass doors), centred in depth (y144.04, 62 to the outer edge and to the glass wall), cabinet end 20 cm from the cabinet doors, east end 34 cm to the balcony fan blade tips; not over the Dreame dock. Overhead: dashed.",
       "name": "曬衣架",
-      "source_note": "型號待選",
+      "source_note": "女傭房原有曬衣架，移到這裡",
       "dimensions": {
         "w": {
           "cm": 113,
@@ -20562,6 +20562,16 @@
       ]
     },
     {
+      "text": "📌 女傭房曬衣架拆下，裝到客廳陽台",
+      "go": [
+        {
+          "object": "drying-rack",
+          "room": "living-balcony",
+          "label": "客廳陽台"
+        }
+      ]
+    },
+    {
       "text": "📌 熱水器開關：Aqara H1 20A × 2（屋主提供）",
       "go": []
     }
@@ -20918,54 +20928,9 @@
       "kind": "furn",
       "priority": 3,
       "research": "helper-fan"
-    },
-    {
-      "id": "todo-balcony-drying-rack",
-      "room": "living-balcony",
-      "text": "選曬衣架：室內款，機身避開雨線，燈夠亮、有暖色",
-      "status": "open",
-      "kind": "furn",
-      "priority": 3,
-      "research": "drying-rack"
     }
   ],
   "research": {
-    "drying-rack": {
-      "title": "客廳陽台電動曬衣架",
-      "updated": "2026-11-29",
-      "summary": "建議 YU HOME SMARTLUX LITE（S$549 含安裝）：113 × 40 × 6.6 最薄、無風扇無電熱、遙控開燈；備選米家智能双控晾衣机 2。",
-      "body": "## 結論\n- **建議：YU HOME SMARTLUX LITE**（S$549 含安裝，[yuhome.com.sg](https://yuhome.com.sg/products/automated-laundry-system-smartlux-lite)）— 113 × 40 × 6.6，放得進櫃門與吊扇之間；無風扇、無電熱；25 W 雙色溫燈、遙控；2 年到府保固。\n- **備選：米家智能双控晾衣机 2**（淘寶，到手約 S$420–575）— 燈最亮（50 W、2700–5700K），但調光調色只在米家 App，要自己找人裝。\n- **不選**：Aqara 智能晾衣机 H1（有風干烘干、厚 9.5）；PRISM+ Solaris XL、Steigen、GoodLiving（有風扇與電熱）。\n\n## 比較\n| 項目 | SMARTLUX LITE | 双控晾衣机 2 | Aqara H1 |\n|---|---|---|---|\n| 厚度 | 6.6 | 7 | 9.5 |\n| 風扇／電熱 | 無 | 無 | 有 |\n| 燈控 | 遙控 | App | 遙控 |\n| 到手價 | S$549 含安裝 | S$420–575 | — |",
-      "sources": [
-        {
-          "title": "YU HOME SMARTLUX LITE",
-          "url": "https://yuhome.com.sg/products/automated-laundry-system-smartlux-lite"
-        },
-        {
-          "title": "YU HOME SMARTLUX PRO",
-          "url": "https://yuhome.com.sg/products/automated-laundry-system-smartlux-pro"
-        },
-        {
-          "title": "YU HOME FAQ (installation, power, warranty)",
-          "url": "https://yuhome.com.sg/pages/frequently-asked-questions"
-        },
-        {
-          "title": "IT之家：米家智能双控晾衣机 2",
-          "url": "https://www.ithome.com/1/004/983.htm"
-        },
-        {
-          "title": "新浪科技：米家智能双控晾衣机 2",
-          "url": "https://finance.sina.com.cn/tech/digi/2026-09-20/doc-inisnssw6532462.shtml"
-        },
-        {
-          "title": "Aqara 智能晾衣机 H1 說明書",
-          "url": "https://static-resource.aqara.com/temp/%E8%AF%B4%E6%98%8E%E4%B9%A6%EF%BC%9AAqara%E6%99%BA%E8%83%BD%E6%99%BE%E8%A1%A3%E6%9C%BAH1%E8%AF%B4%E6%98%8E%E4%B9%A6_1656555931326.pdf"
-        },
-        {
-          "title": "PRISM+ Solaris XL",
-          "url": "https://prismplus.sg/products/prism-solaris-xl"
-        }
-      ]
-    },
     "kitchen-sink": {
       "title": "廚房水槽選型",
       "updated": "2026-11-29",
