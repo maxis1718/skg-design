@@ -22685,7 +22685,7 @@
     {
       "id": "kitchen-ext",
       "label": "廚房櫃外部",
-      "img": "finishes/ultramatt-cashmere-es1-7011um.jpg",
+      "img": "finishes/ultramatt-cashmere-es1-7011um-v2.jpg",
       "objects": [
         "kitchen-upper-worktop",
         "kitchen-lower-worktop",
@@ -22733,7 +22733,7 @@
     {
       "id": "paint",
       "label": "全屋油漆",
-      "img": "finishes/nippon-wall-arte-np-n-1865p.jpg",
+      "img": "finishes/nippon-wall-arte-np-n-1865p-v2.jpg",
       "objects": [],
       "rooms": [
         "floor"
