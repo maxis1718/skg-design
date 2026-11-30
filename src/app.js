@@ -11,7 +11,7 @@ const tf=(s,v={})=>t(s).replace(/\{(\w+)\}/g,(_,k)=>v[k]??'');
 const CJK=/[\u3000-\u30ff\u4e00-\u9fff\uff00-\uffef]/;
 const localize=x=>typeof x==='string'?(CJK.test(x)?t(x):x):Array.isArray(x)?x.map(localize):x&&typeof x==='object'?Object.fromEntries(Object.entries(x).map(([k,v])=>[k,localize(v)])):x;
 // Whole-home layout (R30, swapped R34): internal 'layout-b' = 格局 A (guest NE, study south; default), 'layout-a' = 格局 B (base rooms: study NE / guest south). URL ?layout=a|b.
-const LAYOUT_KEYS={a:'layout-b',b:'layout-a'};
+const LAYOUT_KEYS={a:'layout-b'};
 let layoutId=LAYOUT_KEYS.a; // R43: layout B removed
 function withLayout(p){
   const spec=(p.layouts||[]).find(l=>l.id===layoutId);
@@ -40,7 +40,7 @@ let selectedVersions={kitchen:KITCHEN_KEYS.a};
 const GUEST_KEYS={a:'guest-a'};
 selectedVersions.guest=GUEST_KEYS.a;
 // Master-bedroom schemes (R139): A = master-a (default: no co-sleeper, bed 15 further from the balcony, twin sockets both sides @70), B = master-b (bed on the curtain line + co-sleeper, pre-R139 layout). ?master=a|b. Versions may carry objectOverrides / pointOverrides; objects / points tagged onlyMaster [layout] show only in that scheme.
-const MASTER_KEYS={a:'master-a',b:'master-b'};
+const MASTER_KEYS={a:'master-a'};
 selectedVersions.master=MASTER_KEYS[(new URLSearchParams(location.search).get('master')||'').toLowerCase()]||MASTER_KEYS.a;
 // TV console (R149): decided three bays 220 = console-3 (base data + elevations['tv-console']); the four-bay 230 scheme deleted. No selector; any old ?console= value is dropped from the URL.
 const LIVING_KEYS={a:'console-3'};
@@ -56,7 +56,7 @@ function livingVersion(){const vs=livingVersions();return vs.find(v=>v.id===sele
 function guestVersion(){const vs=guestVersions();return vs.find(v=>v.id===selectedVersions.guest)||vs[0];}
 function kitchenVersion(){const vs=kitchenVersions();return vs.find(v=>v.id===selectedVersions.kitchen)||vs.find(v=>v.id===KITCHEN_KEYS.a)||vs[0];}
 function syncLangLinks(){$$('[data-lang]').forEach(a=>{const u=new URL(location.href);u.searchParams.set('lang',a.dataset.lang);a.href=u.pathname+u.search+u.hash;});}
-function syncKitchenURL(){const u=new URL(location.href);if(u.searchParams.has('kitchen')||u.searchParams.has('console')){u.searchParams.delete('kitchen');u.searchParams.delete('console');history.replaceState(null,'',u.pathname+u.search+u.hash);}syncLangLinks();}
+function syncKitchenURL(){const u=new URL(location.href);const dead=['kitchen','console',...[['master',MASTER_KEYS],['layout',LAYOUT_KEYS],['guest',GUEST_KEYS]].filter(([,K])=>Object.keys(K).length<2).map(([k])=>k),...(u.searchParams.get('lang')==='zh'?['lang']:[])];if(dead.some(k=>u.searchParams.has(k))){dead.forEach(k=>u.searchParams.delete(k));history.replaceState(null,'',u.pathname+u.search+u.hash);}syncLangLinks();}
 function object(id){const o=baseObject(id);if(!o)return;const patch=o.room_id==='kitchen'?kitchenVersion()?.objectOverrides?.[id]:o.room_id==='master'?masterVersion()?.objectOverrides?.[id]:o.room_id==='living'?livingVersion()?.objectOverrides?.[id]:null;return patch?{...o,...patch,dimensions:patch.dimensions?{...o.dimensions,...patch.dimensions}:o.dimensions}:o;}
 function visibleObjects(){return project.objects.filter(o=>(!o.onlyLayouts||o.onlyLayouts.includes(kitchenVersion()?.layout))&&(!o.onlyGuest||o.onlyGuest.includes(guestVersion()?.layout))&&(!o.onlyMaster||o.onlyMaster.includes(masterVersion()?.layout))).map(o=>object(o.id));}
 const actual=o=>o.actual||{};
@@ -331,7 +331,7 @@ function renderMasterVersion(){
 }
 function chooseMasterVersion(id){
  if(!masterVersions().some(v=>v.id===id)||id===masterVersion()?.id)return;selectedVersions.master=id;
- const key=Object.keys(MASTER_KEYS).find(k=>MASTER_KEYS[k]===id),u=new URL(location.href);u.searchParams.set('master',key);history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();
+ const key=Object.keys(MASTER_KEYS).find(k=>MASTER_KEYS[k]===id),u=new URL(location.href);if(Object.keys(MASTER_KEYS).length>1)u.searchParams.set('master',key);else u.searchParams.delete('master');history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();
  buildPower();selectRoom(roomId,{keepObject:true});
 }
 function renderLayoutVersion(){
@@ -342,14 +342,14 @@ function renderLayoutVersion(){
 }
 function chooseLayout(id){
  if(id===layoutId||!(project.layouts||[]).some(l=>l.id===id))return;layoutId=id;
- const key=Object.keys(LAYOUT_KEYS).find(k=>LAYOUT_KEYS[k]===id),u=new URL(location.href);u.searchParams.set('layout',key);history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();
+ const key=Object.keys(LAYOUT_KEYS).find(k=>LAYOUT_KEYS[k]===id),u=new URL(location.href);if(Object.keys(LAYOUT_KEYS).length>1)u.searchParams.set('layout',key);else u.searchParams.delete('layout');history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();
  project=withLayout(localize(projectSource));
  for(const g of ['#room-zones','#room-labels','#object-fills','#object-hits'])$(g).replaceChildren();
  buildTabs();buildPlan();renderKitchenVersion();selectRoom(objectId&&!project.objects.some(o=>o.id===objectId)?roomId:roomId,{keepObject:project.objects.some(o=>o.id===objectId)});
 }
 function chooseGuestVersion(id){
  if(!guestVersions().some(v=>v.id===id)||id===guestVersion()?.id)return;selectedVersions.guest=id;
- const key=Object.keys(GUEST_KEYS).find(k=>GUEST_KEYS[k]===id),u=new URL(location.href);u.searchParams.set('guest',key);history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();
+ const key=Object.keys(GUEST_KEYS).find(k=>GUEST_KEYS[k]===id),u=new URL(location.href);if(Object.keys(GUEST_KEYS).length>1)u.searchParams.set('guest',key);else u.searchParams.delete('guest');history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();
  buildPower();selectRoom(roomId,{keepObject:true});
 }
 function chooseKitchenVersion(id){
@@ -578,7 +578,7 @@ function applyStatic(){
 }
 function setLang(next){
   if(next===LANG)return;LANG=next;project=withLayout(localize(projectSource));
-  const u=new URL(location.href);u.searchParams.set('lang',LANG);history.replaceState(null,'',u.pathname+u.search+u.hash);
+  const u=new URL(location.href);if(LANG==='en')u.searchParams.set('lang','en');else u.searchParams.delete('lang');history.replaceState(null,'',u.pathname+u.search+u.hash);
   for(const id of ['#room-zones','#room-labels','#object-fills','#object-hits'])$(id).replaceChildren();
   applyStatic();buildTabs();buildPlan();buildReference();renderKitchenVersion();selectRoom(roomId,{keepObject:true});if(!$('#brief-panel').hidden)renderBrief();if(!$('#todo-panel').hidden)renderTodoPanel();if($('#research-dialog').open)renderResearch(researchId);
 }
