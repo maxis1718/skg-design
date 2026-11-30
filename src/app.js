@@ -532,10 +532,12 @@ function objectCard(o){
 // R168: finishes (laminate / paint) — chips with a picture icon on rooms, objects and home; tap = sample photo dialog.
 const IMG_SVG='<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="9.5" r="1.8" fill="currentColor"/><path d="M4 18l5-5 3.5 3.5L15 14l5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>';
 const finLabel=f=>f.spec;
+// R174: warm the finish photos once the page is idle so the first tap is instant.
+(window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>(project.finishes||[]).forEach(f=>{const i=new Image();i.src=f.img;}));
 function finishBlock(list){if(!list.length)return '';return `<section class="finishes"><h3>${esc(t('材質'))}</h3><ul>${list.map(f=>`<li><button type="button" class="fin" data-photo="${esc(f.id)}" title="${esc(t('看樣板照片'))}"><span class="fin-ico">${IMG_SVG}</span><span class="fin-label">${esc(t(f.label))}</span><span class="fin-code">${esc(finLabel(f))}</span></button></li>`).join('')}</ul></section>`;}
 const finishesFor=({room:r,obj:o})=>(project.finishes||[]).filter(f=>o?f.objects.includes(o):f.rooms.includes(r));
 document.addEventListener('click',e=>{const b=e.target.closest?.('[data-photo]');if(!b)return;const f=(project.finishes||[]).find(x=>x.id===b.dataset.photo);if(!f)return;e.preventDefault();
-  $('#photo-title').textContent=t(f.label);$('#photo-caption').innerHTML=`${esc(finLabel(f))}${f.url?` · <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(t('官網'))} ↗</a>`:''}`;$('#photo-image').src=f.img;$('#photo-image').alt=finLabel(f);$('#photo-dialog').showModal();});
+  $('#photo-title').textContent=t(f.label);$('#photo-caption').innerHTML=`${esc(finLabel(f))}${f.url?` · <a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(t('官網'))} ↗</a>`:''}`;{const im=$('#photo-image');im.classList.add('loading');im.onload=im.onerror=()=>im.classList.remove('loading');im.removeAttribute('src');im.src=f.img;if(im.complete&&im.naturalWidth)im.classList.remove('loading');}$('#photo-image').alt=finLabel(f);$('#photo-dialog').showModal();});
 function renderDetails(){
   const box=$('#details-content');
   if(isHome(roomId)){$('#elevation-slot').innerHTML='';box.innerHTML=roomId===SMART?'':homeCards()+finishBlock(project.finishes||[]);}
