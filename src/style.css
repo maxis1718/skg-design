@@ -318,3 +318,4 @@ html[lang=en] .rc-item{grid-template-columns:6.6em minmax(0,1fr)}
 #brief-list li>span:first-child{flex:1;min-width:0}
 .brief-go{justify-content:flex-end!important}
 .brief-go .tool{min-height:30px;padding:4px 10px}
+.brief-photo{display:inline-flex;align-items:center;gap:5px}

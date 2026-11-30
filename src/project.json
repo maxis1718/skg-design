@@ -20533,6 +20533,46 @@
   },
   "briefing": [
     {
+      "text": "📌 油漆：Nippon Paint Wall Arte NP N 1865 P",
+      "go": [
+        {
+          "photo": "paint"
+        }
+      ]
+    },
+    {
+      "text": "📌 廚房櫃外 laminate：Ultra Matt Cashmere ES1-7011 UM",
+      "go": [
+        {
+          "photo": "kitchen-ext"
+        }
+      ]
+    },
+    {
+      "text": "📌 廚房櫃內 laminate：MIDORI 1600 Light Grey",
+      "go": [
+        {
+          "photo": "kitchen-int"
+        }
+      ]
+    },
+    {
+      "text": "📌 鏡櫃內 laminate：MIDORI 8118 Roman Woven",
+      "go": [
+        {
+          "photo": "mirror-int"
+        }
+      ]
+    },
+    {
+      "text": "📌 衣櫃 laminate：EDL Itaca Kin ELS 8120D",
+      "go": [
+        {
+          "photo": "wardrobe"
+        }
+      ]
+    },
+    {
       "text": "📌 電磁爐：LG CI5Z2420BN（開孔 56 × 48、32A）",
       "go": [
         {
@@ -20549,15 +20589,6 @@
           "object": "kitchen-sink",
           "room": "kitchen",
           "label": "廚房"
-        }
-      ]
-    },
-    {
-      "text": "📌 laminate、油漆色號",
-      "go": [
-        {
-          "room": "floor",
-          "label": "全屋"
         }
       ]
     },
