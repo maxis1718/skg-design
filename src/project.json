@@ -1034,7 +1034,7 @@
           },
           {
             "label": "床墊",
-            "value": "三折，木作完成後量內寬再買（寬 = 內寬 − 2、厚 ≤ 12）"
+            "value": "三折 · 寬 = 內寬 − 2、厚 ≤ 12"
           },
           {
             "label": "吸頂無葉風扇燈",
@@ -1691,7 +1691,6 @@
       "uncertainty_cm": null,
       "notes": "User-supplied sofa W 210 x D 95 (replaces the 195 x 80 plan symbol, source paths 592-610 omitted at build). Faces the TV, centred 162.5 cm from the glass (R77: moved 7.5 south with the 225 console; R89: TV axis 160, 2.5 off): north end 57.5 from the glass = 37.5 to the curtain pocket, south end 57.6 to the corridor line y263.8 (piano front); R129: back 100 from the east dining-chair backs (tucked), front 116.8 to the console front, back 123.1 from the dining-table east edge; seated eye (40 in front of the back) to the screen 208 = 1.09 x the 75\" diagonal, ~43 deg. Plan glyph is generic (arm/back widths not supplied).",
       "name": "沙發",
-      "source_note": "三人座電動，中間椅背可放下當桌",
       "dimensions": {
         "w": {
           "cm": 210,
@@ -5958,9 +5957,6 @@
         "門鉸 CLIP top BLUMOTION",
         "靠浴室扇內貼全身鏡"
       ],
-      "rationale": [
-        "褲長 104 以內對摺掛左櫃，更長的掛右櫃"
-      ],
       "sources": [
         "Vertical grip reach / stature percentiles: https://personal.cityu.edu.hk/meachan/Online%20Anthropometry/Chapter2/Ch2-34_36.htm , https://personal.cityu.edu.hk/meachan/Online%20Anthropometry/Chapter2/Ch2-1.htm",
         "IKEA SKUBB 31x55x33: https://www.ikea.com/sg/en/p/skubb-box-white-40290371",
@@ -6554,8 +6550,7 @@
       ],
       "hardware": [
         "抽屜 Blum LEGRABOX；門鉸 CLIP top",
-        "靠浴室扇內貼全身鏡",
-        "LED 感應燈"
+        "靠浴室扇內貼全身鏡"
       ],
       "rationale": [],
       "sources": [
@@ -7745,7 +7740,6 @@
               }
             ]
           },
-          "verdict": "LG CI5Z2420BN：3 口（右中 28 雙圈、左前 15、左後 21），7.4 kW · 32A。",
           "spec": [
             {
               "zone": "型號",
@@ -7821,9 +7815,6 @@
           "h": "10",
           "note": ""
         }
-      ],
-      "hardware": [
-        "兩側 3 層窄拉籃"
       ]
     },
     "spice-pullout": {
@@ -8292,7 +8283,7 @@
         {
           "zone": "中門 · 除霧片",
           "h": "70",
-          "note": "除霧片"
+          "note": ""
         },
         {
           "zone": "中門兩側 · 化妝燈",
@@ -8302,7 +8293,7 @@
         {
           "zone": "最右門 · 牙刷",
           "h": "櫃內插座",
-          "note": "櫃內插座給電動牙刷"
+          "note": ""
         },
         {
           "zone": "鏡櫃底 · LED 燈帶",
@@ -8594,7 +8585,7 @@
         {
           "zone": "洗手台門 · 除霧片",
           "h": "寬 50",
-          "note": "除霧片"
+          "note": ""
         },
         {
           "zone": "牙刷門",
@@ -8891,7 +8882,7 @@
         {
           "zone": "洗碗機",
           "h": "60 寬開口",
-          "note": "Samsung Bespoke DW60CB750FAPSP，白色原廠面板。"
+          "note": "Samsung Bespoke DW60CB750FAPSP"
         },
         {
           "zone": "開口高度",
@@ -8911,9 +8902,6 @@
       ],
       "hardware": [
         "原廠白色面板、無把手"
-      ],
-      "rationale": [
-        "走道 110，開門後仍可通行"
       ],
       "sources": [
         "https://www.samsung.com/sg/dishwashers/freestanding/dw7700-dw60cb750fapsp-bespoke-dishwasher-14-place-settings-silver-dw60cb750fapsp/"
@@ -9633,10 +9621,9 @@
               "y": 118,
               "font-size": 5.6,
               "fill": "#7f8c84",
-              "label": "虛線 = 下嵌外框（在檯面下）"
+              "label": "虛線 = 下嵌外框"
             }
           ],
-          "verdict": "Franke Box BXX 210-54：盆 54 × 41 × 深 20、外框 58 × 45，置中於 71.9 水槽櫃。",
           "spec": [
             {
               "zone": "水槽",
@@ -9683,12 +9670,12 @@
         {
           "zone": "龍頭",
           "h": "檯面開孔",
-          "note": "檯面開孔，盆後置中"
+          "note": "盆後置中"
         },
         {
           "zone": "洗碗機",
           "h": "60 寬開口",
-          "note": "Samsung Bespoke DW60CB750FAPSP，白色原廠面板。"
+          "note": "Samsung Bespoke DW60CB750FAPSP"
         }
       ],
       "sources": [
@@ -9741,7 +9728,7 @@
         {
           "zone": "檯面",
           "h": "面 90 · 岩板",
-          "note": "岩板"
+          "note": ""
         },
         {
           "zone": "備菜區",
@@ -10082,7 +10069,7 @@
               "w": 167.5,
               "h": 150,
               "frame": 2,
-              "label": "黑框玻璃隔間（至天花）",
+              "label": "黑框玻璃隔間",
               "labelAt": 0.62
             }
           ],
@@ -10210,7 +10197,7 @@
               "x": 208.5,
               "y": 70,
               "dashed": true,
-              "label": "13A ×2（櫃內）",
+              "label": "櫃內雙孔插座",
               "anchor": "end",
               "size": 0.55,
               "when": "open"
@@ -10295,7 +10282,7 @@
               "w": 167.5,
               "h": 150,
               "frame": 2,
-              "label": "黑框玻璃隔間（至天花）",
+              "label": "黑框玻璃隔間",
               "sub": "分格待定",
               "labelAt": 0.6
             }
@@ -10395,7 +10382,7 @@
               "x": 55.5,
               "y": 70,
               "dashed": true,
-              "label": "13A ×2（櫃內）",
+              "label": "櫃內雙孔插座",
               "anchor": "end",
               "size": 0.55,
               "when": "open"
@@ -10545,7 +10532,7 @@
               "x": 55.5,
               "y": 70,
               "dashed": true,
-              "label": "13A ×2",
+              "label": "雙孔插座",
               "anchor": "end",
               "size": 0.55,
               "when": "open"
@@ -10685,7 +10672,7 @@
               "x": 80,
               "y0": 183.3,
               "y1": 190.5,
-              "label": "7.2（Hitachi ≥ 5）"
+              "label": "7.2"
             },
             {
               "type": "callout",
@@ -10764,7 +10751,7 @@
         {
           "zone": "飲水機主機櫃",
           "h": "59.5 · 單門",
-          "note": "飲水機主機；層板放濾心"
+          "note": "層板放濾心"
         },
         {
           "zone": "抽屜櫃 ×2",
@@ -11369,7 +11356,7 @@
         {
           "zone": "掛衣區",
           "h": "106.2",
-          "note": "掛桿 190；桿下淨高 98.2，衣長 90 內可掛"
+          "note": "掛桿 190；桿下淨高 98.2"
         },
         {
           "zone": "門片 · 雙開高門",
@@ -11388,9 +11375,7 @@
         }
       ],
       "hardware": [
-        "Blum LEGRABOX pure ×4；CLIP top",
-        "全身鏡在門內",
-        "LED 感應燈"
+        "Blum LEGRABOX pure ×4；CLIP top"
       ],
       "rationale": [],
       "sources": [
@@ -12856,7 +12841,7 @@
         {
           "zone": "27 吋行李箱",
           "h": "36",
-          "note": "中段放 27 吋行李箱：站門口掀中段蓋，提把朝門，直接提出"
+          "note": "放中段，提把朝門"
         },
         {
           "zone": "底板",
@@ -12865,10 +12850,6 @@
         }
       ],
       "hardware": [],
-      "rationale": [
-        "日常用品放床尾層架；床底三格放少用的（27 吋行李箱、換季被、收納箱）。",
-        "床頭在離門遠的一端。"
-      ],
       "views": [
         {
           "id": "iso",
@@ -14937,7 +14918,7 @@
         }
       ],
       "hardware": [
-        "洗衣機插座、進水龍頭在層板上方，伸手可及"
+        "洗衣機插座、進水龍頭在層板上方"
       ],
       "risks": [],
       "sources": [
@@ -18568,11 +18549,6 @@
           "note": "實心門"
         },
         {
-          "zone": "牆面",
-          "h": "不佔",
-          "note": "門旁 145 牆可放書房櫃"
-        },
-        {
           "zone": "外觀",
           "h": "無門楣盒",
           "note": ""
@@ -18581,7 +18557,7 @@
       "views": [
         {
           "id": "a",
-          "name": "A 平開門",
+          "name": "平開門",
           "kind": "svg",
           "viewBox": [
             -30,
@@ -19108,7 +19084,6 @@
               "label": "淨 86"
             }
           ],
-          "verdict": "平開門，向房內開。",
           "spec": [
             {
               "zone": "門",
@@ -19119,11 +19094,6 @@
               "zone": "門片",
               "h": "laminate",
               "note": "實心門"
-            },
-            {
-              "zone": "牆面",
-              "h": "不佔",
-              "note": "門旁 145 牆可放書房櫃"
             },
             {
               "zone": "外觀",
@@ -19335,7 +19305,7 @@
   ],
   "electrical": {
     "title": "電與網路",
-    "summary": "・網路：弱電箱 光纖 ONT＋UCG Ultra＋TL-SG1005P；U7 Lite ×3（走道口 190 櫃、走廊、主臥門）PoE；電視櫃 5 口交換器；Wi-Fi 家／家電／訪客；約 S$801\n・攝影機：Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房）吸頂，走 Wi-Fi，錄到 microSD，用 Aqara App；約 S$1,683\n・家居中樞：HomePod mini\n・大門內場景按鈕：Aqara H1 雙鍵",
+    "summary": "・網路：UCG Ultra＋TL-SG1005P＋U7 Lite ×3＋電視櫃 5 口交換器，約 S$801\n・攝影機：Aqara Camera Hub G350 ×3，約 S$1,683\n・中樞：HomePod mini＋Aqara Hub M3\n・大門場景按鈕：Aqara Wireless Remote Switch H1 (Double Rocker)",
     "sources": [
       {
         "label": "Aqara Camera Hub G350",
@@ -19352,10 +19322,6 @@
       {
         "label": "TP-Link TL-SG1005P",
         "url": "https://www.tp-link.com/en/business-networking/soho-switch-poe/tl-sg1005p/"
-      },
-      {
-        "label": "決策文件 · SKG 網路與攝影機方案比較",
-        "url": "https://claude.ai/artifact/NSt4hhZJ8LPt6ygBvWEGh4"
       }
     ],
     "points": [
@@ -19368,7 +19334,7 @@
         "place": "客廳陽台門左側天花角",
         "mount": "ceiling",
         "name": "天花電源 · 客廳攝影機",
-        "notes": "・客廳攝影機 CAM-01 供電",
+        "notes": "",
         "use": "攝影機"
       },
       {
@@ -19382,7 +19348,7 @@
         "aim": 55,
         "name": "攝影機 · 客餐廳",
         "product": "Aqara Camera Hub G350",
-        "notes": "・朝沙發與玄關走道口，背對陽台玻璃\n・有人在家時鏡頭收起",
+        "notes": "",
         "fov": 120,
         "clip": [
           [
@@ -19446,7 +19412,7 @@
         "place": "小孩房靠窗天花角 · 清淨機那側",
         "mount": "ceiling",
         "name": "天花電源 · 小孩房攝影機",
-        "notes": "・小孩房攝影機 CAM-03 供電",
+        "notes": "",
         "use": "攝影機"
       },
       {
@@ -19460,7 +19426,7 @@
         "aim": 150,
         "name": "攝影機 · 小孩房",
         "product": "Aqara Camera Hub G350",
-        "notes": "・靠窗天花角、背對窗，看全房到房門\n・有人在家時鏡頭收起",
+        "notes": "",
         "fov": 120
       },
       {
@@ -19472,7 +19438,7 @@
         "place": "廚房天花角 · 攝影機旁",
         "mount": "ceiling",
         "name": "天花電源 · 廚房攝影機",
-        "notes": "・廚房攝影機 CAM-04 供電",
+        "notes": "",
         "use": "攝影機"
       },
       {
@@ -19486,7 +19452,7 @@
         "aim": 25,
         "name": "攝影機 · 廚房",
         "product": "Aqara Camera Hub G350",
-        "notes": "・朝廚房門與爐具；女傭房門在畫面外\n・有人在家時鏡頭收起",
+        "notes": "",
         "fov": 120,
         "reach": 350,
         "room": "kitchen"
@@ -19500,7 +19466,7 @@
         "place": "主臥床頭牆 · 靠陽台側床外",
         "mount": 70,
         "name": "插座 · 床頭靠陽台",
-        "notes": "・床頭充電，在床寬外不被床擋",
+        "notes": "・床頭充電",
         "use": "床頭充電",
         "gang": 2,
         "onlyMaster": [
@@ -19516,7 +19482,7 @@
         "place": "主臥床頭牆 · 靠衣櫃側床外",
         "mount": 100,
         "name": "插座 · 床頭靠衣櫃",
-        "notes": "・床頭充電、床頭燈條，在床寬外不被床擋",
+        "notes": "・床頭充電、床頭燈條",
         "use": "床頭充電、床頭燈條",
         "gang": 2,
         "onlyMaster": [
@@ -19546,7 +19512,7 @@
         "place": "主浴鏡櫃內 · 外牆端",
         "mount": 128,
         "name": "插座 · 主浴鏡櫃",
-        "notes": "・鏡櫃最右門內，附開關",
+        "notes": "・附開關",
         "room": "bath1",
         "use": "刮鬍刀、牙刷",
         "gang": 1
@@ -19560,7 +19526,7 @@
         "place": "主浴鏡櫃內 · 入口端",
         "mount": 140,
         "name": "插座 · 主浴吹風機",
-        "notes": "・鏡櫃最左門內，附開關",
+        "notes": "・附開關",
         "room": "bath1",
         "use": "吹風機",
         "gang": 1
@@ -19575,7 +19541,7 @@
         "mount": 10,
         "name": "網路設備 · 電視櫃",
         "product": "5 口 Gigabit 交換器（如 TP-Link TL-SG105）＋Aqara Hub M3",
-        "notes": "・5 口交換器＋Hub M3，平放在 PS5 層板下托盤後半\n・交換器接 D-01，再接電視、PS5 Pro、Hub M3",
+        "notes": "・交換器接 D-01，再接電視、PS5 Pro、Hub M3",
         "labels": [
           {
             "text": "5 口交換器",
@@ -19597,7 +19563,7 @@
         "place": "弱電箱 · 大門左側 DB 凹位",
         "name": "弱電箱 · 路由器與 PoE 交換器",
         "product": "光纖 ONT（已裝）＋UniFi Cloud Gateway Ultra＋TP-Link TL-SG1005P",
-        "notes": "・光纖 ONT（已裝）→ UCG Ultra → TL-SG1005P → AP1／2／3\n・電源插箱內 S-46",
+        "notes": "",
         "labels": [
           {
             "text": "路由器 · UCG Ultra",
@@ -19637,7 +19603,7 @@
         "place": "客房 · 書桌下",
         "mount": 30,
         "name": "網路孔 · 客房書桌（現有）",
-        "notes": "・客房書桌上網"
+        "notes": ""
       },
       {
         "id": "data-s",
@@ -19648,7 +19614,7 @@
         "place": "書房 · 電腦桌下",
         "mount": 30,
         "name": "網路孔 · 書房（現有）",
-        "notes": "・書房電腦"
+        "notes": ""
       },
       {
         "id": "ap-master",
@@ -19659,7 +19625,7 @@
         "place": "主臥門內 · 門扇上方假天花",
         "mount": "ceiling",
         "name": "Wi-Fi AP · 主臥",
-        "notes": "・主臥門上方天花；涵蓋主臥、主浴、主臥陽台",
+        "notes": "",
         "product": "UniFi U7 Lite"
       },
       {
@@ -19672,7 +19638,7 @@
         "mount": 160,
         "name": "Wi-Fi AP · 走道口 190 櫃",
         "product": "UniFi U7 Lite",
-        "notes": "・直立在 190 櫃最上格背板、盤面朝客廳；涵蓋客餐廳、廚房、女傭房"
+        "notes": "・直立，盤面朝客廳"
       },
       {
         "id": "ap-corridor",
@@ -19684,7 +19650,7 @@
         "mount": "ceiling",
         "name": "Wi-Fi AP · 走廊",
         "product": "UniFi U7 Lite",
-        "notes": "・三間臥室門正中；涵蓋小孩房、客房、書房、客衛"
+        "notes": ""
       },
       {
         "id": "sc-entry",
@@ -19710,7 +19676,7 @@
             "鈕扣電池約 5 年，免拉線"
           ]
         ],
-        "notes": "・左鍵單擊「離家」：全屋燈、插座關\n・右鍵單擊「回家」；雙擊、長按在 Apple Home 自訂"
+        "notes": "・左鍵「離家」：全屋燈、插座關\n・右鍵「回家」"
       },
       {
         "id": "sock-kitchen-25-a",
@@ -19721,7 +19687,7 @@
         "place": "Wet kitchen 備菜區 · 爐與水槽之間",
         "mount": 110,
         "name": "插座 · 備菜區",
-        "notes": "・備菜家電，附開關",
+        "notes": "・附開關",
         "use": "備菜家電",
         "gang": 2
       },
@@ -19736,7 +19702,7 @@
         "place": "Wet kitchen · 爐左側後牆（門端）",
         "name": "隔離開關 · 電磁爐",
         "use": "電磁爐",
-        "notes": "・電磁爐 LG CI5Z2420BN 專用（32A）"
+        "notes": "・LG CI5Z2420BN，32A"
       },
       {
         "id": "sock-tower-38-a",
@@ -19786,7 +19752,7 @@
         "place": "鋼琴後牆 · 靠電視牆那端",
         "mount": 30,
         "name": "插座 · 鋼琴右端（清淨機）",
-        "notes": "・藏在鋼琴後：清淨機，另一孔給除濕棒或鋼琴燈",
+        "notes": "・清淨機；另一孔除濕棒或鋼琴燈",
         "use": "清淨機",
         "gang": 2
       },
@@ -19799,7 +19765,7 @@
         "place": "電視牆 · 左喇叭腳架後",
         "mount": 30,
         "name": "插座 · 左喇叭",
-        "notes": "・KEF 左喇叭，直接插牆",
+        "notes": "・KEF 左喇叭",
         "use": "喇叭",
         "gang": 2
       },
@@ -19840,7 +19806,7 @@
         "place": "客廳陽台 · 靠電視牆那端 · 玻璃門旁",
         "name": "插座 · 陽台電視牆端（現有）",
         "use": "備用",
-        "notes": "・備用"
+        "notes": ""
       },
       {
         "id": "ceil-rack",
@@ -19851,7 +19817,7 @@
         "place": "客廳陽台 · 曬衣架中間上方",
         "mount": "ceiling",
         "name": "天花電源 · 曬衣架",
-        "notes": "・曬衣架正中上方，戶外防水型",
+        "notes": "・戶外防水型",
         "room": "living-balcony",
         "use": "曬衣架"
       },
@@ -19877,7 +19843,7 @@
         "place": "客房 · 書桌下",
         "mount": 30,
         "name": "插座 · 書桌下",
-        "notes": "・書桌，在網路孔 D-02 旁",
+        "notes": "・書桌",
         "use": "書桌",
         "gang": 2
       },
@@ -19911,7 +19877,7 @@
         "place": "客房床頭牆 · 靠窗側",
         "name": "插座 · 客房床邊（靠窗側）",
         "use": "床頭",
-        "notes": "・附 USB-C；床頭",
+        "notes": "・附 USB-C",
         "onlyLayout": [
           "layout-b"
         ],
@@ -19928,7 +19894,7 @@
         "place": "小孩房 · 清淨機旁",
         "mount": 30,
         "name": "插座 · 小孩房清淨機",
-        "notes": "・清淨機旁，不用搬機就插得到",
+        "notes": "・清淨機",
         "use": "風扇清淨機",
         "gang": 2
       },
@@ -19943,7 +19909,7 @@
         "place": "小孩房 · 日後床頭 · 靠窗角（靠主臥那面牆）",
         "name": "插座 · 小孩房床頭",
         "use": "雲朵燈、夜燈",
-        "notes": "・雲朵燈、夜燈；進門最左前方、窗簾下"
+        "notes": "・雲朵燈、夜燈；窗簾下"
       },
       {
         "id": "sock-helper-bed",
@@ -19954,7 +19920,7 @@
         "place": "女傭房床頭 · 靠門側",
         "mount": 60,
         "name": "插座 · 女傭房床頭",
-        "notes": "・附 USB-C；枕頭靠門側，手機充電",
+        "notes": "・附 USB-C；手機充電",
         "use": "床頭",
         "gang": 2
       },
@@ -19967,7 +19933,7 @@
         "place": "衛浴 2 鏡櫃內 · 吹風機門",
         "mount": 140,
         "name": "插座 · 衛浴 2 吹風機",
-        "notes": "・鏡櫃吹風機門內，附開關",
+        "notes": "・附開關",
         "room": "bath2",
         "use": "吹風機",
         "gang": 1
@@ -19981,7 +19947,7 @@
         "place": "電視牆 · 隱藏式蓋板下",
         "mount": 38.5,
         "name": "插座 · 電視櫃中格後",
-        "notes": "・電視、充電；拿開隱藏式蓋板就插得到",
+        "notes": "・電視、充電",
         "use": "電視櫃",
         "gang": 2,
         "plates": 2
@@ -20009,8 +19975,8 @@
         "room": "living-balcony",
         "place": "客廳陽台 · 天花中間",
         "mount": "ceiling",
-        "name": "天花點 · 陽台吊扇",
-        "notes": "・陽台吊扇",
+        "name": "天花電源 · 陽台吊扇",
+        "notes": "",
         "use": "陽台吊扇"
       },
       {
@@ -20024,7 +19990,7 @@
         "place": "洗烘塔後牆 · 機頂上方",
         "name": "插座 · 洗衣機",
         "use": "洗衣機",
-        "notes": "・LG WashTower 洗衣機，機頂上方"
+        "notes": "・LG WashTower"
       },
       {
         "id": "sock-washtower-d",
@@ -20037,7 +20003,7 @@
         "place": "洗烘塔後牆 · 機頂上方",
         "name": "插座 · 乾衣機",
         "use": "乾衣機",
-        "notes": "・LG WashTower 乾衣機，與 S-43 並排"
+        "notes": "・LG WashTower"
       },
       {
         "id": "sock-fridge",
@@ -20050,7 +20016,7 @@
         "place": "冰箱後牆 · 上段",
         "name": "插座 · 冰箱",
         "use": "冰箱",
-        "notes": "・HITACHI R-HW620RS 專用，冰箱背後上段"
+        "notes": "・HITACHI R-HW620RS"
       },
       {
         "id": "sock-netbox",
@@ -20076,7 +20042,7 @@
         "mount": null,
         "name": "插座 · 主臥床尾（現有）",
         "place": "主臥床尾牆 · 進門右邊",
-        "notes": "・床尾電視或充電；旁邊有網路孔 D-04",
+        "notes": "・床尾電視或充電",
         "use": "床尾"
       },
       {
@@ -20088,7 +20054,7 @@
         "mount": null,
         "name": "網路孔 · 主臥床尾（現有）",
         "place": "主臥床尾牆 · 進門右邊",
-        "notes": "・目前不接，備用"
+        "notes": "・備用"
       },
       {
         "id": "sock-guest-foot",
@@ -20100,7 +20066,7 @@
         "mount": null,
         "name": "插座 · 客房床尾中間（現有）",
         "place": "客房床尾牆 · 中間",
-        "notes": "・床尾",
+        "notes": "",
         "use": "床尾"
       },
       {
@@ -20113,7 +20079,7 @@
         "mount": null,
         "name": "插座 · 小孩房衣櫃旁（現有）",
         "place": "小孩房 · 進門左邊、靠衣櫃",
-        "notes": "・備用",
+        "notes": "",
         "use": "備用"
       },
       {
@@ -20125,8 +20091,8 @@
         "y": 267.1,
         "mount": null,
         "name": "插座 · 書房門旁低位（現有）",
-        "place": "書房 · 進門右邊 145 牆低位（原衣櫃位）",
-        "notes": "・低位；拉門打開會停在這面牆，只適合扁插頭或櫃後用",
+        "place": "書房 · 進門右邊 145 牆低位",
+        "notes": "",
         "use": "衣櫃"
       },
       {
@@ -20152,7 +20118,7 @@
         "mount": null,
         "name": "插座 · 書房靠窗（左側，現有）",
         "place": "書房 · 進門左側、靠窗",
-        "notes": "・備用",
+        "notes": "",
         "use": "備用"
       }
     ],
@@ -20313,7 +20279,7 @@
               ]
             ]
           },
-          "text": "・弱電箱：光纖 ONT → UCG Ultra → TL-SG1005P → AP1／2／3（PoE）\n・UCG Ultra LAN：PoE 交換器、電視櫃 D-01、客房 D-02、書房 D-03\n・電視櫃 5 口交換器：電視、PS5 Pro、Hub M3；KEF、Switch 2 走 Wi-Fi\n・Wi-Fi：家、家電（IoT 相容模式）、訪客（helper 用，獨立網段）\n・StarHub 附的 TP-Link HB615 不用，收好（合約結束可能要還）\n・購買：UI Store SG",
+          "text": "・UCG Ultra LAN：PoE 交換器、D-01、D-02、D-03\n・電視櫃 5 口交換器：電視、PS5 Pro、Hub M3\n・Wi-Fi：家、家電（IoT 相容模式）、訪客\n・StarHub 附的 TP-Link HB615 不用，收好\n・購買：UI Store SG",
           "sources": [
             {
               "label": "UniFi U7 Lite",
@@ -20338,10 +20304,6 @@
             {
               "label": "UI Store SG · Cloud Gateway Ultra",
               "url": "https://sg.store.ui.com/sg/en/products/ucg-ultra"
-            },
-            {
-              "label": "決策文件 · SKG 網路與攝影機方案比較",
-              "url": "https://claude.ai/artifact/NSt4hhZJ8LPt6ygBvWEGh4"
             }
           ]
         },
@@ -20377,7 +20339,7 @@
               ]
             ]
           },
-          "text": "・走 Wi-Fi，24 小時錄影像加聲音到 microSD，不上雲\n・有人在家時鏡頭收起；每位家人各建到家／離家自動化（Aqara App）\n・依 MOM 規定告知 helper 每台位置與錄音",
+          "text": "・24 小時錄影像與聲音到 microSD，不上雲\n・有人在家時鏡頭收起\n・告知 helper 每台位置與錄音",
           "sources": [
             {
               "label": "Aqara · G350 產品頁",
@@ -20412,7 +20374,7 @@
   },
   "smart": {
     "title": "智能家居",
-    "summary": "Apple Home 為主 App：HomePod mini 當中樞；Aqara Hub M3 橋接 Zigbee 按鈕、感應器與燈條；攝影機用 Aqara App。",
+    "summary": "Apple Home：HomePod mini 當中樞，Aqara Hub M3 橋接 Zigbee；攝影機用 Aqara App。",
     "research": "smart-home",
     "categories": [
       {
@@ -20425,13 +20387,12 @@
         "options": [
           {
             "name": "HomePod mini（已有）",
-            "verdict": "pick",
-            "summary": "Apple Home 中樞"
+            "verdict": "pick"
           },
           {
             "name": "Aqara Hub M3",
             "verdict": "pick",
-            "summary": "S$289；電視櫃左端格，網路線接 5 口交換器；用 HomeKit QR 加入 Apple Home，不要再用 Matter 加一次"
+            "summary": "S$289；用 HomeKit QR 碼加入 Apple Home，不要再用 Matter 加"
           }
         ]
       },
@@ -20444,13 +20405,13 @@
           "hub",
           "run"
         ],
-        "pick": "弱電箱：光纖 ONT＋UCG Ultra＋TL-SG1005P；U7 Lite ×3（190 櫃、走廊、主臥門）PoE；電視櫃 5 口交換器；約 S$801",
+        "pick": "UCG Ultra＋TL-SG1005P＋U7 Lite ×3＋5 口交換器，約 S$801",
         "options": [
           {
             "name": "UCG Ultra＋TL-SG1005P＋U7 Lite ×3＋5 口交換器",
             "verdict": "pick",
-            "summary": "約 S$801；UI Store SG 買",
-            "details": "- 弱電箱：UniFi Cloud Gateway Ultra S$219、TP-Link TL-SG1005P S$70\n- U7 Lite ×3（S$164／顆）：AP1 走道口 190 櫃最上格（直立、盤面朝客廳）、AP2 走廊、AP3 主臥門上方天花\n- 電視櫃：5 口交換器（一般款，如 TP-Link TL-SG105，約 S$20）→ 電視、PS5 Pro、Hub M3\n- 設定：Wi-Fi 家／家電（勾 IoT 相容模式）／訪客；三台 AP 的 2.4 GHz 鎖在避開 Zigbee、彼此不重疊的頻道（20 MHz）；關韌體自動更新與夜間換頻道\n- StarHub 附的 TP-Link HB615 不用，收好（合約結束可能要還）"
+            "summary": "UI Store SG",
+            "details": "- UniFi Cloud Gateway Ultra S$219、TP-Link TL-SG1005P S$70、U7 Lite ×3 S$492\n- 電視櫃：5 口交換器（如 TP-Link TL-SG105），約 S$20\n- Wi-Fi：家、家電（勾 IoT 相容模式）、訪客；2.4 GHz 鎖在避開 Zigbee、互不重疊的 20 MHz 頻道；關韌體自動更新與夜間換頻道\n- StarHub 附的 TP-Link HB615 不用，收好"
           }
         ]
       },
@@ -20465,7 +20426,7 @@
           {
             "name": "Aqara Wireless Remote Switch H1 (Double Rocker) · WRS-R02",
             "verdict": "pick",
-            "summary": "S$45，Harvey Norman SG；左鍵「離家」關全屋燈與插座、右鍵「回家」；雙擊、長按在 Apple Home 自訂"
+            "summary": "S$45，Harvey Norman SG；左鍵「離家」關全屋燈與插座，右鍵「回家」"
           }
         ]
       },
@@ -20476,13 +20437,13 @@
           "camera",
           "ceiling-power"
         ],
-        "pick": "Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房）吸頂，Wi-Fi，錄到 microSD，用 Aqara App；約 S$1,683",
+        "pick": "Aqara Camera Hub G350 ×3 吸頂，錄到 microSD；約 S$1,683",
         "options": [
           {
             "name": "Aqara Camera Hub G350 ×3",
             "verdict": "pick",
-            "summary": "三台 S$897；有人在家時鏡頭收起、停止錄影",
-            "details": "- 另買：20W USB-C 變壓器（英規、有 Safety Mark 即可）×3；SanDisk High Endurance 512GB microSD ×3 S$698.70；吸頂支架（1/4\"）待找\n- 設定：每位家人各建一份到家／離家自動化；家人分管理員／成員\n- 依 MOM 規定告知 helper 每台位置與錄音"
+            "summary": "S$897；有人在家時鏡頭收起",
+            "details": "- 另買：20W USB-C 英規變壓器 ×3；SanDisk High Endurance 512GB microSD ×3 S$698.70；吸頂支架（1/4\")待找\n- 設定：每位家人各建一份到家／離家自動化；家人分管理員／成員\n- 告知 helper 每台位置與錄音"
           }
         ]
       },
@@ -20497,7 +20458,7 @@
           {
             "name": "TP-Link Tapo P110M",
             "verdict": "pick",
-            "summary": "S$19.90；只接風扇、除濕機、燈飾等小負載，不接冷氣、熱水器"
+            "summary": "S$19.90；只接風扇、除濕機、燈飾，不接冷氣、熱水器"
           }
         ]
       },
@@ -20510,7 +20471,7 @@
           {
             "name": "Aqara LED Strip T1",
             "verdict": "pick",
-            "summary": "S$69／2 m，Zigbee 進 M3；用 Apple Home 或按鈕控制"
+            "summary": "S$69／2 m"
           }
         ]
       },
@@ -20525,7 +20486,7 @@
           {
             "name": "Aqara Door & Window Sensor + Motion Sensor P1",
             "verdict": "pick",
-            "summary": "P1 S$39；夜燈與出門提醒（門開＋無人 → 提示按「離家」）"
+            "summary": "P1 S$39；夜燈、出門提醒按「離家」"
           }
         ]
       }
@@ -20963,10 +20924,10 @@
   ],
   "research": {
     "kitchen-sink": {
-      "title": "廚房水槽選型",
+      "title": "廚房水槽：Franke Box BXX 210-54",
       "updated": "2026-11-29",
-      "summary": "已買 Franke Box BXX 210-54：不鏽鋼下嵌單槽，盆 54 × 41 × 深 20，外框 58 × 45；無龍頭孔，龍頭在盆後另開檯面孔。",
-      "body": "## 結論\n- **已買：Franke Box BXX 210-54**（S$486，[Franke 新加坡網店](https://shop.franke.sg/products/franke-box-kitchen-sink-stainless-steel-single-bowl-bwx-210-54)，自取）— 不鏽鋼下嵌，置中於水槽櫃 71.9；不鏽鋼不怕重鍋敲。\n- 盆內 54 × 41、深 20；外框 58 × 45；排水 3½\"，隨附排水組與存水彎。\n- 沒有龍頭孔：龍頭在盆後另開檯面孔。",
+      "summary": "已買 Franke Box BXX 210-54：不鏽鋼下嵌單槽，盆 54 × 41 × 20，外框 58 × 45。",
+      "body": "- [Franke 新加坡網店](https://shop.franke.sg/products/franke-box-kitchen-sink-stainless-steel-single-bowl-bwx-210-54)：S$486，自取",
       "sources": [
         {
           "title": "Franke SG shop – Box BXX 210-54 (S$486)",
@@ -20979,31 +20940,11 @@
       ]
     },
     "smart-home": {
-      "title": "全屋智能家居方案",
+      "title": "全屋智能家居",
       "updated": "2026-11-29",
-      "summary": "Apple Home 為唯一 App；已有的 HomePod mini 當家居中樞＋Aqara Hub M3 橋接 Zigbee；攝影機用 Aqara App；網路與攝影機見「攝影機與 Wi-Fi 配置」；不買 UPS。",
-      "body": "## 結論\n- **Apple Home 為唯一 App**：開關、燈、場景、感應器都進 Apple Home；家人用 Apple 帳號分享。\n- **中樞：HomePod mini（已有）＋Aqara Hub M3** — 不用另買；Zigbee 設備經 M3 以 HomeKit 橋接進 Apple Home。\n- **攝影機不進 Apple Home**：G350 用 Aqara App 才能 24 小時本機錄影；網路與攝影機見「攝影機與 Wi-Fi 配置」。\n- **不買 UPS**：新加坡一年平均停電不到 1 分鐘。\n\n## 購買清單\n| 類別 | 選 | 約價 |\n|---|---|---|\n| 中樞 | HomePod mini（已有）＋Aqara Hub M3 | S$289 |\n| 開關 | Patrick 規劃後再定 | — |\n| 大門場景按鈕 | Aqara Wireless Remote Switch H1 雙鍵 | S$45 |\n| 插座 | Tapo P110M | S$19.90 |\n| 燈條 | Aqara LED Strip T1 | S$69 |\n| 感應器 | Aqara Motion Sensor P1、門窗感應器 | S$39 起 |\n| 網路、攝影機 | 見「攝影機與 Wi-Fi 配置」 | 約 S$2,484 |\n\n- 買：Aqara、Tapo 在 Harvey Norman SG；Hub M3 在 Aqara 新加坡代理 PFE。",
+      "summary": "Apple Home 為唯一 App：HomePod mini 當中樞，Aqara Hub M3 橋接 Zigbee；攝影機用 Aqara App。",
+      "body": "- 中樞：HomePod mini（已有）＋Aqara Hub M3（S$289，[PFE](https://pfetech.com/aqara/product/aqara-hub-m3/)）\n- 大門場景按鈕：Aqara Wireless Remote Switch H1 (Double Rocker)，S$45\n- 插座：TP-Link Tapo P110M，S$19.90\n- 燈條：Aqara LED Strip T1，S$69／2 m\n- 感應器：Aqara Motion Sensor P1（S$39）、Aqara Door & Window Sensor\n- 開關：待定\n- Aqara、Tapo 在 Harvey Norman SG 買\n- 網路、攝影機：見「攝影機與 Wi-Fi」",
       "sources": [
-        {
-          "title": "Apple: Set up HomePod, HomePod mini or Apple TV as a home hub",
-          "url": "https://support.apple.com/en-asia/102557"
-        },
-        {
-          "title": "EveryMac: HomePod prices in Singapore",
-          "url": "https://everymac.com/devices/global-prices/all-msrp-apple-homepod-prices-in-singapore.html"
-        },
-        {
-          "title": "HomeKit News: Aqara Hub M3 review",
-          "url": "https://homekitnews.com/2024/05/27/aqara-hub-m3-review/"
-        },
-        {
-          "title": "Aqara: Smart Wall Switch H1 EU (with neutral)",
-          "url": "https://www.aqara.com/en/product/smart-wall-switch-h1-with-neutral/"
-        },
-        {
-          "title": "Harvey Norman SG: Aqara H1 neutral double rocker WS-EUK04",
-          "url": "https://www.harveynorman.com.sg/smart-tech-and-phones/smart-home/smart-ligthing-and-plugs/aqara-h1-neutral-double-rocker-smart-wall-switch-white-ws-euk04.html"
-        },
         {
           "title": "Harvey Norman SG: Tapo P110M",
           "url": "https://www.harveynorman.com.sg/computing/networking-en/switches-and-adapters/tp-link-tapo-p110m-mini-smart-wi-fi-energy-monitoring-plug-white.html"
@@ -21021,14 +20962,6 @@
           "url": "https://pfetech.com/aqara/product/aqara-hub-m3/"
         },
         {
-          "title": "EMA: SAIDI / SAIFI 2020–2024 (Annual Sustainability Report 2024/25)",
-          "url": "https://ema.gov.sg/resources/corporate-publications/annual-sustainability-report-2024-2025/building-resilient-energy-markets-and-systems"
-        },
-        {
-          "title": "Aqara: Wireless Remote Switch H1",
-          "url": "https://aqara.cn/eu/product/wireless-remote-switch-h1/"
-        },
-        {
           "title": "Harvey Norman SG: Aqara H1 wireless double rocker WRS-R02 (S$45)",
           "url": "https://www.harveynorman.com.sg/smart-tech-and-phones/smart-home/smart-ligthing-and-plugs/aqara-h1-wireless-double-rocker-remote-switch-white-wrs-r02.html"
         }
@@ -21037,28 +20970,16 @@
     "tv-xiaomi": {
       "title": "電視：Xiaomi TV S Pro Mini LED 75 2026",
       "updated": "2026-11-29",
-      "summary": "Xiaomi TV S Pro Mini LED 75 2026 壁掛（S$2,199，3 年到府保固）；壁掛架 Vogel's TVM 5605。",
-      "body": "## 結論\n- **電視：Xiaomi TV S Pro Mini LED 75 2026，壁掛**（S$2,199，[Xiaomi Official Store（FairPrice）](https://www.fairprice.com.sg/product/xiaomi-tv-s-pro-mini-led-75-2026-3)，3 年到府保固）— 4K 144Hz Mini LED，約一線品牌同級一半價；聲音交給 KEF。\n- **HDMI**：HDMI 1 → PS5 Pro（4K120）；HDMI 2 eARC → KEF；HDMI 3 → Switch 2（4K60）。\n- **壁掛架：Vogel's TVM 5605**（離牆 1.5，總深約 8.8）— Xiaomi 安裝服務不裝第三方架、不接壁紙牆，由 Patrick 裝；買電視不加 Xiaomi 壁掛服務。",
+      "summary": "Xiaomi TV S Pro Mini LED 75 2026 壁掛；壁掛架 Vogel's TVM 5605。",
+      "body": "- [Xiaomi Official Store（FairPrice）](https://www.fairprice.com.sg/product/xiaomi-tv-s-pro-mini-led-75-2026-3)：S$2,199，3 年到府保固；不加購 Xiaomi 壁掛服務\n- HDMI 1 → PS5 Pro；HDMI 2 eARC → KEF；HDMI 3 → Switch 2",
       "sources": [
         {
           "title": "Xiaomi TV S Pro Mini LED 75 2026 Specs (Xiaomi Singapore)",
           "url": "https://www.mi.com/sg/product/xiaomi-tv-s-pro-mini-led-75-2026/specs"
         },
         {
-          "title": "Xiaomi TV S Pro Mini LED 75 2026 FAQ (HDMI 1/2 4K144, HDMI 2 eARC, VESA 400×300)",
-          "url": "https://www.mi.com/global/support/faq/details/KA-611842/"
-        },
-        {
           "title": "Xiaomi TV S Pro Mini LED 75 2026 — FairPrice (Xiaomi Official Store, S$2,199, 3-year warranty)",
           "url": "https://www.fairprice.com.sg/product/xiaomi-tv-s-pro-mini-led-75-2026-3"
-        },
-        {
-          "title": "Xiaomi TV S Pro Mini LED 75\" 2026 (3 Years Local Warranty) — Lazada",
-          "url": "https://www.lazada.sg/products/pdp-i3647000367.html"
-        },
-        {
-          "title": "Xiaomi SG — TV Stand and Wall Mount Installation Service T&C",
-          "url": "https://www.mi.com/sg/support/terms/tv-installation-service/"
         },
         {
           "title": "Vogel's TVM 5605 flat wall mount (15 mm, 600×400, 100 kg)",
@@ -21067,10 +20988,10 @@
       ]
     },
     "console-gaming": {
-      "title": "電視櫃：三格 220、左格遊戲翻門、左側風扇",
+      "title": "電視櫃：三格 220",
       "updated": "2026-11-29",
-      "summary": "電視櫃三格 220 × 45 × 45；左格翻門藏 PS5 Pro、Switch 2 與網路設備，左側板 Noctua NF-A14 5V PWM 排風。",
-      "body": "## 結論\n- **三格 220 × 45 × 45**（面板 67.9 × 3），中格對電視中線；PS5 Pro 左右各留約 13 散熱。\n- **左格翻門：Knape & Vogt 8070PEZ-16** — 門收進櫃內，玩時推進去，不擋前方進風。\n- **抽屜：Blum LEGRABOX pure C 高＋BLUMOTION**（中格 NL 300、右格 NL 400），Blum AMBIA-LINE 分隔。\n- **散熱：Noctua NF-A14 5V PWM**（USB），裝左側板左上後角往外排；側板其餘為白橡格柵。\n- **走線**：電視電源與 HDMI 從牆內暗管進中格抽屜後方，櫃面不出線。",
+      "summary": "三格 220 × 45 × 45；左格翻門放 PS5 Pro、Switch 2 與網路設備。",
+      "body": "- 左格翻門：Knape & Vogt 8070PEZ-16\n- 抽屜：Blum LEGRABOX pure C 高＋BLUMOTION（中格 NL 300、右格 NL 400），Blum AMBIA-LINE 分隔\n- 左側板排風：Noctua NF-A14 5V PWM（USB）",
       "sources": [
         {
           "title": "Noctua NF-A14 5V PWM 規格",
@@ -21081,36 +21002,24 @@
           "url": "https://mail.knapeandvogt.com/sites/default/files/OL2082_KV8070-8071-8072_DoorSlides_SellSheet_0813_5.pdf"
         },
         {
-          "title": "Knape & Vogt 8070 安裝說明",
-          "url": "https://www.knapeandvogt.com/sites/default/files/310005_8070_8071_8072_Installation_Instructions_1_0_0.pdf"
-        },
-        {
           "title": "Blum 型錄：AMBIA-LINE for LEGRABOX（框、橫隔板）",
           "url": "https://publications.blum.com/2024/catalogue/en/545/"
         },
         {
           "title": "Blum LEGRABOX pure C 高抽屜規格（DR770C4002I）",
           "url": "https://www.blum.org.uk/pdf/DR770C4002I-cat.pdf"
-        },
-        {
-          "title": "Blum Singapore LEGRABOX",
-          "url": "https://www.blum.com/sg/en/products/boxsystems/legrabox/downloads-videos/"
         }
       ]
     },
     "helper-door": {
-      "title": "女傭房門：百葉折疊門",
+      "title": "女傭房門",
       "updated": "2026-11-29",
-      "summary": "建議鋁製百葉折疊門（白色烤漆、兩片對折、地面無軌道）：門洞 90，開門只伸出約 45，關門也通風、不怕潮；約 S$599。",
-      "body": "## 結論\n- **建議：鋁製百葉折疊門（aluminium louvre bi-fold door）**，白色粉體烤漆，兩片對折，上吊滑輪、地面不設軌道。\n  - 門洞 90：開門只伸出約 45（平開門要 90 迴轉）；關門也通風；鋁材不怕潮。\n  - 隱私不夠就做上半百葉、下半實心。\n- **不選**：PVC 折疊門（鬆垮、關門聲大）；木作百葉（潮濕變形）；穀倉門、暗袋門（沒牆面停門，或要拆牆）。\n\n## 比較\n| 方案 | 通風 | 開門空間 | 價格（S$） |\n|---|---|---|---|\n| **鋁百葉折門** | 最好 | 約 45 | 約 599 |\n| PVC 折疊門 | 差 | 幾乎不佔 | 約 299 |\n| 鋁 slide & swing 百葉 | 好 | 要擺動空間 | 610–690 |\n| 一般平開門 | 差 | 90 | 690–899 |\n\n## 在哪買\n- **Ho Ho Door**：194 Pandan Loop #07-07；Premium Louvre Bifold S$599。\n- **HDDoor**：601 MacPherson Road，Grantral Mall #01-13；鋁百葉 slide & swing S$610–690（含安裝）。",
+      "summary": "建議鋁製百葉折疊門：白色烤漆、兩片對折、地面無軌道，約 S$599。",
+      "body": "## 結論\n- **建議：鋁製百葉折疊門**，白色粉體烤漆，兩片對折，地面無軌道；開門只伸出約 45，關門也通風。\n- 不選：PVC 折疊門（鬆垮、關門聲大）；木作百葉（潮濕變形）。\n\n| 方案 | 通風 | 開門空間 | S$ |\n|---|---|---|---|\n| **鋁百葉折門** | 最好 | 約 45 | 約 599 |\n| PVC 折疊門 | 差 | 幾乎不佔 | 約 299 |\n| 鋁 slide & swing 百葉 | 好 | 要擺動空間 | 610–690 |\n| 平開門 | 差 | 90 | 690–899 |\n\n## 在哪買\n- [Ho Ho Door](https://www.hohodoorsingapore.com/swing-sliding-door-singapore)：194 Pandan Loop #07-07；Premium Louvre Bifold S$599\n- [HDDoor](https://www.hddoor.com.sg/product-category/slide-and-swing-door/)：Grantral Mall #01-13；slide & swing 百葉 S$610–690（含安裝）",
       "sources": [
         {
           "title": "Ho Ho Door：浴室門（slide & swing、bifold、百葉、PVC）價目",
           "url": "https://www.hohodoorsingapore.com/swing-sliding-door-singapore"
-        },
-        {
-          "title": "Ho Ho Door：2026 組屋浴室門選購指南（價格區間）",
-          "url": "https://www.hohodoorsingapore.com/single-post/best-toilet-door-for-hdb-bathrooms-in-singapore-2026-guide"
         },
         {
           "title": "HDDoor：Alulux 鋁製折疊浴室門",
@@ -21119,58 +21028,26 @@
         {
           "title": "HDDoor：Slide & swing 與百葉浴室門",
           "url": "https://www.hddoor.com.sg/product-category/slide-and-swing-door/"
-        },
-        {
-          "title": "Door Lab：Slide & swing 浴室門",
-          "url": "https://www.doorlab.com.sg/vyy-swing-slide-toilet-door"
-        },
-        {
-          "title": "Speedy Decor：新加坡浴室門多少錢",
-          "url": "https://www.speedydecor.com/how-much-is-a-toilet-door-in-singapore/"
         }
       ]
     },
     "guest-bedframe": {
       "title": "客房床架",
       "updated": "2026-11-29",
-      "summary": "建議淘寶定製實木排骨架床架：外框 152 × 192、排骨面高 27（床面約 48）、排骨寬 ≥ 7.5 間距 ≤ 7、有中樑中腳、梁下淨高 ≥ 11。新加坡現成 Queen 與 IKEA 都超過 154 × 194。",
-      "body": "## 結論\n- **建議：淘寶／天貓「定製尺寸」實木排骨架床架**（帶腳、無床尾板），照下列規格下單：\n  - 外框 152 × 192（含床頭 ≤ 194）；排骨面高 27 → 床面約 48。\n  - 排骨寬 ≥ 7.5、間距 ≤ 7；中樑＋中腳 ≥ 2 — Tempur 要求通風排骨底座。\n  - 邊梁、中樑下淨高 ≥ 11，掃地機器人進得去。\n- **備選**：新加坡木工照同規格訂做。\n- **不選**：新加坡現成 Queen（外框 162–167 × 200–205）、IKEA SG 150 × 200 床架 — 都放不進 154 × 194。\n\n## 比較\n| 選項 | 外框 | 判斷 |\n|---|---|---|\n| **淘寶定製排骨架** | 152 × 192 | 建議 |\n| 新加坡木工訂做 | 152 × 192 | 備選 |\n| IKEA LYNGÖR 150 × 200（S$439） | 150 × 200 | 太長、太高 |\n| Castlery Miyo Queen（S$899 起） | 176 × 213 | 太寬、太長 |",
+      "summary": "已定淘寶款式 8：軟包床頭＋三抽＋排骨架，1500 × 1900，高 32，抽屜在走道側；床墊 Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21。",
+      "body": "- [淘寶款式 8](https://e.tb.cn/h.jKQNUezkDxSx1pW?tk=qwGo677gDzk)",
       "sources": [
-        {
-          "title": "TEMPUR 新加坡保固條款（2021 年 9 月，通風底座要求）",
-          "url": "https://sg.tempur.com/on/demandware.static/-/Sites-tem_sg-Library/default/dw0f1d49b6/guarantee/SG-EN_TEMPUR_Guarantee_September_2021.pdf"
-        },
-        {
-          "title": "TEMPUR 英國：選擇床座（排骨間距 ≤ 9 cm）",
-          "url": "https://uk.tempur.com/choosing-the-right-bed-base.html"
-        },
-        {
-          "title": "Tempur-Pedic 美國：可用的床座（排骨寬 ≥ 3 吋、間距 ≤ 4 吋）",
-          "url": "https://help.tempurpedic.com/hc/en-us/articles/27172950284567-What-base-foundation-can-I-use-to-support-my-mattress"
-        },
         {
           "title": "Harvey Norman SG：Tempur Prima SmartCool Firm Queen 150 × 190 × 21",
           "url": "https://www.harveynorman.com.sg/bed-frames-and-mattresses/bedroom/mattresses-en/queen-en/tempur-prima-smartcool-firm-mattress-queen-size.html"
-        },
-        {
-          "title": "IKEA SG：LYNGÖR 排骨床座含腳 150 × 200",
-          "url": "https://www.ikea.com/sg/en/p/lyngoer-slatted-mattress-base-incl-leg-dark-grey-s99608240/"
-        },
-        {
-          "title": "Castlery SG：Miyo Build-Your-Own Bed",
-          "url": "https://www.castlery.com/sg/products/miyo-build-your-own-bed"
-        },
-        {
-          "title": "Megafurniture：新加坡 190 cm 床架怎麼選（Queen 152 × 190、外框多 10–15）",
-          "url": "https://megafurniture.sg/blogs/articles/190cm-bed-frame-how-to-choose-without-overspending"
         }
       ]
     },
     "lighting-design": {
-      "title": "全屋燈光設計",
+      "title": "全屋燈光",
       "updated": "2026-11-29",
-      "summary": "客餐廳嵌燈已安裝，可調光、可調色溫；臥室與書房原燈位明裝 IKEA NYMÅNE 4 燈軌道燈；客廳吊扇 2 葉不帶燈，陽台吊扇 44″ 帶燈。",
-      "body": "## 結論\n- **客餐廳嵌燈**：已安裝，可調光、可調色溫。\n- **主臥、小孩房、客房、書房**：不做假天花，原燈位明裝 **IKEA NYMÅNE 4 燈白色軌道燈**（73 cm，S$49.90，[IKEA SG](https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/)）×4；燈頭打牆、衣櫃、書桌，不朝床頭。\n  - 燈泡 GU10：臥室 **Philips MASTER LED ExpertColor GU10 5.5-50W 930 36D**（3000K、CRI 97）；書房 3500K Ra ≥ 90（淘寶）。\n- **智能燈條：Aqara LED Strip T1 ×2**：電視牆、主臥床頭。\n- **閱讀壁燈**：客房、女傭房 IKEA NYMÅNE 接線式＋SOLHETTA 2700K。\n- **吊扇**：客廳 56″ 2 葉不帶燈；客廳陽台 44″ 帶燈（IP44 以上，型號待選）。\n- **女傭房**：吸頂無葉風扇燈，見「女傭房吸頂風扇比較」。",
+      "summary": "客餐廳嵌燈已裝；臥室與書房 IKEA NYMÅNE 4 燈軌道燈；吊扇客廳 56″、陽台 44″。",
+      "body": "- 嵌燈：客餐廳已裝，可調光、可調色溫\n- 主臥、小孩房、客房、書房：原燈位 IKEA NYMÅNE 4 燈白色軌道燈 ×4（S$49.90，[IKEA SG](https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/)）\n  - 燈泡：臥室 Philips MASTER LED ExpertColor GU10 5.5-50W 930 36D；書房 GU10 3500K Ra ≥ 90（淘寶）\n- 燈條：Aqara LED Strip T1 ×2，電視牆、主臥床頭\n- 閱讀壁燈：客房、女傭房 IKEA NYMÅNE 接線式＋SOLHETTA 2700K\n- 吊扇：客廳 56″ 2 葉不帶燈；客廳陽台 44″ 帶燈、IP44 以上（型號待選）\n- 女傭房：吸頂無葉風扇燈，見「女傭房吸頂風扇」",
       "sources": [
         {
           "title": "Aqara LED Strip T1 規格（600 lm／2 m、2700–6500K、5 W/m）",
@@ -21191,33 +21068,25 @@
       ]
     },
     "study-door": {
-      "title": "書房門做法",
+      "title": "書房門",
       "updated": "2026-11-29",
-      "summary": "已定 A：向內平開門，鉸鏈在側牆那邊。",
-      "body": "## 結論\n- **A：向內平開門，鉸鏈在側牆那邊**；laminate 實心門、門底自動落下密封條。\n  - 按摩椅聲音與深夜燈光不漏到對面小孩房。\n  - 門旁 145 牆空出來放書房櫃；插座都不動。",
+      "summary": "向內平開門，鉸鏈在側牆那邊；laminate 實心門、門底自動落下密封條。",
+      "body": "",
       "sources": []
     },
     "cctv-wifi": {
-      "title": "攝影機與 Wi-Fi 配置",
+      "title": "攝影機與 Wi-Fi",
       "updated": "2026-11-29",
-      "summary": "網路：UCG Ultra＋TL-SG1005P＋U7 Lite ×3＋電視櫃 5 口交換器（約 S$801）；攝影機：Aqara Camera Hub G350 ×3（客餐廳、廚房、小孩房，約 S$1,683）。",
-      "body": "## 結論\n- **決策文件：[《SKG 網路與攝影機方案比較》](https://claude.ai/artifact/NSt4hhZJ8LPt6ygBvWEGh4)**。\n- **Wi-Fi：UniFi Cloud Gateway Ultra＋TP-Link TL-SG1005P＋U7 Lite ×3**，電視櫃另加 5 口交換器（接電視、PS5 Pro、Hub M3）— 手機 App 管、設好不用顧；每台 AP 的 2.4 GHz 可鎖頻道避開 Zigbee。\n  - AP 位置：走道口 190 櫃最上格、三房走道天花、主臥門上方天花。\n- **攝影機：Aqara Camera Hub G350 ×3** — 回家時鏡頭捲進機身、停止錄影；24 小時錄影像加聲音到 microSD；走 5 GHz Wi-Fi。\n  - 位置：客餐廳（陽台門旁天花角）、廚房（女傭房門那端，朝廚房門）、小孩房（靠窗天花角，背對窗）。\n  - 不裝：玄關、女傭房、浴室、客房、主臥、書房、走廊、陽台。\n- **helper 入職第一天**：書面告知 3 台攝影機位置與錄音，請她簽收（MOM 規定）。\n\n## 購買清單\n| 品項 | 數量 | 約價 |\n|---|---|---|\n| UniFi Cloud Gateway Ultra | 1 | S$219 |\n| TP-Link TL-SG1005P | 1 | S$70 |\n| UniFi U7 Lite | 3 | S$492 |\n| 5 口交換器（如 TL-SG105） | 1 | 約 S$20 |\n| Aqara Camera Hub G350 | 3 | S$897 |\n| 20W USB-C 英規變壓器（有 Safety Mark 即可） | 3 | 約 S$87 |\n| SanDisk High Endurance 512GB | 3 | S$698.70 |\n| **合計** | | **約 S$2,484** |\n\n- 買：UniFi 在 [UI Store SG](https://sg.store.ui.com/sg/en/products/ucg-ultra)；記憶卡在 Challenger。",
+      "summary": "網路：UCG Ultra＋TL-SG1005P＋U7 Lite ×3＋電視櫃 5 口交換器，約 S$801；攝影機：Aqara Camera Hub G350 ×3，約 S$1,683。",
+      "body": "- 攝影機另買：20W USB-C 英規變壓器 ×3、SanDisk High Endurance 512GB ×3\n- 攝影機錄到 microSD；有人在家時鏡頭收起\n- helper 入職第一天：書面告知攝影機位置與錄音，請她簽收\n- 買：UniFi 在 [UI Store SG](https://sg.store.ui.com/sg/en/products/ucg-ultra)；記憶卡在 Challenger",
       "sources": [
         {
-          "title": "決策文件：SKG 網路與攝影機方案比較（2026-11-25）",
+          "title": "SKG 網路與攝影機方案比較",
           "url": "https://claude.ai/artifact/NSt4hhZJ8LPt6ygBvWEGh4"
         },
         {
           "title": "MOM：國會書面答覆 · 女傭隱私（2026-05-06）",
           "url": "https://mom.gov.sg/newsroom/parliament-questions-and-replies/2026/0506-written-answer-to-pq-on-privacy-of-mdws"
-        },
-        {
-          "title": "AWARE：MOM 與 SPF 對拍攝女傭的回覆（2015）",
-          "url": "https://www.aware.org.sg/2015/11/filming-domestic-workers-mom-and-spf-reply/"
-        },
-        {
-          "title": "UniFi Cloud Gateway Ultra 規格",
-          "url": "https://techspecs.ui.com/unifi/cloud-gateways/ucg-ultra"
         },
         {
           "title": "UniFi 新加坡官網：UCG Ultra",
@@ -21226,10 +21095,6 @@
         {
           "title": "UniFi 新加坡官網：U7 Lite",
           "url": "https://sg.store.ui.com/sg/en/products/u7-lite"
-        },
-        {
-          "title": "TP-Link：TL-SG1005P 建議售價（SourceIT）",
-          "url": "https://sourceit.com.sg/products/tp-link-5-port-gigabit-desktop-poe-switch-tl-sg1005p"
         },
         {
           "title": "TP-Link：TL-SG1005P 規格",
@@ -21244,29 +21109,21 @@
           "url": "https://www.aqara.com/en/product/camera-hub-g350/"
         },
         {
-          "title": "Gizmodo：G350 評測",
-          "url": "https://gizmodo.com/aqara-camera-hub-g350-review-an-excellent-indoor-matter-camera-2000748785"
-        },
-        {
           "title": "Challenger：SanDisk High Endurance 512GB",
           "url": "https://online.challenger.sg/products/sandisk-high-endurance-microsdxc-512gb-uhs-i-card"
         }
       ]
     },
     "helper-fan": {
-      "title": "女傭房吸頂風扇比較",
+      "title": "女傭房吸頂風扇",
       "short": "吊扇調研",
       "updated": "2026-11-29",
-      "summary": "吸頂無葉風扇燈（全包覆、厚 ≤ 13 cm），裝原吸頂燈位；首選風生 風影標準款（50 × 50 × 13），次選雷士 NVC 2026 款（厚度 ≤ 13 才合格）。",
-      "body": "## 結論\n- **類型（已定）**：吸頂無葉風扇燈，全包覆、機身厚 ≤ 13，裝原吸頂燈位；風扇與燈用遙控。天花 240，站在床上舉手摸得到天花，露葉、隱形扇葉都不行。\n- **型號（待選）**：建議 1 — 唯一明確標示厚 13、邊長 50 的款式。\n\n| 產品 | 尺寸 | 規格 | 價格 |\n|---|---|---|---|\n| **1. 風生 風影 吸頂無葉風扇燈（標準款）** · [規格](https://b2b.alighting.com/exh/94PP3H8C4E/goodsinfo-452181.html) · [淘寶](https://s.taobao.com/search?q=%E9%A3%8E%E7%94%9F%20%E9%A3%8E%E5%BD%B1%20%E5%90%B8%E9%A1%B6%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF) | 50 × 50 × 13 | DC、6 段、擺風、< 40 dB、遙控定時 | 未標 |\n| 2. 雷士 NVC 無葉風扇燈 2026 款（卧室）· [規格](https://www.suning.com/itemcanshu/0070131346/12439030411.html) · [淘寶](https://s.taobao.com/search?q=%E9%9B%B7%E5%A3%AB%20%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF%20%E5%8D%A7%E5%AE%A4) | 圓形，厚度未標（≤ 13 才合格） | DC、自稱 27.4 dB、保固 3 年 | ¥859（約 S$155） |\n\n- 兩款都是淘寶貨：附燈、沒有新加坡 Safety Mark；集運加 9% GST。",
+      "summary": "吸頂無葉風扇燈（全包覆、厚 ≤ 13），裝原吸頂燈位；建議風生 風影 標準款 50 × 50 × 13。",
+      "body": "## 結論\n- **建議：風生 風影 吸頂無葉風扇燈（標準款）**：唯一標明厚 13、邊長 50。\n- 備選：雷士 NVC 無葉風扇燈 2026 款，厚度 ≤ 13 才行。\n\n| 產品 | 尺寸 | 規格 | 價格 |\n|---|---|---|---|\n| **風生 風影 標準款** · [規格](https://b2b.alighting.com/exh/94PP3H8C4E/goodsinfo-452181.html) · [淘寶](https://s.taobao.com/search?q=%E9%A3%8E%E7%94%9F%20%E9%A3%8E%E5%BD%B1%20%E5%90%B8%E9%A1%B6%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF) | 50 × 50 × 13 | DC、6 段、擺風、< 40 dB | 未標 |\n| 雷士 NVC 2026 款 · [規格](https://www.suning.com/itemcanshu/0070131346/12439030411.html) · [淘寶](https://s.taobao.com/search?q=%E9%9B%B7%E5%A3%AB%20%E6%97%A0%E5%8F%B6%E9%A3%8E%E6%89%87%E7%81%AF%20%E5%8D%A7%E5%AE%A4) | 厚度未標 | DC、27.4 dB、保固 3 年 | ¥859（約 S$155） |\n\n- 兩款都在淘寶買，沒有新加坡 Safety Mark。",
       "sources": [
         {
           "title": "CPS：列管商品清單",
           "url": "https://www.consumerproductsafety.gov.sg/suppliers/cpsr/list-of-controlled-goods/"
-        },
-        {
-          "title": "CPS：吊扇安全須知（PDF）",
-          "url": "https://www.consumerproductsafety.gov.sg/images/product-safety-tips/safety-tips-on-ceiling-fans.pdf"
         },
         {
           "title": "風生 風影 吸頂無葉風扇燈（標準款）規格頁",
@@ -21282,16 +21139,12 @@
       "title": "客廳陽台鞦韆",
       "short": "鞦韆調研",
       "updated": "2026-11-29",
-      "summary": "建議單人「兩點吊」實木鞦韆（帶靠背、扶手、可拆兒童護欄，座寬 45–55，承重 ≥ 150 kg），淘寶到手約 S$70–145；備選 Lillagunga Grand（S$284）。",
-      "body": "## 結論\n- **建議：淘寶單人兩點吊實木鞦韆**，帶靠背、扶手、可拆兒童護欄；座寬 45–55、承重 ≥ 150 kg、繩可放到 ≥ 230、戶外繩（[淘寶搜尋](https://s.taobao.com/search?q=%E5%AE%9E%E6%9C%A8%E7%A7%8B%E5%8D%83%20%E5%B8%A6%E9%9D%A0%E8%83%8C%E6%89%B6%E6%89%8B%20%E5%8F%AF%E6%8B%86%E6%8A%A4%E6%A0%8F%20%E6%88%90%E4%BA%BA%E5%84%BF%E7%AB%A5%E4%B8%A4%E7%94%A8)）。¥200–450，到手約 S$70–145。\n  - 兩吊環間距 48，正好配單人座兩條繩；裝上護欄言言也能坐，大人抱著一起坐約 110 kg 也在承重內。\n- **備選：Lillagunga Grand 橡木**（S$284，[Finnish Design Shop SG](https://www.finnishdesignshop.com/en-sg/product/lillagunga-grand-swing-oak-grey)）＋幼兒高背座；做工好，但只承重 90 kg、沒有靠背。\n- **最省：淘寶幼兒高背三合一鞦韆**（[淘寶搜尋](https://s.taobao.com/search?q=%E5%84%BF%E7%AB%A5%E9%AB%98%E8%83%8C%E7%A7%8B%E5%8D%83%20%E4%B8%89%E5%90%88%E4%B8%80%20%E5%AE%A4%E5%86%85)，¥60–150），先給言言用。\n- **不選**：雙人鞦韆、蛋椅、鳥巢、吊床椅 — 太寬或會轉，離玻璃門不到 50。\n- **五金**：每個吊環掛 316 不鏽鋼螺口快扣＋鞦韆轉環，各額定 ≥ 300 kg（[淘寶搜尋](https://s.taobao.com/search?q=316%E4%B8%8D%E9%94%88%E9%92%A2%20%E7%A7%8B%E5%8D%83%20%E8%BD%AC%E7%8E%AF%20%E6%89%BF%E9%87%8D)）。\n- **擺幅 ±15° 以內**：再大椅背會撞端牆。\n\n## 比較\n| 選項 | 承重 | 靠背／兒童 | 價格 |\n|---|---|---|---|\n| **淘寶實木兩用鞦韆** | 150–200 kg | 有／可拆護欄 | 約 S$70–145 |\n| Lillagunga Grand | 90 kg | 無／14 歲以上 | S$284 |\n| 淘寶幼兒高背三合一 | 約 120 kg | 高背／幼兒 | ¥60–150 |",
+      "summary": "建議淘寶單人兩點吊實木鞦韆（帶靠背、扶手、可拆兒童護欄），到手約 S$70–145；備選 Lillagunga Grand（S$284）。",
+      "body": "## 結論\n- **建議：淘寶單人兩點吊實木鞦韆**（[淘寶搜尋](https://s.taobao.com/search?q=%E5%AE%9E%E6%9C%A8%E7%A7%8B%E5%8D%83%20%E5%B8%A6%E9%9D%A0%E8%83%8C%E6%89%B6%E6%89%8B%20%E5%8F%AF%E6%8B%86%E6%8A%A4%E6%A0%8F%20%E6%88%90%E4%BA%BA%E5%84%BF%E7%AB%A5%E4%B8%A4%E7%94%A8)）：帶靠背、扶手、可拆兒童護欄；座寬 45–55、承重 ≥ 150 kg、繩長可到 230、戶外繩；¥200–450，到手約 S$70–145。\n- 備選：Lillagunga Grand 橡木（S$284，[Finnish Design Shop SG](https://www.finnishdesignshop.com/en-sg/product/lillagunga-grand-swing-oak-grey)）＋幼兒高背座；只承重 90 kg、沒有靠背。\n- 不選：雙人鞦韆、蛋椅、鳥巢、吊床椅：太寬或會轉。\n- 五金：每個吊環 316 不鏽鋼螺口快扣＋鞦韆轉環，各 ≥ 300 kg（[淘寶搜尋](https://s.taobao.com/search?q=316%E4%B8%8D%E9%94%88%E9%92%A2%20%E7%A7%8B%E5%8D%83%20%E8%BD%AC%E7%8E%AF%20%E6%89%BF%E9%87%8D)）。\n- 擺幅 ±15° 以內。\n\n| 選項 | 承重 | 靠背／兒童 | 價格 |\n|---|---|---|---|\n| **淘寶實木鞦韆** | 150–200 kg | 有／可拆護欄 | S$70–145 |\n| Lillagunga Grand | 90 kg | 無／14 歲以上 | S$284 |\n| [淘寶幼兒高背三合一](https://s.taobao.com/search?q=%E5%84%BF%E7%AB%A5%E9%AB%98%E8%83%8C%E7%A7%8B%E5%8D%83%20%E4%B8%89%E5%90%88%E4%B8%80%20%E5%AE%A4%E5%86%85) | 約 120 kg | 高背／幼兒 | ¥60–150 |",
       "sources": [
         {
           "title": "Finnish Design Shop SG：Lillagunga Grand 橡木（S$284、90 kg、51.6 × 21.1）",
           "url": "https://www.finnishdesignshop.com/en-sg/product/lillagunga-grand-swing-oak-grey"
-        },
-        {
-          "title": "Walmart：IFOYO 3-in-1 幼兒鞦韆（120 kg、繩 120–182）",
-          "url": "https://www.walmart.com/ip/IFOYO-3-in-1-Kids-Swing-Seat-Secure-Swing-Seat-High-Back-T-Bar-Detachable-Playground-Outdoor-Loaded-120kg-3-10-Years-Kids-Pink/5478846172"
         },
         {
           "title": "淘寶搜尋：实木秋千 带靠背扶手 可拆护栏",
@@ -21311,8 +21164,8 @@
       "title": "陽台隱形鐵窗",
       "short": "隱形鐵窗調研",
       "updated": "2026-11-29",
-      "summary": "建議 Endo Grilles All Weather Cables：316 鋼芯 2.5 mm、直向、5 cm 間距、地到天花全高，兩個陽台估 S$2,350–3,020；同時向 Diamond Grille Systems、Legate 報價。",
-      "body": "## 結論\n- **建議：Endo Grilles「All Weather Cables」**（[Endo](https://endogrilles.com/all-weather-cables)）— 鋼索終身保固生鏽與鬆弛（隱形鐵窗最常壞的兩項），S$9.50 psf 起，Google 4.8。\n- **規格**：316 不鏽鋼芯 2.5 mm、直向、5 cm 中心距、地到天花全高，裝在原有欄杆內側；兩個陽台都做，不做可開扇。直向沒有可踩的腳點。\n- **報價要附**：每條鋼索破斷力的 SETSCO／TÜV 報告；是否含 GST；是否代送 MCST 申請。\n\n## 三家比較\n| 廠商 | 線材／保固 | 口碑 | 兩陽台估價（S$） |\n|---|---|---|---|\n| **Endo All Weather** | 316 包膜 2.5 mm；鏽與鬆弛終身保 | Google 4.8（410） | 2,350–3,020 |\n| Diamond Grille Systems | 單芯硬線，破斷 ≥ 1,000 kg；防鏽 15 年 | Google 5.0（146） | 約 4,450–7,000 |\n| Legate | 多線種；SETSCO > 200 kg | Google 4.9（7,879） | 約 1,715–4,115 |\n\n- 面積：客廳陽台 166–189 sq ft、主臥陽台 81–129 sq ft，以廠商現場量為準。",
+      "summary": "建議 Endo Grilles All Weather Cables：316 鋼芯 2.5 mm、直向、5 cm 間距、地到天花，兩個陽台估 S$2,350–3,020；同時向 Diamond Grille Systems、Legate 報價。",
+      "body": "## 結論\n- **建議：Endo Grilles All Weather Cables**（[Endo](https://endogrilles.com/all-weather-cables)）：鋼索生鏽與鬆弛終身保固，S$9.50 psf 起。\n- 規格：316 不鏽鋼芯 2.5 mm、直向、5 cm 中心距、地到天花，裝在原有欄杆內側；兩個陽台都做，不做可開扇。\n- 報價要附：鋼索破斷力 SETSCO／TÜV 報告；是否含 GST；是否代送 MCST 申請。\n\n| 廠商 | 線材／保固 | Google | 兩陽台（S$） |\n|---|---|---|---|\n| **Endo All Weather** | 316 包膜 2.5 mm；鏽與鬆弛終身保 | 4.8（410） | 2,350–3,020 |\n| [Diamond Grille Systems](https://www.dgs.com.sg/) | 單芯硬線 ≥ 1,000 kg；防鏽 15 年 | 5.0（146） | 約 4,450–7,000 |\n| [Legate](https://legate.com.sg/products/invisible-grilles/) | 多線種；SETSCO > 200 kg | 4.9（7,879） | 約 1,715–4,115 |",
       "sources": [
         {
           "title": "Endo Grilles：2026 價目（各線種 psf、保固、公寓陽台起價）",
@@ -21327,10 +21180,6 @@
           "url": "https://www.dgs.com.sg/"
         },
         {
-          "title": "Diamond Grille Systems：產品（固定式單跨 ≤ 3 m、可開式）",
-          "url": "https://www.dgs.com.sg/products"
-        },
-        {
           "title": "Legate：隱形鐵窗（線種、間距與年齡建議、軌道）",
           "url": "https://legate.com.sg/products/invisible-grilles/"
         },
@@ -21339,40 +21188,20 @@
           "url": "https://morebetter.sg/blog/invisible-grille-singapore"
         },
         {
-          "title": "HardwareZone：invisible grilles / diamond grilles 討論串（Endo、Legate、Invisys）",
-          "url": "https://forums.hardwarezone.com.sg/threads/invisible-grilles-diamond-grilles.6597971/"
-        },
-        {
-          "title": "Home & Decor：19 Shelford 案（BCA：不能阻止防兒童受傷設施，2016）",
-          "url": "https://www.homeanddecor.com.sg/design/news/unbelievable-this-condo-management-chose-aesthetics-over-child-safety/"
-        },
-        {
-          "title": "Lee & Lee：19 Shelford 案（STB 命令 MCST 准裝隱形鐵窗）",
-          "url": "https://www.leenlee.com.sg/wp-content/uploads/2017/04/19-Shelford-Case-Update.pdf"
-        },
-        {
           "title": "FixFirst：公寓隱形鐵窗 MCST 申請指南（文件、押金、時程）",
           "url": "https://fixfirst.sg/service-blog/invisible-grille-condo-mcst-approval-guide/"
-        },
-        {
-          "title": "BCA BPM 年度分享會 2022（S/N 15：屋主加裝的隱形鐵窗不算安全護欄）",
-          "url": "https://www1.bca.gov.sg/docs/default-source/docs-corp-news-and-publications/circulars/bca_bpm_annual_sharing_session_2022---finalfe39b8755ae7413fabb6d9f1511be945.pdf"
         }
       ]
     },
     "hob": {
       "title": "電磁爐：LG CI5Z2420BN",
       "updated": "2026-11-29",
-      "summary": "已買 LG CI5Z2420BN：59 × 52 × 5.6，開孔 56 × 48；3 口（左前 15、左後 21、右中 28 cm 雙圈），7.4 kW、32A。",
-      "body": "## 結論\n- **已買：LG CI5Z2420BN**（Mega Discount Store S$1,229，LG 2 年保固）— 60 cm、3 口、7.4 kW，3 條滑條各管一口。\n- 機身 59 × 52 × 5.6；開孔 56 × 48；32A 專用迴路。\n- 置中於爐下櫃 80。",
+      "summary": "已買 LG CI5Z2420BN：59 × 52 × 5.6，3 口，7.4 kW、32A。",
+      "body": "- [Mega Discount Store](https://megadiscountstore.com.sg/products/ci5z2420bn-60cm-3-zone-induction-hob)：S$1,229，LG 2 年保固",
       "sources": [
         {
           "title": "LG Singapore — CI5Z2420BN 60cm Induction Hob with 3 Single Zones",
           "url": "https://www.lg.com/sg/cooking-appliances/induction-hobs/ci5z2420bn/"
-        },
-        {
-          "title": "LG CI5Z2420BN user/installation manual (notice-facile)",
-          "url": "https://www.notice-facile.com/en/manual/1498830/lg+ci5z2420bn"
         },
         {
           "title": "Mega Discount Store — LG CI5Z2420BN",
@@ -21383,8 +21212,8 @@
     "kef-audio": {
       "title": "電視牆喇叭與重低音配置",
       "updated": "2026-11-29",
-      "summary": "KEF LS50 Wireless II ×2 上 KEF S2 Floor Stand，放電視櫃兩端外側；重低音 KEF KC62 放右腳架外側。",
-      "body": "## 結論\n- **喇叭：KEF LS50 Wireless II ×2＋KEF S2 Floor Stand**（Mineral White），放電視櫃 220 兩端外側，主喇叭在右；放腳架讓高音到耳朵高度，不放櫃上。\n- **重低音：KEF KC62**（Mineral White），放右腳架外側 — 補 LS50 Wireless II 45 Hz 以下，看電影必要。\n- 選型理由見「音響方案比較」。",
+      "summary": "KEF LS50 Wireless II ×2 上 KEF S2 Floor Stand，放電視櫃兩端外側，主喇叭在右；重低音 KEF KC62 放右腳架外側；全部 Mineral White。",
+      "body": "",
       "sources": [
         {
           "title": "KEF LS50 Wireless II — specifications (KEF US)",
@@ -21401,54 +21230,14 @@
       ]
     },
     "audio-compare": {
-      "title": "電視音響方案比較：KEF LS50 Wireless II + KC62 vs Soundbar／HomePod",
+      "title": "電視音響：KEF LS50 Wireless II＋KC62",
       "updated": "2026-11-29",
-      "summary": "選 KEF LS50 Wireless II＋KC62，不選 soundbar／HomePod：音樂與對白質感最好、左右分得開；代價是只有雙聲道、沒有 Atmos。",
-      "body": "## 結論\n- **選：KEF LS50 Wireless II＋KC62**\n  - 音質：What Hi-Fi 5／5；兩支喇叭中心距 252.6，立體聲比任何 soundbar 寬。\n  - KC62 一起買：LS50 Wireless II 只到約 45 Hz，電影低頻靠 KC62 補到 11 Hz。\n  - 代價：只收 PCM 2.0，沒有中置、環繞、Atmos。\n- **不選**：KEF XIO（寬 121、音樂細節較弱）；Samsung HW-S801D（包圍感好，音樂質感差）；Sennheiser AMBEO Soundbar Plus（人聲含糊、清倉機種）；HomePod（要經 Apple TV、不能加超低音）。",
+      "summary": "選 KEF LS50 Wireless II＋KC62，不選 soundbar／HomePod；只有雙聲道、沒有 Atmos。",
+      "body": "",
       "sources": [
         {
           "title": "KEF LS50 Wireless II — specifications (KEF Canada): 45 Hz–28 kHz ±3 dB, 40 Hz −6 dB, 108 dB",
           "url": "https://ca.kef.com/products/ls50-wireless-2"
-        },
-        {
-          "title": "Erin's Audio Corner — KEF LS50 Wireless II review (output, bass below 50 Hz)",
-          "url": "https://erinsaudiocorner.com/loudspeakers/kef_wireless_ii/"
-        },
-        {
-          "title": "Sound & Vision — KEF LS50 Wireless II review (bass to ~45 Hz, pair with KC62)",
-          "url": "https://www.soundandvision.com/content/kef-ls50-wireless-ii-powered-speakers-review"
-        },
-        {
-          "title": "What Hi-Fi — KEF LS50 Wireless II review (sound 5/5)",
-          "url": "https://www.whathifi.com/reviews/kef-ls50-wireless-ii"
-        },
-        {
-          "title": "KEF Sound Lab — LS50 Wireless II listen, watch & play (TV: PCM 2.0 only, 192 kHz/24 bit, CEC volume)",
-          "url": "https://soundlab.kef.com/connect/wireless-speakers/ls50-wireless-2/listen-watch-play/"
-        },
-        {
-          "title": "KEF — Tips for integrating a subwoofer with LS Wireless (KC62 preset HPF 70 / LPF 45, bass extension)",
-          "url": "https://us.kef.com/blogs/news/tips-for-integrating-a-subwoofer-with-your-ls-wireless-products"
-        },
-        {
-          "title": "Sound & Vision — KEF KC62 subwoofer review",
-          "url": "https://soundandvision.com/node/120905"
-        },
-        {
-          "title": "Expert Reviews — Samsung HW-S800D review (S801D white twin)",
-          "url": "https://www.expertreviews.co.uk/soundbars/samsung-hw-s800d-review"
-        },
-        {
-          "title": "Sound & Vision — Apple HomePod (2nd gen) review",
-          "url": "https://www.soundandvision.com/content/apple-homepod-generation-2-review"
-        },
-        {
-          "title": "What Hi-Fi — KEF XIO review (sound 5/5, no HDMI passthrough, KW2)",
-          "url": "https://www.whathifi.com/tv-home-cinema/soundbars/kef-xio"
-        },
-        {
-          "title": "What Hi-Fi — Sennheiser AMBEO Soundbar Plus review",
-          "url": "https://www.whathifi.com/reviews/sennheiser-ambeo-soundbar-plus"
         }
       ]
     }
