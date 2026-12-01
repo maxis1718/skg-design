@@ -20627,7 +20627,7 @@
     {
       "id": "todo-smart-unifi-setup",
       "room": "smart",
-      "text": "UniFi 設定：家／IoT／訪客三個 Wi-Fi，AP 2.4 GHz 避開 M3 Zigbee 頻道",
+      "text": "UniFi 設定：家／IoT／訪客三個 Wi-Fi",
       "status": "open",
       "kind": "furn",
       "research": "cctv-wifi",
@@ -20740,7 +20740,7 @@
     {
       "id": "todo-living-console-finish",
       "room": "living",
-      "text": "選電視櫃面板、頂板木紋色號（左側白橡格柵照此染色）",
+      "text": "選電視櫃木紋色號",
       "status": "open",
       "priority": 1,
       "kind": "reno",
@@ -20876,7 +20876,7 @@
     {
       "id": "todo-floor-colours-1129",
       "room": "floor",
-      "text": "確認櫥櫃內部與油漆顏色，傳給 Patrick",
+      "text": "確認櫥櫃內部與油漆顏色",
       "status": "done",
       "kind": "reno",
       "priority": 1,
@@ -20885,7 +20885,7 @@
     {
       "id": "todo-floor-carpentry-meeting",
       "room": "floor",
-      "text": "12/1（二）19:30 跟 Patrick 討論木工",
+      "text": "12/1（二）19:30 討論木工",
       "status": "open",
       "kind": "reno",
       "priority": 0,

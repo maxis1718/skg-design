@@ -792,7 +792,6 @@
   "沒有電點": "No points",
   "全屋油漆 Nippon Paint Wall Arte NP N 1865 P": "Whole-unit paint: Nippon Paint Wall Arte NP N 1865 P",
   "定小孩房床位與尺寸": "Kid's bed position & size",
-  "選電視櫃面板、頂板木紋色號（左側白橡格柵照此染色）": "Woodgrain code for console fronts & top (left white-oak slats stained to match)",
   "提供主臥壁布型號（同現居款）": "Master wall-fabric model (same as current home)",
   "全站精煉：刪掉重複、歷史、看圖就懂與已列在別處的資訊；淨距、施工交代、待確認只留真正影響施工或決定的項目。": "Site-wide trim: removed repeats, history, self-evident captions and info already stated elsewhere; clearances, contractor notes and open checks keep only what affects building or deciding.",
   "220 × 45 × 45 · 三格等寬": "220 × 45 × 45 · 3 equal bays",
@@ -1148,7 +1147,6 @@
   "小孩房試放 Natty 床（167 × 90）：左上角靠窗、橫放、離窗 15": "Kid room trial: Natty bed (167 × 90) in the top-left corner, along the window, 15 off it",
   "重點清單：電磁爐與水槽定案、熱水器開關用 Aqara H1 20A；水槽改不鏽鋼（品牌待定）；面板標題改「重點」": "Key points: hob and sink confirmed, water-heater switches Aqara H1 20A; sink now stainless steel (brand TBC); panel title now \"Key points\"",
   "重點": "Key points",
-  "12/1（二）19:30 跟 Patrick 討論木工": "Tue 1 Dec, 7:30 pm: carpentry discussion with Patrick",
   "隱形鐵窗調研": "Invisible grille research",
   "Endo Grilles：2026 價目（各線種 psf、保固、公寓陽台起價）": "Endo Grilles: 2026 prices (psf, warranty per cable, condo balcony minimum)",
   "Endo Grilles：All Weather Cables（316 芯、2.0／2.5 mm、終身防鏽防鬆）": "Endo Grilles: All Weather Cables (316 core, 2.0/2.5 mm, lifetime rust and loosening)",
@@ -1409,7 +1407,6 @@
   "167 × 90 × 68.5，床墊 160 × 79\n長邊沿窗、離窗 15；可拆側護欄": "167 × 90 × 68.5, mattress 160 × 79\nLong side along the window, 15 off it; removable side guard",
   "IKEA NYMÅNE＋SOLHETTA GU10 2700K\n床頭牆靠窗側離地 100，照向枕頭": "IKEA NYMÅNE + SOLHETTA GU10 2700K\nOn the bed-head wall, window side, 100 high, aimed at the pillow",
   "床架床頭板高 ≤ 90": "Bed frame headboard ≤ 90 high",
-  "UniFi 設定：家／IoT／訪客三個 Wi-Fi，AP 2.4 GHz 避開 M3 Zigbee 頻道": "UniFi set-up: Home / IoT / Guest Wi-Fi, AP 2.4 GHz channel clear of the M3 Zigbee channel",
   "買 Aqara Camera Hub G350 ×3＋20W USB-C 英規變壓器 ×3＋SanDisk High Endurance 512GB ×3（約 S$1,683）": "Buy Aqara Camera Hub G350 ×3 + 20W USB-C UK adapters ×3 + SanDisk High Endurance 512GB ×3 (≈ S$1,683)",
   "定電視櫃：三格 220": "Decide TV console: three bays, 220",
   "選鞦韆：淘寶實木單人兩點鞦韆（帶靠背、可拆護欄）": "Choose swing: Taobao solid-wood single two-point swing (back + removable guard)",
@@ -1420,7 +1417,6 @@
   "確認全屋插座、開關、CCTV、網路孔位置": "Confirm sockets, switches, CCTV and data points for the whole home",
   "餐廳 4 顆嵌燈往牆移 10": "Move the 4 dining recessed lights 10 towards the wall",
   "買 Aqara H1 20A ×2（熱水器開關，每個 S$67）": "Buy Aqara H1 20A ×2 (water-heater switches, S$67 each)",
-  "確認櫥櫃內部與油漆顏色，傳給 Patrick": "Confirm cabinet interior and paint colours, send to Patrick",
   "定女傭房門款式": "Decide the helper's room door type",
   "飲水機（Wells The One 或 Happie Miracle，櫃下型）": "Water dispenser (Wells The One or Happie Miracle, under-counter)",
   "飲水機": "Water dispenser",
@@ -1535,6 +1531,10 @@
   "📌 衣櫃 laminate：EDL Itaca Kin ELS 8120D": "📌 Wardrobe laminate: EDL Itaca Kin ELS 8120D",
   "📌 水槽：Franke Box BXX 210-54（不鏽鋼下嵌）": "📌 Sink: Franke Box BXX 210-54 (stainless undermount)",
   "📌 熱水器開關：Aqara H1 20A × 2": "📌 Water heater switches: Aqara H1 20A × 2",
-  "買客房床架：淘寶款式 8（軟包床頭＋三抽＋排骨架，1500 × 1900，高 32），抽屜在走道側": "Buy guest bed frame: Taobao style 8 (upholstered headboard + 3 drawers + slats, 1500 × 1900, 32 high), drawers on the walkway side"
+  "買客房床架：淘寶款式 8（軟包床頭＋三抽＋排骨架，1500 × 1900，高 32），抽屜在走道側": "Buy guest bed frame: Taobao style 8 (upholstered headboard + 3 drawers + slats, 1500 × 1900, 32 high), drawers on the walkway side",
+  "確認櫥櫃內部與油漆顏色": "Confirm cabinet interior and paint colours",
+  "12/1（二）19:30 討論木工": "1 Dec (Tue) 19:30 carpentry discussion",
+  "UniFi 設定：家／IoT／訪客三個 Wi-Fi": "UniFi setup: home / IoT / guest Wi-Fi",
+  "選電視櫃木紋色號": "Choose TV console wood-grain colour"
  }
 }
