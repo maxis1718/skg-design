@@ -20603,7 +20603,7 @@
       ]
     },
     {
-      "text": "📌 熱水器開關：Aqara H1 20A × 2（屋主提供）",
+      "text": "📌 熱水器開關：Aqara H1 20A × 2",
       "go": []
     }
   ],
@@ -20695,7 +20695,7 @@
     {
       "id": "todo-guest-furniture",
       "room": "guest",
-      "text": "買客房床架：淘寶款式 8（軟包床頭＋三抽＋排骨架，1500 × 1900，高 32），抽屜在走道側（交給 Andrea）",
+      "text": "買客房床架：淘寶款式 8（軟包床頭＋三抽＋排骨架，1500 × 1900，高 32），抽屜在走道側",
       "research": "guest-bedframe",
       "status": "open",
       "kind": "furn",

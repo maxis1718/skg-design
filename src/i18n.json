@@ -1207,7 +1207,6 @@
   "水槽自取後帶到新家": "Collect the sink and bring it to the new home",
   "背離牆 6": "6 from the wall",
   "靠浴室扇內貼全身鏡": "Full-length mirror inside the bathroom-side door",
-  "📌 熱水器開關：Aqara H1 20A × 2（屋主提供）": "📌 Water heater switches: Aqara H1 20A × 2 (owner-supplied)",
   "📌 電磁爐：LG CI5Z2420BN（開孔 56 × 48、32A）": "📌 Induction hob: LG CI5Z2420BN (cut-out 56 × 48, 32A)",
   "重點與全站減法：刪掉已過的日期、施工細節與待確認問題（交給 Patrick），只留屋主要決定、Patrick 會問的事；電磁爐、水槽可點進型錄": "Key points and site-wide trim: removed past dates, construction details and open questions (Patrick's), keeping only owner decisions and what Patrick may ask; hob and sink link to their catalogues",
   "原有燈位明裝 IKEA NYMÅNE 4 燈軌道燈 3000K，燈頭不朝床頭": "IKEA NYMÅNE 4-spot track on the existing ceiling point, 3000K, heads away from the bed head",
@@ -1498,7 +1497,6 @@
   "210 × 97 · NITORI N-Believa 3 電動；用電池包，不拉線": "210 × 97 · NITORI N-Believa 3 power sofa; battery pack, no cable",
   "廚房無把手平板門（縫 0.3）；飲水機主機櫃 59.5；鏡櫃深 19，衛浴 2 整面": "Handleless flat kitchen doors (0.3 gaps); water dispenser cabinet 59.5; mirror cabinets 19 deep, full wall in bath 2",
   "飲水機主機櫃": "Purifier cab.",
-  "買客房床架：淘寶款式 8（軟包床頭＋三抽＋排骨架，1500 × 1900，高 32），抽屜在走道側（交給 Andrea）": "Buy guest bed frame: Taobao style 8 (upholstered headboard + 3 drawers + slats, 1500 × 1900, 32 high), drawers on the walkway side (Andrea to order)",
   "全站複查修正：智能家居頁只放自己的待辦；電點清單只在開 ⚡／📶 時出現；書房門只留平開；立面刪掉收邊、側板、層板孔等木作細節；新增曬衣架、女傭房風扇燈待辦；客房床畫上款式 8 抽屜": "Site review fixes: smart-home tab shows its own to-dos only; power list only with ⚡/📶 on; study door A only; elevations stripped of trims, side panels, shelf holes; new to-dos for drying rack and helper fan-light; guest bed style 8 drawers drawn",
   "淘寶款式 8：軟包床頭 90＋三抽＋排骨架，高 32\n抽屜前後兩箱相連，從走道側單邊拉出\n床墊 Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21": "Taobao style 8: upholstered headboard 90 + 3 drawers + slats, 32 high\nEach drawer is two linked boxes, pulled from the walkway side only\nMattress Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21",
   "154 × 194 淘寶款式 8 · Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21": "154 × 194 Taobao style 8 · Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21",
@@ -1535,6 +1533,8 @@
   "📌 廚房櫃內 laminate：MIDORI 1600 Light Grey": "📌 Kitchen cabinet interior laminate: MIDORI 1600 Light Grey",
   "📌 鏡櫃內 laminate：MIDORI 8118 Roman Woven": "📌 Mirror cabinet interior laminate: MIDORI 8118 Roman Woven",
   "📌 衣櫃 laminate：EDL Itaca Kin ELS 8120D": "📌 Wardrobe laminate: EDL Itaca Kin ELS 8120D",
-  "📌 水槽：Franke Box BXX 210-54（不鏽鋼下嵌）": "📌 Sink: Franke Box BXX 210-54 (stainless undermount)"
+  "📌 水槽：Franke Box BXX 210-54（不鏽鋼下嵌）": "📌 Sink: Franke Box BXX 210-54 (stainless undermount)",
+  "📌 熱水器開關：Aqara H1 20A × 2": "📌 Water heater switches: Aqara H1 20A × 2",
+  "買客房床架：淘寶款式 8（軟包床頭＋三抽＋排骨架，1500 × 1900，高 32），抽屜在走道側": "Buy guest bed frame: Taobao style 8 (upholstered headboard + 3 drawers + slats, 1500 × 1900, 32 high), drawers on the walkway side"
  }
 }
