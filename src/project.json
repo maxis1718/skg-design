@@ -20844,15 +20844,6 @@
       "pin": true
     },
     {
-      "id": "todo-floor-carpentry-meeting",
-      "room": "floor",
-      "text": "12/1（二）19:30 討論木工",
-      "status": "open",
-      "kind": "reno",
-      "priority": 0,
-      "pin": true
-    },
-    {
       "id": "todo-smart-aqara-showroom",
       "room": "smart",
       "text": "去看 Aqara 開關實品",
