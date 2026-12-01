@@ -5217,7 +5217,7 @@
           "items": [
             {
               "label": "床",
-              "value": "220 × 200 · 離陽台牆 30",
+              "value": "220 × 200 × 55（含床墊）· 離陽台牆 30",
               "object": "master-bed"
             },
             {
@@ -19460,7 +19460,7 @@
         "x": 187.3,
         "y": 192.298,
         "place": "主臥床頭牆 · 靠陽台側床外",
-        "mount": 70,
+        "mount": 45,
         "name": "插座 · 床頭靠陽台",
         "notes": "・床頭充電",
         "use": "床頭充電",
@@ -19476,7 +19476,7 @@
         "x": 187.3,
         "y": 258.6,
         "place": "主臥床頭牆 · 靠衣櫃側床外",
-        "mount": 100,
+        "mount": 45,
         "name": "插座 · 床頭靠衣櫃",
         "notes": "・床頭充電、床頭燈條",
         "use": "床頭充電、床頭燈條",
@@ -20799,11 +20799,10 @@
     {
       "id": "todo-master-mattress-height",
       "room": "master",
-      "text": "量床＋床墊高度，確認插座位置",
-      "status": "open",
+      "text": "床＋床墊高 55；床頭兩側插座中心離地 45",
+      "status": "done",
       "kind": "furn",
-      "priority": 1,
-      "pin": true
+      "priority": 1
     },
     {
       "id": "todo-kid-socket-window",

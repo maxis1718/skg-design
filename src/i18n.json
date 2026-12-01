@@ -986,7 +986,6 @@
   "風生 風影 吸頂無葉風扇燈（標準款）規格頁": "風生 風影 bladeless ceiling fan light (standard) spec page",
   "蘇寧：雷士 NVC 無葉風扇燈規格": "Suning: NVC bladeless fan light specs",
   "helper 房加「吊扇調研」按鈕：16 款比較、淨空計算與建議；新增待辦「定 helper 房風扇」": "Helper room gets a \"Ceiling fan research\" button: 16-product comparison, clearance analysis and recommendation; new todo to decide the helper-room fan",
-  "220 × 200 · 離陽台牆 30": "220 × 200 · 30 off the balcony wall",
   "陽台側（含窗簾 15）": "Balcony side (incl. curtain 15)",
   "衣櫃側": "Wardrobe side",
   "床尾角到右衣櫃角": "Bed-foot corner to R wardrobe",
@@ -1465,8 +1464,9 @@
   "・附 USB-C": "・With USB-C",
   "SKG 網路與攝影機方案比較": "SKG network & camera decision",
   "書房 · 進門右邊 145 牆低位": "Study · low on the 145 wall right of the door",
-  "量床＋床墊高度，確認插座位置": "Measure bed + mattress height to confirm socket position",
   "衣櫃到頂＋感應燈": "Full-height wardrobes + sensor lights",
-  "清淨機 Dyson TP09": "Purifier Dyson TP09"
+  "清淨機 Dyson TP09": "Purifier Dyson TP09",
+  "床＋床墊高 55；床頭兩側插座中心離地 45": "Bed + mattress 55 high; bedside sockets centred 45 AFF",
+  "220 × 200 × 55（含床墊）· 離陽台牆 30": "220 × 200 × 55 (incl. mattress) · 30 off the balcony wall"
  }
 }
