@@ -20803,7 +20803,7 @@
     {
       "id": "todo-master-mattress-height",
       "room": "master",
-      "text": "量床墊高度",
+      "text": "量床＋床墊高度，確認插座位置",
       "status": "open",
       "kind": "furn",
       "priority": 1,

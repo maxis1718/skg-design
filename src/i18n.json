@@ -1094,7 +1094,6 @@
   "書房 · 進門左側、靠窗": "Study · left from the door, by the window",
   "11/25 現場紀錄：skylight 三盞連成一排從大門到廚房隔間前 30；弱電箱已有 4 插座、隔板、風扇、ONT 與 D1–D13 配線架；各房現有插座標記並列出差異；新增小孩房窗簾下雙孔、餐廳嵌燈與吊扇位置的評估待辦": "Site walk 25 Nov: 3 skylights in one run from the main door to 30 short of the kitchen partition; DB box already has 4 sockets, partition, fan, ONT and a D1–D13 patch panel; existing sockets marked per room with discrepancies listed; new todos for a kid-room double under the curtain and for dining downlight / fan positions",
   "插座只列最終配置：拿掉「現有」狀態與現場註記；書房桌下、桌面、按摩椅與小孩房備用插座刪除（現場沒有）；Cat6 三條已拉好，從重點清單拿掉": "Sockets show only the final layout: \"existing\" status and site notes removed; study desk/desk-top/massage-chair and kid-room spare sockets deleted (not on site); 3 Cat6 runs done, removed from key points",
-  "量床墊高度": "Measure mattress height",
   "待辦更新：書房櫃、電視櫃尺寸、燈具樣品、電視實機、客房床架完成；190 櫃最上格、鞋櫃 Blum、曬衣架、陽台吊扇、Apple TV 刪除；量床墊高度、invisible grille 改重要；攝影機變壓器不限 Apple": "Todo update: study cabinet, TV console size, lighting samples, TV showroom visit, guest bed frame done; 190-cabinet top bay, shoe-cabinet Blum, drying rack, balcony fan, Apple TV removed; mattress height and invisible grilles marked important; camera adapters need not be Apple",
   "客廳陽台鞦韆": "Living-balcony swing",
   "鞦韆調研": "Swing research",
@@ -1470,6 +1469,7 @@
   "・清淨機": "・Purifier",
   "・附 USB-C": "・With USB-C",
   "SKG 網路與攝影機方案比較": "SKG network & camera decision",
-  "書房 · 進門右邊 145 牆低位": "Study · low on the 145 wall right of the door"
+  "書房 · 進門右邊 145 牆低位": "Study · low on the 145 wall right of the door",
+  "量床＋床墊高度，確認插座位置": "Measure bed + mattress height to confirm socket position"
  }
 }
