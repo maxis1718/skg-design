@@ -769,7 +769,6 @@
   "兒童椅 Stokke Tripp Trapp 46 × 49 × 79": "Child chair Stokke Tripp Trapp 46 × 49 × 79",
   "中心距電視那端牆 120，在陽台深度中線": "CL 120 from TV-end wall, on balcony depth centreline",
   "KEF LS50 Wireless II × 2＋KEF S2 Floor Stand；KEF KC62": "KEF LS50 Wireless II × 2 + KEF S2 Floor Stand; KEF KC62",
-  "牆面貼壁布，不上漆": "Wall fabric, no paint",
   "左櫃": "L wardrobe",
   "右櫃": "R wardrobe",
   "掛桿 195，桿下淨高 96": "Rod 195, 96 drop",
@@ -1322,7 +1321,6 @@
   "小孩房窗簾下床頭角加一個 double": "Kid room: add a double socket at the bed-head corner under the curtain",
   "電視櫃三格 220 · 電動沙發用電池包": "TV console 3 bays 220 · power sofa on battery",
   "LG 電磁爐、Franke 水槽已買 · 櫃 Cashmere": "LG hob and Franke sink bought · cabinets Cashmere",
-  "衣櫃到頂＋感應燈 · 牆貼壁布": "Full-height wardrobes + sensor lights · wallcovering",
   "Natty 床試放在窗邊": "Natty bed trial by the window",
   "平開門 · 按摩椅＋100 書桌": "Swing door · massage chair + 100 desk",
   "Queen 床＋70 衣櫃＋活動書桌": "Queen bed + 70 wardrobe + movable desk",
@@ -1469,6 +1467,7 @@
   "・附 USB-C": "・With USB-C",
   "SKG 網路與攝影機方案比較": "SKG network & camera decision",
   "書房 · 進門右邊 145 牆低位": "Study · low on the 145 wall right of the door",
-  "量床＋床墊高度，確認插座位置": "Measure bed + mattress height to confirm socket position"
+  "量床＋床墊高度，確認插座位置": "Measure bed + mattress height to confirm socket position",
+  "衣櫃到頂＋感應燈": "Full-height wardrobes + sensor lights"
  }
 }
