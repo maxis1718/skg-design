@@ -849,7 +849,7 @@
             "value": "167 × 90 · Natty Bedside Bed（試放）"
           },
           {
-            "label": "風扇清淨機",
+            "label": "清淨機",
             "value": "Dyson Purifier Cool Formaldehyde TP09",
             "object": "kid-fan"
           }
@@ -3852,7 +3852,7 @@
       "id": "kid-fan",
       "code": "KID-02",
       "room_id": "kid",
-      "name": "風扇清淨機 Dyson TP09",
+      "name": "清淨機 Dyson TP09",
       "bounds_pt": [
         336.57,
         149.3,
@@ -19891,7 +19891,7 @@
         "mount": 30,
         "name": "插座 · 小孩房清淨機",
         "notes": "・清淨機",
-        "use": "風扇清淨機",
+        "use": "清淨機",
         "gang": 2
       },
       {

@@ -424,7 +424,7 @@
   "淺抽": "Shallow drawer",
   "淺抽屜": "Shallow drawer",
   "清淨機 Electrolux UltimateHome 300": "Air purifier Electrolux UltimateHome 300",
-  "清淨機": "Air purifier",
+  "清淨機": "Purifier",
   "清潔劑": "Detergent",
   "滿拉": "Full ext.",
   "漱口杯": "Cup",
@@ -581,8 +581,6 @@
   "項目": "Item",
   "頭頂 128": "Head 128",
   "類型": "Type",
-  "風扇清淨機 Dyson TP09": "Fan purifier Dyson TP09",
-  "風扇清淨機": "Fan purifier",
   "飯匙": "Paddle",
   "餐具抽屜": "Cutlery drawer",
   "餐桌": "Dining table",
@@ -1468,6 +1466,7 @@
   "SKG 網路與攝影機方案比較": "SKG network & camera decision",
   "書房 · 進門右邊 145 牆低位": "Study · low on the 145 wall right of the door",
   "量床＋床墊高度，確認插座位置": "Measure bed + mattress height to confirm socket position",
-  "衣櫃到頂＋感應燈": "Full-height wardrobes + sensor lights"
+  "衣櫃到頂＋感應燈": "Full-height wardrobes + sensor lights",
+  "清淨機 Dyson TP09": "Purifier Dyson TP09"
  }
 }
