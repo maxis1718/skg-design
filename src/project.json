@@ -1650,6 +1650,7 @@
       "notes": "Design R96, decided R147 (the four-bay 230 option dropped R149): floor-standing console 220 W x 50 D x 45 H (plinth 8 recessed 10, fronts 8.0-42.9), three equal 67.9 fronts, middle front on the TV axis, front corners R7.5, on a 5 cm feature-wall build-up (0-325 from the glass, ends at the entrance ceiling step, R108); north end 50 from the balcony glass, south end 270, TV / console axis 160. Left bay: flipper door 34.9 high (Knape & Vogt 8070PEZ-16; door conceal 30.5 per the KV sheet, 4.4 stays out when stowed), network tray (5 clear) on the bottom, PS5 Pro on a shelf at 16, Switch 2 dock turned 90 deg; PS5 / Switch / network plug into S-22 in the left bay (one USB outlet for the fan); left side = full white-oak slats, open only behind a Noctua NF-A14 5V PWM (14 cm, USB) at the upper-rear corner of the bay (0.8-14.8 from the wall, 22.6-36.6 high, below the flipper-slide strip). Middle and right: LEGRABOX pure C drawers (middle NL 350 leaves a 13.1 rear space for S-20 / D-01 and cables; right NL 450 with a back panel). Hidden lid (R99): 60 x 10 slot in the top, 1 from the back edge, centred on the TV axis over the middle rear space (x 80-140); loose flush drop-in lid on a 0.6 rebate lip, finger notch R1.5 in its front edge (phone cable out). S-20 + D-01 sit directly under it (plate 34.2-42.8). TV power + HDMI come down the Ø50 conduit into the middle rear space, HDMI runs through a 10 pass-through at the back of P1 to PS5 / Switch. Original console outline (paths 616-619, 952), the 10.2 cm rear band (56, 615, 620), the 120 cm TV symbol (637-643) and the corner circle (738) are omitted at build and replaced by src/furniture-living.svg.",
       "physical_drawing_indices": [],
       "wall_to_front_projection_cm": 55.0,
+      "rx_pt": 2.126,
       "name": "電視櫃",
       "source_note": "",
       "dimensions": {
@@ -16181,7 +16182,7 @@
             },
             {
               "el": "path",
-              "d": "M97.44 -72.34L159.50 -93.46L159.50 -121.47L97.44 -100.35Z",
+              "d": "M97.44 -72.34L154.67 -91.81L154.67 -119.82L97.44 -100.35Z",
               "fill": "#ddd6c8",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16190,7 +16191,7 @@
             },
             {
               "el": "path",
-              "d": "M122.98 -50.07L185.04 -71.19L159.50 -93.46L97.44 -72.34Z",
+              "d": "M122.98 -50.07L180.21 -69.55L154.67 -91.81L97.44 -72.34Z",
               "fill": "#e6dfd1",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16199,7 +16200,7 @@
             },
             {
               "el": "path",
-              "d": "M184.04 -72.07L159.50 -93.46L159.50 -121.47L184.04 -100.08Z",
+              "d": "M179.20 -70.43L154.67 -91.81L154.67 -119.82L179.20 -98.44Z",
               "fill": "#d2cbbe",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16523,7 +16524,7 @@
             },
             {
               "el": "path",
-              "d": "M13.46 -28.68L46.37 -39.87L34.92 -49.85L2.02 -38.65Z",
+              "d": "M12.93 -29.14L45.84 -40.34L34.39 -50.31L1.49 -39.11Z",
               "fill": "#f7f6f1",
               "stroke": "#55695f",
               "stroke-width": 0.25,
@@ -16532,7 +16533,7 @@
             },
             {
               "el": "path",
-              "d": "M13.46 -21.21L46.37 -32.41L46.37 -39.87L13.46 -28.68Z",
+              "d": "M12.93 -21.67L45.84 -32.87L45.84 -40.34L12.93 -29.14Z",
               "fill": "#eeede7",
               "stroke": "#55695f",
               "stroke-width": 0.25,
@@ -16541,7 +16542,7 @@
             },
             {
               "el": "path",
-              "d": "M13.46 -21.21L2.02 -31.19L2.02 -38.65L13.46 -28.68Z",
+              "d": "M12.93 -21.67L1.49 -31.65L1.49 -39.11L12.93 -29.14Z",
               "fill": "#e4e3dc",
               "stroke": "#55695f",
               "stroke-width": 0.25,
@@ -16550,7 +16551,7 @@
             },
             {
               "el": "path",
-              "d": "M13.46 -24.35L46.37 -35.55L46.37 -36.74L13.46 -25.54Z",
+              "d": "M12.93 -24.81L45.84 -36.01L45.84 -37.20L12.93 -26.00Z",
               "fill": "#2c3330",
               "stroke": "none",
               "stroke-width": 0,
@@ -16559,7 +16560,7 @@
             },
             {
               "el": "path",
-              "d": "M13.46 -24.35L2.02 -34.32L2.02 -35.52L13.46 -25.54Z",
+              "d": "M12.93 -24.81L1.49 -34.79L1.49 -35.98L12.93 -26.00Z",
               "fill": "#2c3330",
               "stroke": "none",
               "stroke-width": 0,
@@ -17069,7 +17070,7 @@
             },
             {
               "el": "path",
-              "d": "M47.18 -78.84L71.35 -87.07L71.16 -87.30L71.12 -87.56L71.23 -87.81L71.47 -88.03L71.82 -88.19L72.26 -88.29L72.72 -88.32L73.18 -88.26L73.58 -88.13L73.89 -87.93L98.06 -96.16L92.76 -100.78L41.88 -83.46L47.18 -78.84",
+              "d": "M49.83 -76.53L74.00 -84.76L73.81 -84.99L73.77 -85.25L73.88 -85.50L74.12 -85.72L74.47 -85.88L74.91 -85.98L75.37 -86.01L75.83 -85.95L76.23 -85.82L76.54 -85.62L100.71 -93.85L95.41 -98.47L44.53 -81.15L49.83 -76.53",
               "fill": "none",
               "stroke": "#2f443c",
               "stroke-width": 0.25,
@@ -18203,9 +18204,9 @@
             {
               "type": "rect",
               "x": 0,
-              "y": 12.0,
+              "y": 7.5,
               "w": 1.8,
-              "h": 36.8,
+              "h": 42.5,
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "sw": 0.1
@@ -18229,14 +18230,23 @@
               "stroke": "none"
             },
             {
+              "type": "rect",
+              "x": 212.5,
+              "y": 1.9,
+              "w": 1.8,
+              "h": 46.3,
+              "fill": "#d3c4aa",
+              "stroke": "none"
+            },
+            {
               "type": "device",
               "x": 19.0,
-              "y": 5.0,
+              "y": 6.0,
               "w": 38.8,
               "h": 21.6,
               "fill": "#f4f3ee",
               "label": "PS5 Pro",
-              "ly": 17.0,
+              "ly": 18.0,
               "size": 0.8
             },
             {
@@ -18289,7 +18299,7 @@
                 ],
                 [
                   22.5,
-                  4
+                  5
                 ]
               ],
               "head": 2.2
@@ -18303,7 +18313,7 @@
                 ],
                 [
                   54.5,
-                  4
+                  5
                 ]
               ],
               "head": 2.2
@@ -18484,9 +18494,9 @@
             {
               "type": "device",
               "x": 81.83,
-              "y": 3.0,
+              "y": 1.9,
               "w": 58.88,
-              "h": 33.9,
+              "h": 35.0,
               "dashed": true,
               "fill": "none",
               "label": "抽屜",
@@ -18498,9 +18508,9 @@
             {
               "type": "device",
               "x": 147.52,
-              "y": 3.0,
+              "y": 1.9,
               "w": 62.48,
-              "h": 43.9,
+              "h": 45.0,
               "dashed": true,
               "fill": "none",
               "label": "抽屜",
@@ -18660,7 +18670,7 @@
               "pts": [
                 [
                   23.0,
-                  26.6
+                  27.6
                 ],
                 [
                   23.0,
@@ -18710,7 +18720,7 @@
                 ],
                 [
                   43.056,
-                  26.6
+                  27.6
                 ]
               ]
             },
@@ -18778,63 +18788,63 @@
               "pts": [
                 [
                   80.0,
-                  39.0
+                  34.0
                 ],
                 [
                   108.5,
-                  39.0
+                  34.0
                 ],
                 [
                   108.573,
-                  39.464
+                  34.464
                 ],
                 [
                   108.786,
-                  39.882
+                  34.882
                 ],
                 [
                   109.118,
-                  40.214
+                  35.214
                 ],
                 [
                   109.536,
-                  40.427
+                  35.427
                 ],
                 [
                   110.0,
-                  40.5
+                  35.5
                 ],
                 [
                   110.464,
-                  40.427
+                  35.427
                 ],
                 [
                   110.882,
-                  40.214
+                  35.214
                 ],
                 [
                   111.214,
-                  39.882
+                  34.882
                 ],
                 [
                   111.427,
-                  39.464
+                  34.464
                 ],
                 [
                   111.5,
-                  39.0
+                  34.0
                 ],
                 [
                   140.0,
-                  39.0
+                  34.0
                 ],
                 [
                   140.0,
-                  49.0
+                  44.0
                 ],
                 [
                   80.0,
-                  49.0
+                  44.0
                 ]
               ],
               "fill": "none",
@@ -18845,7 +18855,7 @@
             {
               "type": "rect",
               "x": 80.0,
-              "y": 39.0,
+              "y": 34.0,
               "w": 60.0,
               "h": 10.0,
               "fill": "none",
@@ -19419,16 +19429,16 @@
             },
             {
               "type": "rect",
-              "x": 1.6,
+              "x": 6.6,
               "y": 43.2,
-              "w": 8.8,
+              "w": 6.0,
               "h": 0.6,
               "fill": "#eef1ea",
               "stroke": "none"
             },
             {
               "type": "rect",
-              "x": 1.0,
+              "x": 6.0,
               "y": 43.8,
               "w": 10.0,
               "h": 1.2,
@@ -19439,7 +19449,7 @@
             },
             {
               "type": "rect",
-              "x": 1.0,
+              "x": 6.0,
               "y": 43.8,
               "w": 10.0,
               "h": 1.2,
@@ -19449,7 +19459,7 @@
             },
             {
               "type": "callout",
-              "x": 8.0,
+              "x": 11.0,
               "y": 44.4,
               "lx": 93,
               "ly": 46.5,
@@ -19774,7 +19784,7 @@
         {
           "zone": "蓋板",
           "h": "",
-          "note": "隱藏式蓋板 60 × 10，與櫃面齊平，可出充電線"
+          "note": "隱藏式蓋板 60 × 10，離櫃面前緣 34，與櫃面齊平，可出充電線"
         },
         {
           "zone": "五金",
@@ -22890,12 +22900,12 @@
             "group": "toe",
             "line": [
               [
-                571.4,
-                186.6
+                571.648,
+                186.663
               ],
               [
-                571.4,
-                247.4
+                571.648,
+                247.325
               ]
             ]
           }
