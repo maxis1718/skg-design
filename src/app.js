@@ -110,7 +110,7 @@ function buildPlan(){
   const auxLabels=[['A/C',164,279],['A/C',385,340],['入口',563,394]];
   for(const[label,x,y]of auxLabels)$('#room-labels').append(svgEl('text',{x,y,class:'aux-label'},t(label)));
   for(const o of project.objects){
-    const[x0,y0,x1,y1]=o.bounds_pt, attrs={x:x0,y:y0,width:x1-x0,height:y1-y0,rx:.8,'data-object':o.id};
+    const[x0,y0,x1,y1]=o.bounds_pt, attrs={x:x0,y:y0,width:x1-x0,height:y1-y0,rx:o.rx_pt??.8,'data-object':o.id};
     $('#object-fills').append(svgEl('rect',{...attrs,class:'object-fill'}));
     const hit=svgEl('rect',{...attrs,class:'object-hit','aria-label':`${o.name}${t('，')}${size(o)} cm`});
     // No native <title> here: the single custom hover label below replaces it (aria-label keeps the accessible name).
