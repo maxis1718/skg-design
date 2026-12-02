@@ -1327,7 +1327,6 @@
   "原圖": "Source drawings",
   "去看 Aqara 開關實品": "See Aqara switches in person",
   "右扇內貼全身鏡": "Full-length mirror inside the right door",
-  "左扇內貼全身鏡": "Full-length mirror inside the left door",
   "定開關型號": "Choose switch models",
   "實心門": "Solid door",
   "已定": "Decided",
@@ -1466,6 +1465,11 @@
   "- 左格翻門：Knape & Vogt 8070PEZ-16\n- 抽屜：Blum LEGRABOX pure C 高＋BLUMOTION（中格 NL 350、右格 NL 450），Blum AMBIA-LINE 分隔\n- 左側板排風：Noctua NF-A14 5V PWM（USB）": "- Left-bay flip door: Knape & Vogt 8070PEZ-16\n- Drawers: Blum LEGRABOX pure C high + BLUMOTION (middle NL 350, right NL 450), Blum AMBIA-LINE dividers\n- Left side-panel exhaust: Noctua NF-A14 5V PWM (USB)",
   "面板 8–90；內高約 23": "Fronts 8–90; ~23 inside",
   "Blum LEGRABOX pure ×3；CLIP top": "Blum LEGRABOX pure ×3; CLIP top",
-  "長褲、上衣": "Trousers, tops"
+  "長褲、上衣": "Trousers, tops",
+  "上櫃 · 單門": "Top cabinet · single door",
+  "90–233.4；左扇內貼全身鏡": "90–233.4; full-length mirror inside the left leaf",
+  "高門頂": "Tall door top",
+  "上櫃頂": "Top cabinet top",
+  "單開門，往牆開": "Single door, opens toward the wall"
  }
 }
