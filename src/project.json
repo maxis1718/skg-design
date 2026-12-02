@@ -1854,7 +1854,7 @@
         743,
         744
       ],
-      "name": "洗烘衣機 W/D",
+      "name": "洗烘塔",
       "source_note": "LG WashTower 60 × 66 × 165.5\n格淨寬 70",
       "dimensions": {
         "w": {
@@ -1898,7 +1898,7 @@
         740,
         742
       ],
-      "name": "冰箱 F",
+      "name": "冰箱",
       "source_note": "HITACHI R-HW620RS 68.5 × 73.8 × 183.3\n格淨寬 77.6，頂距 7.2",
       "dimensions": {
         "w": {
@@ -22469,7 +22469,8 @@
   },
   "sizeList": [
     "dishwasher",
-    "fridge"
+    "fridge",
+    "washer-dryer"
   ],
   "lighting": {
     "title": "燈光與天花",

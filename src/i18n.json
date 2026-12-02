@@ -132,7 +132,6 @@
   "兩個陽台變成可點空間；主臥陽台櫃 105 × 65 × 104.5；客廳陽台鞦韆吊點 ×2。": "Both balconies are now clickable spaces; master-balcony cabinet 105 × 65 × 104.5; two swing hooks on the living balcony.",
   "兩櫃對照": "Both",
   "兩櫃間走道": "Aisle between wardrobes",
-  "冰箱 F": "Fridge",
   "冰箱 HITACHI R-HW620RS": "Fridge HITACHI R-HW620RS",
   "冰箱": "Fridge",
   "冰箱側": "Fridge side",
@@ -399,7 +398,6 @@
   "洗手台門 · 除霧片": "Basin door · demister",
   "洗手台／馬桶": "Vanity / WC",
   "洗烘衣機 LG WashTower": "Washer-dryer LG WashTower",
-  "洗烘衣機 W/D": "Washer-dryer",
   "洗烘衣機": "Washer-dryer",
   "洗碗機 · 水槽區": "DW · sink run",
   "洗碗機": "Dishwasher",
@@ -1466,6 +1464,7 @@
   "掛桿 195，桿下淨高 117.8": "Rail 195, 117.8 clear below",
   "面 77.2；無中隔板": "Top 77.2; no centre divider",
   "褲架 Hettich 9162284 ×3": "Trouser racks Hettich 9162284 ×3",
-  "淨高 117.8": "117.8 clear"
+  "淨高 117.8": "117.8 clear",
+  "洗烘塔": "Washer-dryer tower"
  }
 }
