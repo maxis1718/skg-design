@@ -11154,7 +11154,7 @@
             },
             {
               "kind": "drawers",
-              "h": 20.5,
+              "h": 27.33,
               "label": "外抽屜",
               "short": "下抽",
               "boxFrom": 11,
@@ -11162,23 +11162,15 @@
             },
             {
               "kind": "drawers",
-              "h": 20.5,
+              "h": 27.33,
               "label": "外抽屜",
-              "short": "中下抽",
+              "short": "中抽",
               "boxFrom": 11,
               "boxTo": 56
             },
             {
               "kind": "drawers",
-              "h": 20.5,
-              "label": "外抽屜",
-              "short": "中上抽",
-              "boxFrom": 11,
-              "boxTo": 56
-            },
-            {
-              "kind": "drawers",
-              "h": 20.5,
+              "h": 27.33,
               "label": "外抽屜",
               "short": "上抽",
               "boxFrom": 11,
@@ -11269,25 +11261,19 @@
           "fronts": [
             {
               "kind": "drawer",
-              "from": 8,
-              "to": 28.5,
+              "from": 8.0,
+              "to": 35.33,
               "label": "床單、毛巾"
             },
             {
               "kind": "drawer",
-              "from": 28.5,
-              "to": 49,
-              "label": "長褲、長版衣物"
+              "from": 35.33,
+              "to": 62.66,
+              "label": "長褲、上衣"
             },
             {
               "kind": "drawer",
-              "from": 49,
-              "to": 69.5,
-              "label": "上衣、家居服"
-            },
-            {
-              "kind": "drawer",
-              "from": 69.5,
+              "from": 62.66,
               "to": 90,
               "label": "內衣、襪子"
             },
@@ -11360,9 +11346,9 @@
           "note": "左扇內貼全身鏡"
         },
         {
-          "zone": "外抽屜 ×4",
-          "h": "20.5 ×4",
-          "note": "面板 8–90；內高約 16.5"
+          "zone": "外抽屜 ×3",
+          "h": "27.3 ×3",
+          "note": "面板 8–90；內高約 23"
         },
         {
           "zone": "踢腳",
@@ -11371,7 +11357,7 @@
         }
       ],
       "hardware": [
-        "Blum LEGRABOX pure ×4；CLIP top"
+        "Blum LEGRABOX pure ×3；CLIP top"
       ],
       "rationale": [],
       "sources": [

@@ -62,7 +62,7 @@
   "不選": "Rejected",
   "中層 23": "Middle 23",
   "中層 · 醬料瓶": "Mid · sauces",
-  "中抽": "Mid",
+  "中抽": "Middle drawer",
   "中抽屜": "Mid drawer",
   "中文": "中文",
   "中樞": "Hubs",
@@ -191,7 +191,7 @@
   "型號 · 位置": "Model · location",
   "型號": "Model",
   "壁燈": "Wall lamp",
-  "外抽屜 ×3": "Drawers ×3",
+  "外抽屜 ×3": "External drawers ×3",
   "外抽屜": "Drawers",
   "外窗 60": "Window 60",
   "外窗": "External window",
@@ -900,7 +900,6 @@
   "中上抽": "Upper mid",
   "長褲、長版衣物": "Trousers, long items",
   "上衣、家居服": "Tops, loungewear",
-  "外抽屜 ×4": "Drawers ×4",
   "70 × 60 · 到頂，雙門，四抽＋掛桿 190": "70 × 60 · full height, double doors, 4 drawers + rod at 190",
   "客房只留一個方案（刪除方案 B）；衣櫃改四抽到 90、掛桿 190。": "Guest room single scheme (B removed); wardrobe now 4 drawers to 90, rail at 190.",
   "客廳燈": "Living lights",
@@ -1266,9 +1265,7 @@
   "Blum LEGRABOX；CLIP top": "Blum LEGRABOX; CLIP top",
   "掛桿 195；桿下淨高 117.2": "Rod at 195; 117.2 drop",
   "內高 16／20／20；全拉 35，離床剩 14": "Inside height 16 / 20 / 20; full pull-out 35 leaves 14 to the bed",
-  "Blum LEGRABOX pure ×4；CLIP top": "Blum LEGRABOX pure ×4; CLIP top",
   "底 198": "Underside 198",
-  "面板 8–90；內高約 16.5": "Fronts 8–90; ~16.5 inside height",
   "深 30，雙門，一片層板": "30 deep, double doors, one shelf",
   "LED 燈帶在上櫃底；層板 115": "LED strip under the upper cabinet; shelf at 115",
   "三折泡棉 107 × 190 × 10": "Tri-fold foam 107 × 190 × 10",
@@ -1466,6 +1463,9 @@
   "深 50": "D 50",
   "220 × 50 × 45 · 三格等寬": "220 × 50 × 45 · 3 equal bays",
   "三格 220 × 50 × 45；左格翻門放 PS5 Pro、Switch 2 與網路設備。": "Three bays 220 × 50 × 45; left bay behind a pocket flip door holds PS5 Pro, Switch 2 and network gear.",
-  "- 左格翻門：Knape & Vogt 8070PEZ-16\n- 抽屜：Blum LEGRABOX pure C 高＋BLUMOTION（中格 NL 350、右格 NL 450），Blum AMBIA-LINE 分隔\n- 左側板排風：Noctua NF-A14 5V PWM（USB）": "- Left-bay flip door: Knape & Vogt 8070PEZ-16\n- Drawers: Blum LEGRABOX pure C high + BLUMOTION (middle NL 350, right NL 450), Blum AMBIA-LINE dividers\n- Left side-panel exhaust: Noctua NF-A14 5V PWM (USB)"
+  "- 左格翻門：Knape & Vogt 8070PEZ-16\n- 抽屜：Blum LEGRABOX pure C 高＋BLUMOTION（中格 NL 350、右格 NL 450），Blum AMBIA-LINE 分隔\n- 左側板排風：Noctua NF-A14 5V PWM（USB）": "- Left-bay flip door: Knape & Vogt 8070PEZ-16\n- Drawers: Blum LEGRABOX pure C high + BLUMOTION (middle NL 350, right NL 450), Blum AMBIA-LINE dividers\n- Left side-panel exhaust: Noctua NF-A14 5V PWM (USB)",
+  "面板 8–90；內高約 23": "Fronts 8–90; ~23 inside",
+  "Blum LEGRABOX pure ×3；CLIP top": "Blum LEGRABOX pure ×3; CLIP top",
+  "長褲、上衣": "Trousers, tops"
  }
 }
