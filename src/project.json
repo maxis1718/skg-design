@@ -1635,21 +1635,21 @@
       "room_id": "living",
       "label": "TV console",
       "bounds_pt": [
-        570.23,
+        568.813,
         185.813,
         582.98,
         248.175
       ],
-      "plan_horizontal_cm": 45,
+      "plan_horizontal_cm": 50,
       "plan_vertical_cm": 220,
       "nominal_width_cm": 220,
-      "nominal_depth_cm": 45,
+      "nominal_depth_cm": 50,
       "height_cm": 45,
       "status": "user-design",
       "uncertainty_cm": null,
-      "notes": "Design R96, decided R147 (the four-bay 230 option dropped R149): floor-standing console 220 W x 45 D x 45 H (plinth 8 recessed 10, fronts 8.0-42.9), three equal 67.9 fronts, middle front on the TV axis, front corners R7.5, on a 5 cm feature-wall build-up (0-325 from the glass, ends at the entrance ceiling step, R108); north end 50 from the balcony glass, south end 270, TV / console axis 160. Left bay: flipper door 34.9 high (Knape & Vogt 8070PEZ-16; door conceal 30.5 per the KV sheet, 4.4 stays out when stowed), network tray (5 clear) on the bottom, PS5 Pro on a shelf at 16, Switch 2 dock turned 90 deg; PS5 / Switch / network plug into S-22 in the left bay (one USB outlet for the fan); left side = full white-oak slats, open only behind a Noctua NF-A14 5V PWM (14 cm, USB) at the upper-rear corner of the bay (0.8-14.8 from the wall, 22.6-36.6 high, below the flipper-slide strip). Middle and right: LEGRABOX pure C drawers (middle NL 300 leaves a 13.1 rear space for S-20 / D-01 and cables; right NL 400 with a back panel). Hidden lid (R99): 60 x 10 slot in the top, 1 from the back edge, centred on the TV axis over the middle rear space (x 80-140); loose flush drop-in lid on a 0.6 rebate lip, finger notch R1.5 in its front edge (phone cable out). S-20 + D-01 sit directly under it (plate 34.2-42.8). TV power + HDMI come down the Ø50 conduit into the middle rear space, HDMI runs through a 10 pass-through at the back of P1 to PS5 / Switch. Original console outline (paths 616-619, 952), the 10.2 cm rear band (56, 615, 620), the 120 cm TV symbol (637-643) and the corner circle (738) are omitted at build and replaced by src/furniture-living.svg.",
+      "notes": "Design R96, decided R147 (the four-bay 230 option dropped R149): floor-standing console 220 W x 50 D x 45 H (plinth 8 recessed 10, fronts 8.0-42.9), three equal 67.9 fronts, middle front on the TV axis, front corners R7.5, on a 5 cm feature-wall build-up (0-325 from the glass, ends at the entrance ceiling step, R108); north end 50 from the balcony glass, south end 270, TV / console axis 160. Left bay: flipper door 34.9 high (Knape & Vogt 8070PEZ-16; door conceal 30.5 per the KV sheet, 4.4 stays out when stowed), network tray (5 clear) on the bottom, PS5 Pro on a shelf at 16, Switch 2 dock turned 90 deg; PS5 / Switch / network plug into S-22 in the left bay (one USB outlet for the fan); left side = full white-oak slats, open only behind a Noctua NF-A14 5V PWM (14 cm, USB) at the upper-rear corner of the bay (0.8-14.8 from the wall, 22.6-36.6 high, below the flipper-slide strip). Middle and right: LEGRABOX pure C drawers (middle NL 350 leaves a 13.1 rear space for S-20 / D-01 and cables; right NL 450 with a back panel). Hidden lid (R99): 60 x 10 slot in the top, 1 from the back edge, centred on the TV axis over the middle rear space (x 80-140); loose flush drop-in lid on a 0.6 rebate lip, finger notch R1.5 in its front edge (phone cable out). S-20 + D-01 sit directly under it (plate 34.2-42.8). TV power + HDMI come down the Ø50 conduit into the middle rear space, HDMI runs through a 10 pass-through at the back of P1 to PS5 / Switch. Original console outline (paths 616-619, 952), the 10.2 cm rear band (56, 615, 620), the 120 cm TV symbol (637-643) and the corner circle (738) are omitted at build and replaced by src/furniture-living.svg.",
       "physical_drawing_indices": [],
-      "wall_to_front_projection_cm": 50.0,
+      "wall_to_front_projection_cm": 55.0,
       "name": "電視櫃",
       "source_note": "",
       "dimensions": {
@@ -1658,7 +1658,7 @@
           "status": "design"
         },
         "d": {
-          "cm": 45,
+          "cm": 50,
           "status": "design"
         }
       },
@@ -1689,7 +1689,7 @@
       "height_cm": null,
       "status": "user-design",
       "uncertainty_cm": null,
-      "notes": "User-supplied sofa W 210 x D 95 (replaces the 195 x 80 plan symbol, source paths 592-610 omitted at build). Faces the TV, centred 162.5 cm from the glass (R77: moved 7.5 south with the 225 console; R89: TV axis 160, 2.5 off): north end 57.5 from the glass = 37.5 to the curtain pocket, south end 57.6 to the corridor line y263.8 (piano front); R129: back 100 from the east dining-chair backs (tucked), front 116.8 to the console front, back 123.1 from the dining-table east edge; seated eye (40 in front of the back) to the screen 208 = 1.09 x the 75\" diagonal, ~43 deg. Plan glyph is generic (arm/back widths not supplied).",
+      "notes": "User-supplied sofa W 210 x D 95 (replaces the 195 x 80 plan symbol, source paths 592-610 omitted at build). Faces the TV, centred 162.5 cm from the glass (R77: moved 7.5 south with the 225 console; R89: TV axis 160, 2.5 off): north end 57.5 from the glass = 37.5 to the curtain pocket, south end 57.6 to the corridor line y263.8 (piano front); R129: back 100 from the east dining-chair backs (tucked), front 111.8 to the console front, back 123.1 from the dining-table east edge; seated eye (40 in front of the back) to the screen 208 = 1.09 x the 75\" diagonal, ~43 deg. Plan glyph is generic (arm/back widths not supplied).",
       "name": "沙發",
       "dimensions": {
         "w": {
@@ -5309,10 +5309,10 @@
             "line": [
               537.116,
               238,
-              570.23,
+              568.813,
               238
             ],
-            "label": "116.8"
+            "label": "111.8"
           },
           {
             "line": [
@@ -5351,7 +5351,7 @@
             },
             {
               "label": "電視櫃",
-              "value": "220 × 45 × 45 · 三格等寬",
+              "value": "220 × 50 × 45 · 三格等寬",
               "object": "tv-console"
             },
             {
@@ -15979,7 +15979,7 @@
       "units": {
         "console": {
           "w": 220.0,
-          "d": 45.0,
+          "d": 50.0,
           "h": 45.0,
           "board": 1.8,
           "side": 0,
@@ -16032,7 +16032,7 @@
         },
         "console-endbay": {
           "w": 71.5,
-          "d": 45.0,
+          "d": 50.0,
           "h": 45.0,
           "board": 1.8,
           "noBack": true,
@@ -16061,7 +16061,7 @@
         },
         "console-drawer": {
           "w": 63.9,
-          "d": 45.0,
+          "d": 50.0,
           "h": 45.0,
           "board": 1.8,
           "noBack": true,
@@ -16089,8 +16089,8 @@
           ]
         },
         "end-face": {
-          "w": 45.0,
-          "d": 45.0,
+          "w": 50.0,
+          "d": 50.0,
           "h": 45.0,
           "noCarcass": true,
           "bands": [
@@ -16108,10 +16108,10 @@
           "name": "3D",
           "kind": "svg",
           "viewBox": [
-            -39.7,
-            -136.8,
-            265.5,
-            165.1
+            -42.4,
+            -139.1,
+            268.1,
+            167.4
           ],
           "stateNames": {
             "closed": "平時",
@@ -16121,7 +16121,7 @@
           "items": [
             {
               "el": "path",
-              "d": "M-35.72 -16.74L174.60 -88.32L174.60 -132.77L-35.72 -61.19Z",
+              "d": "M-38.37 -19.05L171.95 -90.63L171.95 -135.08L-38.37 -63.50Z",
               "fill": "#f1efe8",
               "stroke": "#c9cfc9",
               "stroke-width": 0.25,
@@ -16129,7 +16129,7 @@
             },
             {
               "el": "path",
-              "d": "M11.44 24.36L221.76 -47.21L174.60 -88.32L-35.72 -16.74Z",
+              "d": "M11.44 24.36L221.76 -47.21L171.95 -90.63L-38.37 -19.05Z",
               "fill": "#f6f4ee",
               "stroke": "none",
               "stroke-width": 0,
@@ -16137,7 +16137,7 @@
             },
             {
               "el": "path",
-              "d": "M-35.72 -16.74L174.60 -88.32",
+              "d": "M-38.37 -19.05L171.95 -90.63",
               "fill": "none",
               "stroke": "#c9cfc9",
               "stroke-width": 0.25,
@@ -16145,7 +16145,7 @@
             },
             {
               "el": "path",
-              "d": "M-2.76 -12.19L178.73 -73.96L160.18 -90.12L-21.30 -28.36Z",
+              "d": "M-2.76 -12.19L178.73 -73.96L157.53 -92.43L-23.95 -30.67Z",
               "fill": "#c5cac1",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16161,7 +16161,7 @@
             },
             {
               "el": "path",
-              "d": "M-2.76 -5.48L-21.30 -21.65L-21.30 -28.36L-2.76 -12.19Z",
+              "d": "M-2.76 -5.48L-23.95 -23.96L-23.95 -30.67L-2.76 -12.19Z",
               "fill": "#b7bcb3",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16169,7 +16169,7 @@
             },
             {
               "el": "path",
-              "d": "M100.09 -70.03L162.15 -91.15L162.15 -119.16L100.09 -98.04Z",
+              "d": "M97.44 -72.34L159.50 -93.46L159.50 -121.47L97.44 -100.35Z",
               "fill": "#ddd6c8",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16178,7 +16178,7 @@
             },
             {
               "el": "path",
-              "d": "M122.98 -50.07L185.04 -71.19L162.15 -91.15L100.09 -70.03Z",
+              "d": "M122.98 -50.07L185.04 -71.19L159.50 -93.46L97.44 -72.34Z",
               "fill": "#e6dfd1",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16187,7 +16187,7 @@
             },
             {
               "el": "path",
-              "d": "M184.04 -72.07L162.15 -91.15L162.15 -119.16L184.04 -100.08Z",
+              "d": "M184.04 -72.07L159.50 -93.46L159.50 -121.47L184.04 -100.08Z",
               "fill": "#d2cbbe",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16205,7 +16205,7 @@
             },
             {
               "el": "path",
-              "d": "M50.37 -45.85L104.55 -64.29L104.55 -92.30L50.37 -73.86Z",
+              "d": "M47.72 -48.16L101.90 -66.60L101.90 -94.61L47.72 -76.17Z",
               "fill": "#ddd6c8",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16214,7 +16214,7 @@
             },
             {
               "el": "path",
-              "d": "M67.28 -31.12L121.45 -49.55L104.55 -64.29L50.37 -45.85Z",
+              "d": "M67.28 -31.12L121.45 -49.55L101.90 -66.60L47.72 -48.16Z",
               "fill": "#e6dfd1",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16223,7 +16223,7 @@
             },
             {
               "el": "path",
-              "d": "M120.45 -50.43L104.55 -64.29L104.55 -92.30L120.45 -78.44Z",
+              "d": "M120.45 -50.43L101.90 -66.60L101.90 -94.61L120.45 -78.44Z",
               "fill": "#d2cbbe",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16241,7 +16241,7 @@
             },
             {
               "el": "path",
-              "d": "M-15.38 -23.47L48.85 -45.33L48.85 -73.34L-15.38 -51.48Z",
+              "d": "M-18.03 -25.78L46.20 -47.64L46.20 -75.65L-18.03 -53.79Z",
               "fill": "#ddd6c8",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16250,7 +16250,7 @@
             },
             {
               "el": "path",
-              "d": "M1.53 -8.74L65.75 -30.60L48.85 -45.33L-15.38 -23.47Z",
+              "d": "M1.53 -8.74L65.75 -30.60L46.20 -47.64L-18.03 -25.78Z",
               "fill": "#e6dfd1",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16259,7 +16259,7 @@
             },
             {
               "el": "path",
-              "d": "M64.74 -31.47L48.85 -45.33L48.85 -73.34L64.74 -59.49Z",
+              "d": "M64.74 -31.47L46.20 -47.64L46.20 -75.65L64.74 -59.49Z",
               "fill": "#d2cbbe",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -16268,7 +16268,7 @@
             },
             {
               "el": "path",
-              "d": "M23.03 -31.67L35.07 -35.77L29.24 -40.85L17.20 -36.75Z",
+              "d": "M20.38 -33.98L32.42 -38.08L26.59 -43.16L14.55 -39.06Z",
               "fill": "#eef0ec",
               "stroke": "#5b6b8a",
               "stroke-width": 0.22,
@@ -16277,7 +16277,7 @@
             },
             {
               "el": "path",
-              "d": "M23.03 -29.16L35.07 -33.26L35.07 -35.77L23.03 -31.67Z",
+              "d": "M20.38 -31.47L32.42 -35.56L32.42 -38.08L20.38 -33.98Z",
               "fill": "#e2e5e0",
               "stroke": "#5b6b8a",
               "stroke-width": 0.22,
@@ -16286,7 +16286,7 @@
             },
             {
               "el": "path",
-              "d": "M23.03 -29.16L17.20 -34.24L17.20 -36.75L23.03 -31.67Z",
+              "d": "M20.38 -31.47L14.55 -36.55L14.55 -39.06L20.38 -33.98Z",
               "fill": "#d9ddd7",
               "stroke": "#5b6b8a",
               "stroke-width": 0.22,
@@ -16295,7 +16295,7 @@
             },
             {
               "el": "path",
-              "d": "M6.07 -26.07L19.97 -30.80L14.14 -35.88L0.24 -31.15Z",
+              "d": "M3.42 -28.38L17.32 -33.11L11.50 -38.19L-2.41 -33.46Z",
               "fill": "#eef0ec",
               "stroke": "#5b6b8a",
               "stroke-width": 0.22,
@@ -16304,7 +16304,7 @@
             },
             {
               "el": "path",
-              "d": "M6.07 -23.38L19.97 -28.12L19.97 -30.80L6.07 -26.07Z",
+              "d": "M3.42 -25.69L17.32 -30.43L17.32 -33.11L3.42 -28.38Z",
               "fill": "#e2e5e0",
               "stroke": "#5b6b8a",
               "stroke-width": 0.22,
@@ -16313,7 +16313,7 @@
             },
             {
               "el": "path",
-              "d": "M6.07 -23.38L0.24 -28.47L0.24 -31.15L6.07 -26.07Z",
+              "d": "M3.42 -25.69L-2.41 -30.77L-2.41 -33.46L3.42 -28.38Z",
               "fill": "#d9ddd7",
               "stroke": "#5b6b8a",
               "stroke-width": 0.22,
@@ -16322,7 +16322,7 @@
             },
             {
               "el": "path",
-              "d": "M47.05 -30.61L48.57 -31.13L33.47 -44.29L31.94 -43.77Z",
+              "d": "M47.05 -30.61L48.57 -31.13L30.82 -46.60L29.29 -46.08Z",
               "fill": "#d3c4aa",
               "stroke": "#b9a98d",
               "stroke-width": 0.2,
@@ -16340,7 +16340,7 @@
             },
             {
               "el": "path",
-              "d": "M47.05 -26.41L31.94 -39.58L31.94 -43.77L47.05 -30.61Z",
+              "d": "M47.05 -26.41L29.29 -41.89L29.29 -46.08L47.05 -30.61Z",
               "fill": "#c2b49c",
               "stroke": "#b9a98d",
               "stroke-width": 0.2,
@@ -16349,7 +16349,7 @@
             },
             {
               "el": "path",
-              "d": "M12.95 -19.00L14.48 -19.52L-0.62 -32.69L-2.15 -32.17Z",
+              "d": "M12.95 -19.00L14.48 -19.52L-3.27 -35.00L-4.80 -34.48Z",
               "fill": "#d3c4aa",
               "stroke": "#b9a98d",
               "stroke-width": 0.2,
@@ -16367,7 +16367,7 @@
             },
             {
               "el": "path",
-              "d": "M12.95 -14.81L-2.15 -27.97L-2.15 -32.17L12.95 -19.00Z",
+              "d": "M12.95 -14.81L-4.80 -30.28L-4.80 -34.48L12.95 -19.00Z",
               "fill": "#c2b49c",
               "stroke": "#b9a98d",
               "stroke-width": 0.2,
@@ -16376,7 +16376,7 @@
             },
             {
               "el": "path",
-              "d": "M12.95 -20.01L48.57 -32.13L33.47 -45.30L-2.15 -33.17Z",
+              "d": "M12.95 -20.01L48.57 -32.13L30.82 -47.61L-4.80 -35.48Z",
               "fill": "#d3c4aa",
               "stroke": "#b9a98d",
               "stroke-width": 0.2,
@@ -16394,7 +16394,7 @@
             },
             {
               "el": "path",
-              "d": "M12.95 -19.00L-2.15 -32.17L-2.15 -33.17L12.95 -20.01Z",
+              "d": "M12.95 -19.00L-4.80 -34.48L-4.80 -35.48L12.95 -20.01Z",
               "fill": "#beb099",
               "stroke": "#b9a98d",
               "stroke-width": 0.2,
@@ -16601,7 +16601,7 @@
             },
             {
               "el": "path",
-              "d": "M-3.97 -10.17L-23.85 -27.49L-23.85 -57.02L-3.97 -39.69Z",
+              "d": "M-3.97 -10.17L-26.50 -29.80L-26.50 -59.32L-3.97 -39.69Z",
               "fill": "#ece3cf",
               "stroke": "#2f443c",
               "stroke-width": 0.25,
@@ -16609,7 +16609,7 @@
             },
             {
               "el": "path",
-              "d": "M-3.97 -10.17L-23.26 -26.99L-23.26 -56.26L-3.97 -39.44Z",
+              "d": "M-3.97 -10.17L-25.91 -29.30L-25.91 -58.56L-3.97 -39.44Z",
               "fill": "#2d322f",
               "stroke": "none",
               "stroke-width": 0,
@@ -16617,7 +16617,7 @@
             },
             {
               "el": "path",
-              "d": "M-21.57 -25.51L-22.63 -26.43L-22.63 -55.70L-21.57 -54.78Z",
+              "d": "M-23.74 -27.40L-24.80 -28.33L-24.80 -57.59L-23.74 -56.67Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16625,7 +16625,7 @@
             },
             {
               "el": "path",
-              "d": "M-19.87 -24.03L-20.93 -24.95L-20.93 -54.22L-19.87 -53.30Z",
+              "d": "M-22.04 -25.92L-23.10 -26.85L-23.10 -56.12L-22.04 -55.19Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16633,7 +16633,7 @@
             },
             {
               "el": "path",
-              "d": "M-18.18 -22.55L-19.24 -23.48L-19.24 -52.75L-18.18 -51.82Z",
+              "d": "M-20.35 -24.45L-21.41 -25.37L-21.41 -54.64L-20.35 -53.72Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16641,7 +16641,7 @@
             },
             {
               "el": "path",
-              "d": "M-16.48 -21.07L-17.54 -22.00L-17.54 -51.27L-16.48 -50.34Z",
+              "d": "M-18.65 -22.97L-19.71 -23.89L-19.71 -53.16L-18.65 -52.24Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16649,7 +16649,7 @@
             },
             {
               "el": "path",
-              "d": "M-14.78 -19.60L-15.84 -20.52L-15.84 -49.79L-14.78 -48.87Z",
+              "d": "M-16.96 -21.49L-18.02 -22.41L-18.02 -51.68L-16.96 -50.76Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16657,7 +16657,7 @@
             },
             {
               "el": "path",
-              "d": "M-13.09 -18.12L-14.15 -19.04L-14.15 -48.31L-13.09 -47.39Z",
+              "d": "M-15.26 -20.01L-16.32 -20.94L-16.32 -50.20L-15.26 -49.28Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16665,7 +16665,7 @@
             },
             {
               "el": "path",
-              "d": "M-11.39 -16.64L-12.45 -17.56L-12.45 -46.83L-11.39 -45.91Z",
+              "d": "M-13.57 -18.53L-14.63 -19.46L-14.63 -48.73L-13.57 -47.80Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16673,7 +16673,7 @@
             },
             {
               "el": "path",
-              "d": "M-9.70 -15.16L-10.76 -16.09L-10.76 -45.36L-9.70 -44.43Z",
+              "d": "M-11.87 -17.06L-12.93 -17.98L-12.93 -47.25L-11.87 -46.33Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16681,7 +16681,7 @@
             },
             {
               "el": "path",
-              "d": "M-8.00 -13.68L-9.06 -14.61L-9.06 -43.88L-8.00 -42.95Z",
+              "d": "M-10.17 -15.58L-11.23 -16.50L-11.23 -45.77L-10.17 -44.85Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16689,7 +16689,7 @@
             },
             {
               "el": "path",
-              "d": "M-6.31 -12.21L-7.37 -13.13L-7.37 -42.40L-6.31 -41.48Z",
+              "d": "M-8.48 -14.10L-9.54 -15.02L-9.54 -44.29L-8.48 -43.37Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16697,7 +16697,15 @@
             },
             {
               "el": "path",
-              "d": "M-4.61 -10.73L-5.67 -11.65L-5.67 -40.92L-4.61 -40.00Z",
+              "d": "M-6.78 -12.62L-7.84 -13.55L-7.84 -42.81L-6.78 -41.89Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-5.09 -11.14L-6.15 -12.07L-6.15 -41.34L-5.09 -40.41Z",
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "stroke-width": 0.08,
@@ -16873,7 +16881,7 @@
             },
             {
               "el": "path",
-              "d": "M-3.97 -39.69L-23.85 -57.02L-23.85 -58.52L-3.97 -41.20Z",
+              "d": "M-3.97 -39.69L-26.50 -59.32L-26.50 -60.83L-3.97 -41.20Z",
               "fill": "#e3dacb",
               "stroke": "#2f443c",
               "stroke-width": 0.25,
@@ -17041,7 +17049,7 @@
             },
             {
               "el": "path",
-              "d": "M-23.85 -58.52L-3.97 -41.20L-3.27 -40.69L-2.43 -40.24L-1.48 -39.87L-0.42 -39.58L0.70 -39.39L1.86 -39.29L3.04 -39.30L4.20 -39.41L5.32 -39.61L6.36 -39.90L180.21 -99.07L181.16 -99.45L181.98 -99.91L182.66 -100.43L183.19 -101.00L183.54 -101.62L183.72 -102.25L183.71 -102.89L183.51 -103.52L183.14 -104.13L182.60 -104.70L162.72 -122.02Z",
+              "d": "M-26.50 -60.83L-3.97 -41.20L-3.27 -40.69L-2.43 -40.24L-1.48 -39.87L-0.42 -39.58L0.70 -39.39L1.86 -39.29L3.04 -39.30L4.20 -39.41L5.32 -39.61L6.36 -39.90L180.21 -99.07L181.16 -99.45L181.98 -99.91L182.66 -100.43L183.19 -101.00L183.54 -101.62L183.72 -102.25L183.71 -102.89L183.51 -103.52L183.14 -104.13L182.60 -104.70L160.07 -124.33Z",
               "fill": "#efe6d6",
               "stroke": "#2f443c",
               "stroke-width": 0.35,
@@ -17049,7 +17057,7 @@
             },
             {
               "el": "path",
-              "d": "M49.83 -76.53L74.00 -84.76L73.81 -84.99L73.77 -85.25L73.88 -85.50L74.12 -85.72L74.47 -85.88L74.91 -85.98L75.37 -86.01L75.83 -85.95L76.23 -85.82L76.54 -85.62L100.71 -93.85L95.41 -98.47L44.53 -81.15L49.83 -76.53",
+              "d": "M47.18 -78.84L71.35 -87.07L71.16 -87.30L71.12 -87.56L71.23 -87.81L71.47 -88.03L71.82 -88.19L72.26 -88.29L72.72 -88.32L73.18 -88.26L73.58 -88.13L73.89 -87.93L98.06 -96.16L92.76 -100.78L41.88 -83.46L47.18 -78.84",
               "fill": "none",
               "stroke": "#2f443c",
               "stroke-width": 0.25,
@@ -17057,7 +17065,7 @@
             },
             {
               "el": "path",
-              "d": "M-3.97 -10.17L-23.85 -27.49",
+              "d": "M-3.97 -10.17L-26.50 -29.80",
               "fill": "none",
               "stroke": "#2f443c",
               "stroke-width": 0.3,
@@ -17128,7 +17136,7 @@
             },
             {
               "el": "path",
-              "d": "M145.29 -34.20L198.28 -52.24L177.08 -70.71L124.10 -52.68Z",
+              "d": "M147.94 -31.89L200.93 -49.93L177.08 -70.71L124.10 -52.68Z",
               "fill": "#f3efe6",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -17137,7 +17145,7 @@
             },
             {
               "el": "path",
-              "d": "M197.26 -51.39L176.07 -69.86L176.07 -84.71L197.26 -66.23Z",
+              "d": "M199.91 -49.08L176.07 -69.86L176.07 -84.71L199.91 -63.92Z",
               "fill": "#dadcd8",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -17146,7 +17154,7 @@
             },
             {
               "el": "path",
-              "d": "M170.37 -50.02L170.88 -50.19L151.48 -67.10L150.97 -66.93Z",
+              "d": "M173.02 -47.71L173.53 -47.88L151.48 -67.10L150.97 -66.93Z",
               "fill": "#d9cdb5",
               "stroke": "#b9a98d",
               "stroke-width": 0.15,
@@ -17155,7 +17163,7 @@
             },
             {
               "el": "path",
-              "d": "M170.37 -44.15L170.88 -44.32L170.88 -50.19L170.37 -50.02Z",
+              "d": "M173.02 -41.84L173.53 -42.01L173.53 -47.88L173.02 -47.71Z",
               "fill": "#d3c4aa",
               "stroke": "#b9a98d",
               "stroke-width": 0.15,
@@ -17164,7 +17172,7 @@
             },
             {
               "el": "path",
-              "d": "M170.37 -44.15L150.97 -61.05L150.97 -66.93L170.37 -50.02Z",
+              "d": "M173.02 -41.84L150.97 -61.05L150.97 -66.93L173.02 -47.71Z",
               "fill": "#c9b99c",
               "stroke": "#b9a98d",
               "stroke-width": 0.15,
@@ -17173,7 +17181,7 @@
             },
             {
               "el": "path",
-              "d": "M145.29 -33.70L124.10 -52.18L124.10 -67.02L145.29 -48.55Z",
+              "d": "M147.94 -31.39L124.10 -52.18L124.10 -67.02L147.94 -46.24Z",
               "fill": "#dfe2dc",
               "stroke": "#7f8c84",
               "stroke-width": 0.25,
@@ -17182,7 +17190,7 @@
             },
             {
               "el": "path",
-              "d": "M145.29 -48.55L124.10 -67.02L125.11 -67.37L146.31 -48.89Z",
+              "d": "M147.94 -46.24L124.10 -67.02L125.11 -67.37L148.96 -46.58Z",
               "fill": "#f4f5f2",
               "stroke": "#7f8c84",
               "stroke-width": 0.15,
@@ -17191,7 +17199,7 @@
             },
             {
               "el": "path",
-              "d": "M143.54 -30.00L201.15 -49.60L201.15 -77.41L143.54 -57.80Z",
+              "d": "M146.19 -27.69L203.80 -47.29L203.80 -75.10L146.19 -55.49Z",
               "fill": "#fbfaf5",
               "stroke": "#2f443c",
               "stroke-width": 0.3,
@@ -17200,7 +17208,7 @@
             },
             {
               "el": "path",
-              "d": "M143.54 -57.80L201.15 -77.41L200.15 -78.28L142.54 -58.68Z",
+              "d": "M146.19 -55.49L203.80 -75.10L202.80 -75.97L145.18 -56.37Z",
               "fill": "#e6e2d8",
               "stroke": "#2f443c",
               "stroke-width": 0.2,
@@ -17209,7 +17217,7 @@
             },
             {
               "el": "path",
-              "d": "M143.54 -30.00L142.54 -30.88L142.54 -58.68L143.54 -57.80Z",
+              "d": "M146.19 -27.69L145.18 -28.57L145.18 -56.37L146.19 -55.49Z",
               "fill": "#e7e6e1",
               "stroke": "#2f443c",
               "stroke-width": 0.2,
@@ -17227,7 +17235,7 @@
             },
             {
               "el": "path",
-              "d": "M84.29 -19.86L134.22 -36.86L118.32 -50.71L68.39 -33.72Z",
+              "d": "M86.94 -17.55L136.87 -34.55L118.32 -50.71L68.39 -33.72Z",
               "fill": "#f3efe6",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -17236,7 +17244,7 @@
             },
             {
               "el": "path",
-              "d": "M133.20 -36.01L117.30 -49.86L117.30 -64.71L133.20 -50.85Z",
+              "d": "M135.85 -33.70L117.30 -49.86L117.30 -64.71L135.85 -48.54Z",
               "fill": "#dadcd8",
               "stroke": "#7f8c84",
               "stroke-width": 0.2,
@@ -17245,7 +17253,7 @@
             },
             {
               "el": "path",
-              "d": "M107.83 -35.16L108.34 -35.33L94.25 -47.62L93.74 -47.45Z",
+              "d": "M110.48 -32.85L110.99 -33.02L94.25 -47.62L93.74 -47.45Z",
               "fill": "#d9cdb5",
               "stroke": "#b9a98d",
               "stroke-width": 0.15,
@@ -17254,7 +17262,7 @@
             },
             {
               "el": "path",
-              "d": "M107.83 -29.29L108.34 -29.46L108.34 -35.33L107.83 -35.16Z",
+              "d": "M110.48 -26.98L110.99 -27.15L110.99 -33.02L110.48 -32.85Z",
               "fill": "#d3c4aa",
               "stroke": "#b9a98d",
               "stroke-width": 0.15,
@@ -17263,7 +17271,7 @@
             },
             {
               "el": "path",
-              "d": "M107.83 -29.29L93.74 -41.58L93.74 -47.45L107.83 -35.16Z",
+              "d": "M110.48 -26.98L93.74 -41.58L93.74 -47.45L110.48 -32.85Z",
               "fill": "#c9b99c",
               "stroke": "#b9a98d",
               "stroke-width": 0.15,
@@ -17272,7 +17280,7 @@
             },
             {
               "el": "path",
-              "d": "M84.29 -19.36L68.39 -33.22L68.39 -48.06L84.29 -34.21Z",
+              "d": "M86.94 -17.05L68.39 -33.22L68.39 -48.06L86.94 -31.90Z",
               "fill": "#dfe2dc",
               "stroke": "#7f8c84",
               "stroke-width": 0.25,
@@ -17281,7 +17289,7 @@
             },
             {
               "el": "path",
-              "d": "M84.29 -34.21L68.39 -48.06L69.41 -48.41L85.30 -34.55Z",
+              "d": "M86.94 -31.90L68.39 -48.06L69.41 -48.41L87.95 -32.24Z",
               "fill": "#f4f5f2",
               "stroke": "#7f8c84",
               "stroke-width": 0.15,
@@ -17290,7 +17298,7 @@
             },
             {
               "el": "path",
-              "d": "M80.38 -14.92L137.99 -34.53L137.99 -62.33L80.38 -42.72Z",
+              "d": "M83.03 -12.61L140.64 -32.22L140.64 -60.02L83.03 -40.42Z",
               "fill": "#fbfaf5",
               "stroke": "#2f443c",
               "stroke-width": 0.3,
@@ -17299,7 +17307,7 @@
             },
             {
               "el": "path",
-              "d": "M80.38 -42.72L137.99 -62.33L136.98 -63.21L79.37 -43.60Z",
+              "d": "M83.03 -40.42L140.64 -60.02L139.63 -60.90L82.02 -41.29Z",
               "fill": "#e6e2d8",
               "stroke": "#2f443c",
               "stroke-width": 0.2,
@@ -17308,7 +17316,7 @@
             },
             {
               "el": "path",
-              "d": "M80.38 -14.92L79.37 -15.80L79.37 -43.60L80.38 -42.72Z",
+              "d": "M83.03 -12.61L82.02 -13.49L82.02 -41.29L83.03 -40.42Z",
               "fill": "#e7e6e1",
               "stroke": "#2f443c",
               "stroke-width": 0.2,
@@ -18116,7 +18124,7 @@
               "type": "note",
               "x": 226.3,
               "y": 50.5,
-              "label": "深 45",
+              "label": "深 50",
               "size": 0.74,
               "color": "#a96f47"
             }
@@ -18145,7 +18153,7 @@
           "id": "top",
           "name": "俯視",
           "kind": "plan-top",
-          "depth": 45.0,
+          "depth": 50.0,
           "width": 220.0,
           "font": 4.6,
           "marginR": 3.2,
@@ -18158,14 +18166,14 @@
               "x": 0,
               "y": 0,
               "w": 220.0,
-              "h": 45.0,
+              "h": 50.0,
               "r": 7.5,
               "fill": "#efe6d6"
             },
             {
               "type": "rect",
               "x": 1.8,
-              "y": 31.9,
+              "y": 36.9,
               "w": 141.417,
               "h": 13.1,
               "fill": "#e6dcc6",
@@ -18174,7 +18182,7 @@
             {
               "type": "rect",
               "x": 145.017,
-              "y": 43.2,
+              "y": 48.2,
               "w": 67.483,
               "h": 1.8,
               "fill": "#d3c4aa",
@@ -18185,7 +18193,7 @@
               "x": 0,
               "y": 12.0,
               "w": 1.8,
-              "h": 31.8,
+              "h": 36.8,
               "fill": "#e3d6bb",
               "stroke": "#c4b08c",
               "sw": 0.1
@@ -18195,7 +18203,7 @@
               "x": 77.533,
               "y": 1.9,
               "w": 1.8,
-              "h": 33.1,
+              "h": 38.1,
               "fill": "#d3c4aa",
               "stroke": "none"
             },
@@ -18204,7 +18212,7 @@
               "x": 143.217,
               "y": 1.9,
               "w": 1.8,
-              "h": 43.1,
+              "h": 48.1,
               "fill": "#d3c4aa",
               "stroke": "none"
             },
@@ -18254,7 +18262,7 @@
             {
               "type": "rect",
               "x": 4.2,
-              "y": 30.2,
+              "y": 35.2,
               "w": 2.5,
               "h": 14.0,
               "fill": "#7b4b3a",
@@ -18293,15 +18301,15 @@
               "pts": [
                 [
                   25.0,
-                  37.2
+                  42.2
                 ],
                 [
                   8,
-                  37.2
+                  42.2
                 ],
                 [
                   -8,
-                  37.2
+                  42.2
                 ]
               ],
               "warm": true,
@@ -18310,7 +18318,7 @@
             {
               "type": "rect",
               "x": 18.0,
-              "y": 44.1,
+              "y": 49.1,
               "w": 14.6,
               "h": 0.9,
               "fill": "#fff",
@@ -18320,7 +18328,7 @@
             {
               "type": "rect",
               "x": 44.5,
-              "y": 44.1,
+              "y": 49.1,
               "w": 14.6,
               "h": 0.9,
               "fill": "#fff",
@@ -18330,7 +18338,7 @@
             {
               "type": "rect",
               "x": 94.0,
-              "y": 44.1,
+              "y": 49.1,
               "w": 14.6,
               "h": 0.9,
               "fill": "#fff",
@@ -18340,7 +18348,7 @@
             {
               "type": "rect",
               "x": 111.0,
-              "y": 44.1,
+              "y": 49.1,
               "w": 14.6,
               "h": 0.9,
               "fill": "#fff",
@@ -18350,7 +18358,7 @@
             {
               "type": "rect",
               "x": 82.8,
-              "y": 44.1,
+              "y": 49.1,
               "w": 8.6,
               "h": 0.9,
               "fill": "#fff",
@@ -18360,7 +18368,7 @@
             {
               "type": "rect",
               "x": 85.1,
-              "y": 41.2,
+              "y": 46.2,
               "w": 4.0,
               "h": 2.9,
               "fill": "#f4f3ee",
@@ -18371,7 +18379,7 @@
             {
               "type": "rect",
               "x": 95.6,
-              "y": 41.2,
+              "y": 46.2,
               "w": 5.0,
               "h": 2.9,
               "fill": "#f4f3ee",
@@ -18382,7 +18390,7 @@
             {
               "type": "rect",
               "x": 102.4,
-              "y": 41.2,
+              "y": 46.2,
               "w": 5.0,
               "h": 2.9,
               "fill": "#f4f3ee",
@@ -18393,7 +18401,7 @@
             {
               "type": "rect",
               "x": 112.6,
-              "y": 41.2,
+              "y": 46.2,
               "w": 5.0,
               "h": 2.9,
               "fill": "#f4f3ee",
@@ -18406,31 +18414,31 @@
               "pts": [
                 [
                   117.6,
-                  42.6
+                  47.6
                 ],
                 [
                   129.5,
-                  42.6
+                  47.6
                 ],
                 [
                   133.9,
-                  40.6
+                  45.6
                 ]
               ]
             },
             {
               "type": "lc-hole",
               "x": 135.5,
-              "y": 40.0,
+              "y": 45.0,
               "r": 1.8,
               "fill": "#fff"
             },
             {
               "type": "callout",
               "x": 87.1,
-              "y": 41.2,
+              "y": 46.2,
               "lx": 56.0,
-              "ly": 49.4,
+              "ly": 54.4,
               "label": "網路孔",
               "size": 0.74,
               "anchor": "end",
@@ -18439,9 +18447,9 @@
             {
               "type": "callout",
               "x": 109.8,
-              "y": 41.2,
+              "y": 46.2,
               "lx": 109.8,
-              "ly": 49.4,
+              "ly": 54.4,
               "label": "插座",
               "size": 0.74,
               "anchor": "end",
@@ -18454,9 +18462,9 @@
             {
               "type": "callout",
               "x": 135.5,
-              "y": 41.8,
+              "y": 46.8,
               "lx": 138.5,
-              "ly": 49.4,
+              "ly": 54.4,
               "label": "電視線（牆內）",
               "size": 0.74,
               "when": "closed"
@@ -18466,7 +18474,7 @@
               "x": 81.83,
               "y": 3.0,
               "w": 58.88,
-              "h": 28.9,
+              "h": 33.9,
               "dashed": true,
               "fill": "none",
               "label": "抽屜",
@@ -18480,7 +18488,7 @@
               "x": 147.52,
               "y": 3.0,
               "w": 62.48,
-              "h": 38.9,
+              "h": 43.9,
               "dashed": true,
               "fill": "none",
               "label": "抽屜",
@@ -18492,9 +18500,9 @@
             {
               "type": "callout",
               "x": 55.533,
-              "y": 37.0,
+              "y": 42.0,
               "lx": 36.0,
-              "ly": 49.4,
+              "ly": 54.4,
               "label": "走線空間",
               "size": 0.74,
               "anchor": "end",
@@ -18503,9 +18511,9 @@
             {
               "type": "rect",
               "x": 81.83,
-              "y": -28.1,
+              "y": -33.1,
               "w": 58.88,
-              "h": 30.0,
+              "h": 35.0,
               "fill": "#f3efe6",
               "stroke": "#8f9a92",
               "sw": 0.3,
@@ -18514,9 +18522,9 @@
             {
               "type": "rect",
               "x": 84.03,
-              "y": -25.9,
+              "y": -30.9,
               "w": 54.48,
-              "h": 25.6,
+              "h": 30.6,
               "fill": "none",
               "stroke": "#b9a98d",
               "sw": 0.3,
@@ -18525,9 +18533,9 @@
             {
               "type": "rect",
               "x": 110.97,
-              "y": -25.9,
+              "y": -30.9,
               "w": 0.6,
-              "h": 25.6,
+              "h": 30.6,
               "fill": "#b9a98d",
               "stroke": "none",
               "when": "open"
@@ -18535,7 +18543,7 @@
             {
               "type": "rect",
               "x": 76.033,
-              "y": -30.0,
+              "y": -35.0,
               "w": 67.933,
               "h": 1.9,
               "fill": "#fbfaf5",
@@ -18546,9 +18554,9 @@
             {
               "type": "rect",
               "x": 147.52,
-              "y": -38.1,
+              "y": -43.1,
               "w": 62.48,
-              "h": 40.0,
+              "h": 45.0,
               "fill": "#f3efe6",
               "stroke": "#8f9a92",
               "sw": 0.3,
@@ -18557,9 +18565,9 @@
             {
               "type": "rect",
               "x": 149.72,
-              "y": -35.9,
+              "y": -40.9,
               "w": 58.08,
-              "h": 35.6,
+              "h": 40.6,
               "fill": "none",
               "stroke": "#b9a98d",
               "sw": 0.3,
@@ -18568,9 +18576,9 @@
             {
               "type": "rect",
               "x": 178.46,
-              "y": -35.9,
+              "y": -40.9,
               "w": 0.6,
-              "h": 35.6,
+              "h": 40.6,
               "fill": "#b9a98d",
               "stroke": "none",
               "when": "open"
@@ -18578,7 +18586,7 @@
             {
               "type": "rect",
               "x": 144.267,
-              "y": -40.0,
+              "y": -45.0,
               "w": 67.933,
               "h": 1.9,
               "fill": "#fbfaf5",
@@ -18590,7 +18598,7 @@
               "type": "clear",
               "vertical": true,
               "x": 74.433,
-              "y0": -30.0,
+              "y0": -35.0,
               "y1": 0,
               "label": "",
               "when": "open"
@@ -18598,8 +18606,8 @@
             {
               "type": "note",
               "x": 73.033,
-              "y": -16.3,
-              "label": "全拉 30",
+              "y": -18.8,
+              "label": "全拉 35",
               "anchor": "end",
               "size": 0.7,
               "when": "open"
@@ -18608,15 +18616,15 @@
               "type": "clear",
               "vertical": true,
               "x": 213.8,
-              "y0": -40.0,
+              "y0": -45.0,
               "y1": 0,
-              "label": "全拉 40",
+              "label": "全拉 45",
               "when": "open"
             },
             {
               "type": "rect",
               "x": 20.5,
-              "y": 41.2,
+              "y": 46.2,
               "w": 5.0,
               "h": 2.9,
               "fill": "#f4f3ee",
@@ -18627,7 +18635,7 @@
             {
               "type": "rect",
               "x": 53.5,
-              "y": 41.2,
+              "y": 46.2,
               "w": 5.0,
               "h": 2.9,
               "fill": "#f4f3ee",
@@ -18644,7 +18652,7 @@
                 ],
                 [
                   23.0,
-                  41.2
+                  46.2
                 ]
               ]
             },
@@ -18661,15 +18669,15 @@
                 ],
                 [
                   76.7,
-                  39.6
+                  44.6
                 ],
                 [
                   56.0,
-                  39.6
+                  44.6
                 ],
                 [
                   56.0,
-                  41.2
+                  46.2
                 ]
               ]
             },
@@ -18678,15 +18686,15 @@
               "pts": [
                 [
                   133.9,
-                  39.0
+                  44.0
                 ],
                 [
                   129.5,
-                  38.0
+                  43.0
                 ],
                 [
                   43.056,
-                  38.0
+                  43.0
                 ],
                 [
                   43.056,
@@ -18699,24 +18707,24 @@
               "pts": [
                 [
                   134.1,
-                  38.4
+                  43.4
                 ],
                 [
                   129.5,
-                  36.6
+                  41.6
                 ],
                 [
                   76.7,
-                  36.6
+                  41.6
                 ]
               ]
             },
             {
               "type": "callout",
               "x": 78.433,
-              "y": 40.0,
+              "y": 45.0,
               "lx": 79.133,
-              "ly": 49.4,
+              "ly": 54.4,
               "label": "過線",
               "size": 0.74,
               "when": "closed"
@@ -18758,63 +18766,63 @@
               "pts": [
                 [
                   80.0,
-                  34.0
+                  39.0
                 ],
                 [
                   108.5,
-                  34.0
+                  39.0
                 ],
                 [
                   108.573,
-                  34.464
+                  39.464
                 ],
                 [
                   108.786,
-                  34.882
+                  39.882
                 ],
                 [
                   109.118,
-                  35.214
+                  40.214
                 ],
                 [
                   109.536,
-                  35.427
+                  40.427
                 ],
                 [
                   110.0,
-                  35.5
+                  40.5
                 ],
                 [
                   110.464,
-                  35.427
+                  40.427
                 ],
                 [
                   110.882,
-                  35.214
+                  40.214
                 ],
                 [
                   111.214,
-                  34.882
+                  39.882
                 ],
                 [
                   111.427,
-                  34.464
+                  39.464
                 ],
                 [
                   111.5,
-                  34.0
+                  39.0
                 ],
                 [
                   140.0,
-                  34.0
+                  39.0
                 ],
                 [
                   140.0,
-                  44.0
+                  49.0
                 ],
                 [
                   80.0,
-                  44.0
+                  49.0
                 ]
               ],
               "fill": "none",
@@ -18825,7 +18833,7 @@
             {
               "type": "rect",
               "x": 80.0,
-              "y": 34.0,
+              "y": 39.0,
               "w": 60.0,
               "h": 10.0,
               "fill": "none",
@@ -18838,13 +18846,13 @@
               "type": "clear",
               "x0": 80.0,
               "x1": 140.0,
-              "y": 55.0,
+              "y": 60.0,
               "label": "60"
             },
             {
               "type": "note",
               "x": 78.0,
-              "y": 53.8,
+              "y": 58.8,
               "label": "隱藏式蓋板",
               "anchor": "end",
               "size": 0.74
@@ -18867,7 +18875,7 @@
             "closed": "平時",
             "open": "全部打開"
           },
-          "openDrop": 41
+          "openDrop": 46.0
         },
         {
           "id": "section-left",
@@ -18880,7 +18888,7 @@
           "noCeiling": true,
           "font": 2.6,
           "marginL": 1.4,
-          "depthLabel": "45",
+          "depthLabel": "50",
           "stateNames": {
             "closed": "平時",
             "open": "玩遊戲"
@@ -18889,10 +18897,10 @@
             {
               "type": "toe-light",
               "section": true,
-              "x": 35,
+              "x": 40.0,
               "y": 8,
               "p": 1.8,
-              "front": 45,
+              "front": 50.0,
               "board": 1.8,
               "a1": 10,
               "a2": 80,
@@ -18934,7 +18942,7 @@
                   18.0
                 ],
                 [
-                  17.4,
+                  22.4,
                   18.0
                 ]
               ]
@@ -18955,7 +18963,7 @@
                   22.0
                 ],
                 [
-                  17.4,
+                  22.4,
                   22.0
                 ]
               ]
@@ -18974,7 +18982,7 @@
               "type": "rect",
               "x": 13.1,
               "y": 14.8,
-              "w": 28.5,
+              "w": 33.5,
               "h": 1.2,
               "fill": "#d3c4aa",
               "stroke": "#b9a98d",
@@ -18982,7 +18990,7 @@
             },
             {
               "type": "device",
-              "x": 17.4,
+              "x": 22.4,
               "y": 16.0,
               "w": 21.6,
               "h": 8.9,
@@ -18992,7 +19000,7 @@
             },
             {
               "type": "rect",
-              "x": 43.1,
+              "x": 48.1,
               "y": 8.0,
               "w": 1.9,
               "h": 34.9,
@@ -19003,7 +19011,7 @@
             },
             {
               "type": "rect",
-              "x": 43.1,
+              "x": 48.1,
               "y": 8.0,
               "w": 1.9,
               "h": 34.9,
@@ -19015,7 +19023,7 @@
             },
             {
               "type": "rect",
-              "x": 14.5,
+              "x": 19.5,
               "y": 36.8,
               "w": 34.9,
               "h": 1.9,
@@ -19028,55 +19036,55 @@
               "type": "sweep",
               "pts": [
                 [
-                  45.0,
+                  50.0,
                   8.0
                 ],
                 [
-                  49.555,
+                  54.555,
                   8.299
                 ],
                 [
-                  54.033,
+                  59.033,
                   9.189
                 ],
                 [
-                  58.356,
+                  63.356,
                   10.657
                 ],
                 [
-                  62.45,
+                  67.45,
                   12.676
                 ],
                 [
-                  66.246,
+                  71.246,
                   15.212
                 ],
                 [
-                  69.678,
+                  74.678,
                   18.222
                 ],
                 [
-                  72.688,
+                  77.688,
                   21.654
                 ],
                 [
-                  75.224,
+                  80.224,
                   25.45
                 ],
                 [
-                  77.243,
+                  82.243,
                   29.544
                 ],
                 [
-                  78.711,
+                  83.711,
                   33.867
                 ],
                 [
-                  79.601,
+                  84.601,
                   38.345
                 ],
                 [
-                  79.9,
+                  84.9,
                   42.9
                 ]
               ],
@@ -19086,11 +19094,11 @@
               "type": "airflow",
               "pts": [
                 [
-                  90,
+                  95.0,
                   20
                 ],
                 [
-                  46.5,
+                  51.5,
                   20
                 ]
               ],
@@ -19108,9 +19116,9 @@
             },
             {
               "type": "callout",
-              "x": 19.1,
+              "x": 24.1,
               "y": 11.4,
-              "lx": 83,
+              "lx": 93,
               "ly": 11.5,
               "label": "網路設備",
               "size": 0.78,
@@ -19120,16 +19128,16 @@
               "type": "callout",
               "x": 14.2,
               "y": 31.4,
-              "lx": 83,
+              "lx": 93,
               "ly": 28.5,
               "label": "風扇",
               "size": 0.78
             },
             {
               "type": "callout",
-              "x": 44.0,
+              "x": 49.0,
               "y": 36,
-              "lx": 83,
+              "lx": 93,
               "ly": 38.5,
               "label": "翻門",
               "size": 0.78,
@@ -19137,9 +19145,9 @@
             },
             {
               "type": "callout",
-              "x": 47.0,
+              "x": 52.0,
               "y": 37.7,
-              "lx": 83,
+              "lx": 93,
               "ly": 41.5,
               "label": "翻門收起",
               "size": 0.78,
@@ -19160,7 +19168,7 @@
             },
             {
               "type": "rect",
-              "x": 39.2,
+              "x": 44.2,
               "y": 26.0,
               "w": 2.6,
               "h": 3.6,
@@ -19172,9 +19180,9 @@
             },
             {
               "type": "callout",
-              "x": 40.5,
+              "x": 45.5,
               "y": 27.8,
-              "lx": 83,
+              "lx": 93,
               "ly": 24.5,
               "label": "風扇開關",
               "size": 0.78
@@ -19184,14 +19192,14 @@
           "frame": [
             -20,
             -12,
-            100,
+            110,
             50
           ],
           "depthCuts": [
             0,
             13.1,
-            43.1,
-            45.0
+            48.1,
+            50.0
           ]
         },
         {
@@ -19205,7 +19213,7 @@
           "noCeiling": true,
           "font": 2.6,
           "marginL": 1.4,
-          "depthLabel": "45",
+          "depthLabel": "50",
           "stateNames": {
             "closed": "平時",
             "open": "拉出抽屜"
@@ -19214,10 +19222,10 @@
             {
               "type": "toe-light",
               "section": true,
-              "x": 35,
+              "x": 40.0,
               "y": 8,
               "p": 1.8,
-              "front": 45,
+              "front": 50.0,
               "board": 1.8,
               "a1": 10,
               "a2": 80,
@@ -19299,7 +19307,7 @@
               "type": "rect",
               "x": 13.1,
               "y": 10.4,
-              "w": 30.0,
+              "w": 35.0,
               "h": 17.7,
               "fill": "#ece8de",
               "stroke": "#8f9a92",
@@ -19308,7 +19316,7 @@
             },
             {
               "type": "rect",
-              "x": 43.1,
+              "x": 48.1,
               "y": 8.0,
               "w": 1.9,
               "h": 34.9,
@@ -19321,7 +19329,7 @@
               "type": "callout",
               "x": 30,
               "y": 19,
-              "lx": 83,
+              "lx": 93,
               "ly": 18.5,
               "label": "抽屜",
               "size": 0.78,
@@ -19329,9 +19337,9 @@
             },
             {
               "type": "rect",
-              "x": 43.1,
+              "x": 48.1,
               "y": 10.4,
-              "w": 30.0,
+              "w": 35.0,
               "h": 17.7,
               "fill": "#ece8de",
               "stroke": "#8f9a92",
@@ -19340,7 +19348,7 @@
             },
             {
               "type": "rect",
-              "x": 73.1,
+              "x": 83.1,
               "y": 8.0,
               "w": 1.9,
               "h": 34.9,
@@ -19351,9 +19359,9 @@
             },
             {
               "type": "callout",
-              "x": 60,
+              "x": 65.0,
               "y": 19,
-              "lx": 83,
+              "lx": 93,
               "ly": 18.5,
               "label": "抽屜",
               "size": 0.78,
@@ -19361,17 +19369,17 @@
             },
             {
               "type": "clear",
-              "x0": 45,
-              "x1": 75,
+              "x0": 50.0,
+              "x1": 85.0,
               "y": 32.5,
-              "label": "全拉 30",
+              "label": "全拉 35",
               "when": "open"
             },
             {
               "type": "callout",
               "x": 3.8,
               "y": 38.5,
-              "lx": 83,
+              "lx": 93,
               "ly": 38.5,
               "label": "插座",
               "size": 0.78
@@ -19380,7 +19388,7 @@
               "type": "callout",
               "x": 9.6,
               "y": 26.0,
-              "lx": 83,
+              "lx": 93,
               "ly": 28.5,
               "label": "走線空間",
               "size": 0.78
@@ -19431,7 +19439,7 @@
               "type": "callout",
               "x": 8.0,
               "y": 44.4,
-              "lx": 83,
+              "lx": 93,
               "ly": 46.5,
               "label": "隱藏式蓋板",
               "size": 0.78
@@ -19441,13 +19449,13 @@
           "depthCuts": [
             0,
             13.1,
-            43.1,
-            45.0
+            48.1,
+            50.0
           ],
           "frame": [
             -20,
             -12,
-            100,
+            110,
             50
           ]
         },
@@ -19485,7 +19493,7 @@
               "type": "rect",
               "x": 0,
               "y": 0,
-              "w": 35.0,
+              "w": 40.0,
               "h": 8,
               "fill": "#c5cac1",
               "stroke": "#7f8c84",
@@ -19495,7 +19503,7 @@
               "type": "rect",
               "x": 0,
               "y": 8.0,
-              "w": 45.0,
+              "w": 50.0,
               "h": 35.2,
               "fill": "#fbfaf5",
               "stroke": "#2f443c",
@@ -19503,7 +19511,7 @@
             },
             {
               "type": "lc-end",
-              "x": 37.5,
+              "x": 42.5,
               "y": 8.0,
               "w": 7.5,
               "h": 35.2,
@@ -19513,7 +19521,7 @@
               "type": "rect",
               "x": 0,
               "y": 43.2,
-              "w": 45.0,
+              "w": 50.0,
               "h": 1.8,
               "fill": "#efe6d6",
               "stroke": "#2f443c",
@@ -19521,7 +19529,7 @@
             },
             {
               "type": "toe-light",
-              "x": 35.0,
+              "x": 40.0,
               "w": 10,
               "y": 8,
               "p": 1.2
@@ -19530,7 +19538,7 @@
               "type": "rect",
               "x": 0,
               "y": 8.0,
-              "w": 37.5,
+              "w": 42.5,
               "h": 35.2,
               "fill": "#ece3cf",
               "stroke": "#2f443c",
@@ -19540,7 +19548,7 @@
               "type": "rect",
               "x": 1.1,
               "y": 8.0,
-              "w": 36.4,
+              "w": 41.4,
               "h": 34.9,
               "fill": "#2d322f",
               "stroke": "none"
@@ -19549,14 +19557,14 @@
               "type": "rect",
               "x": 0,
               "y": 42.9,
-              "w": 37.5,
+              "w": 42.5,
               "h": 0.3,
               "fill": "#8f9a92",
               "stroke": "none"
             },
             {
               "type": "rect",
-              "x": 2.3,
+              "x": 3.2,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19566,7 +19574,7 @@
             },
             {
               "type": "rect",
-              "x": 5.5,
+              "x": 6.4,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19576,7 +19584,7 @@
             },
             {
               "type": "rect",
-              "x": 8.7,
+              "x": 9.6,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19586,7 +19594,7 @@
             },
             {
               "type": "rect",
-              "x": 11.9,
+              "x": 12.8,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19596,7 +19604,7 @@
             },
             {
               "type": "rect",
-              "x": 15.1,
+              "x": 16.0,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19606,7 +19614,7 @@
             },
             {
               "type": "rect",
-              "x": 18.3,
+              "x": 19.2,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19616,7 +19624,7 @@
             },
             {
               "type": "rect",
-              "x": 21.5,
+              "x": 22.4,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19626,7 +19634,7 @@
             },
             {
               "type": "rect",
-              "x": 24.7,
+              "x": 25.6,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19636,7 +19644,7 @@
             },
             {
               "type": "rect",
-              "x": 27.9,
+              "x": 28.8,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19646,7 +19654,7 @@
             },
             {
               "type": "rect",
-              "x": 31.1,
+              "x": 32.0,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19656,7 +19664,17 @@
             },
             {
               "type": "rect",
-              "x": 34.3,
+              "x": 35.2,
+              "y": 8.0,
+              "w": 2.0,
+              "h": 34.9,
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "sw": 0.06
+            },
+            {
+              "type": "rect",
+              "x": 38.4,
               "y": 8.0,
               "w": 2.0,
               "h": 34.9,
@@ -19688,7 +19706,7 @@
               "type": "callout",
               "x": 14.4,
               "y": 35.6,
-              "lx": 52,
+              "lx": 57.0,
               "ly": 30,
               "label": "風扇",
               "size": 0.78
@@ -19697,7 +19715,7 @@
               "type": "callout",
               "x": 34.4,
               "y": 14.0,
-              "lx": 52,
+              "lx": 57.0,
               "ly": 13.5,
               "label": "整片木格柵",
               "size": 0.78
@@ -19705,9 +19723,9 @@
             {
               "type": "clear",
               "x0": 0,
-              "x1": 45,
+              "x1": 50,
               "y": -8.84,
-              "label": "45"
+              "label": "50"
             },
             {
               "type": "vchain",
@@ -22217,8 +22235,8 @@
     "console-gaming": {
       "title": "電視櫃：三格 220",
       "updated": "2026-11-29",
-      "summary": "三格 220 × 45 × 45；左格翻門放 PS5 Pro、Switch 2 與網路設備。",
-      "body": "- 左格翻門：Knape & Vogt 8070PEZ-16\n- 抽屜：Blum LEGRABOX pure C 高＋BLUMOTION（中格 NL 300、右格 NL 400），Blum AMBIA-LINE 分隔\n- 左側板排風：Noctua NF-A14 5V PWM（USB）",
+      "summary": "三格 220 × 50 × 45；左格翻門放 PS5 Pro、Switch 2 與網路設備。",
+      "body": "- 左格翻門：Knape & Vogt 8070PEZ-16\n- 抽屜：Blum LEGRABOX pure C 高＋BLUMOTION（中格 NL 350、右格 NL 450），Blum AMBIA-LINE 分隔\n- 左側板排風：Noctua NF-A14 5V PWM（USB）",
       "sources": [
         {
           "title": "Noctua NF-A14 5V PWM 規格",
