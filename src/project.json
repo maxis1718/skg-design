@@ -16104,6 +16104,1247 @@
       },
       "views": [
         {
+          "id": "3d",
+          "name": "3D",
+          "kind": "svg",
+          "viewBox": [
+            -39.7,
+            -136.8,
+            265.5,
+            165.1
+          ],
+          "stateNames": {
+            "closed": "平時",
+            "open": "全部打開"
+          },
+          "aria": "電視櫃 3D",
+          "items": [
+            {
+              "el": "path",
+              "d": "M-35.72 -16.74L174.60 -88.32L174.60 -132.77L-35.72 -61.19Z",
+              "fill": "#f1efe8",
+              "stroke": "#c9cfc9",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M11.44 24.36L221.76 -47.21L174.60 -88.32L-35.72 -16.74Z",
+              "fill": "#f6f4ee",
+              "stroke": "none",
+              "stroke-width": 0,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-35.72 -16.74L174.60 -88.32",
+              "fill": "none",
+              "stroke": "#c9cfc9",
+              "stroke-width": 0.25,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-2.76 -12.19L178.73 -73.96L160.18 -90.12L-21.30 -28.36Z",
+              "fill": "#c5cac1",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-2.76 -5.48L178.73 -67.25L178.73 -73.96L-2.76 -12.19Z",
+              "fill": "#c5cac1",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-2.76 -5.48L-21.30 -21.65L-21.30 -28.36L-2.76 -12.19Z",
+              "fill": "#b7bcb3",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M100.09 -70.03L162.15 -91.15L162.15 -119.16L100.09 -98.04Z",
+              "fill": "#ddd6c8",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M122.98 -50.07L185.04 -71.19L162.15 -91.15L100.09 -70.03Z",
+              "fill": "#e6dfd1",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M184.04 -72.07L162.15 -91.15L162.15 -119.16L184.04 -100.08Z",
+              "fill": "#d2cbbe",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M120.45 -50.43L121.97 -50.95L121.97 -78.96L120.45 -78.44Z",
+              "fill": "#d3c4aa",
+              "stroke": "#55695f",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M50.37 -45.85L104.55 -64.29L104.55 -92.30L50.37 -73.86Z",
+              "fill": "#ddd6c8",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M67.28 -31.12L121.45 -49.55L104.55 -64.29L50.37 -45.85Z",
+              "fill": "#e6dfd1",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M120.45 -50.43L104.55 -64.29L104.55 -92.30L120.45 -78.44Z",
+              "fill": "#d2cbbe",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M64.74 -31.47L66.27 -31.99L66.27 -60.00L64.74 -59.49Z",
+              "fill": "#d3c4aa",
+              "stroke": "#55695f",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M-15.38 -23.47L48.85 -45.33L48.85 -73.34L-15.38 -51.48Z",
+              "fill": "#ddd6c8",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M1.53 -8.74L65.75 -30.60L48.85 -45.33L-15.38 -23.47Z",
+              "fill": "#e6dfd1",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M64.74 -31.47L48.85 -45.33L48.85 -73.34L64.74 -59.49Z",
+              "fill": "#d2cbbe",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M23.03 -31.67L35.07 -35.77L29.24 -40.85L17.20 -36.75Z",
+              "fill": "#eef0ec",
+              "stroke": "#5b6b8a",
+              "stroke-width": 0.22,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M23.03 -29.16L35.07 -33.26L35.07 -35.77L23.03 -31.67Z",
+              "fill": "#e2e5e0",
+              "stroke": "#5b6b8a",
+              "stroke-width": 0.22,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M23.03 -29.16L17.20 -34.24L17.20 -36.75L23.03 -31.67Z",
+              "fill": "#d9ddd7",
+              "stroke": "#5b6b8a",
+              "stroke-width": 0.22,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M6.07 -26.07L19.97 -30.80L14.14 -35.88L0.24 -31.15Z",
+              "fill": "#eef0ec",
+              "stroke": "#5b6b8a",
+              "stroke-width": 0.22,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M6.07 -23.38L19.97 -28.12L19.97 -30.80L6.07 -26.07Z",
+              "fill": "#e2e5e0",
+              "stroke": "#5b6b8a",
+              "stroke-width": 0.22,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M6.07 -23.38L0.24 -28.47L0.24 -31.15L6.07 -26.07Z",
+              "fill": "#d9ddd7",
+              "stroke": "#5b6b8a",
+              "stroke-width": 0.22,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M47.05 -30.61L48.57 -31.13L33.47 -44.29L31.94 -43.77Z",
+              "fill": "#d3c4aa",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M47.05 -26.41L48.57 -26.93L48.57 -31.13L47.05 -30.61Z",
+              "fill": "#d3c4aa",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M47.05 -26.41L31.94 -39.58L31.94 -43.77L47.05 -30.61Z",
+              "fill": "#c2b49c",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M12.95 -19.00L14.48 -19.52L-0.62 -32.69L-2.15 -32.17Z",
+              "fill": "#d3c4aa",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M12.95 -14.81L14.48 -15.33L14.48 -19.52L12.95 -19.00Z",
+              "fill": "#d3c4aa",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M12.95 -14.81L-2.15 -27.97L-2.15 -32.17L12.95 -19.00Z",
+              "fill": "#c2b49c",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M12.95 -20.01L48.57 -32.13L33.47 -45.30L-2.15 -33.17Z",
+              "fill": "#d3c4aa",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M12.95 -19.00L48.57 -31.13L48.57 -32.13L12.95 -20.01Z",
+              "fill": "#c8baa2",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M12.95 -19.00L-2.15 -32.17L-2.15 -33.17L12.95 -20.01Z",
+              "fill": "#beb099",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M57.39 -40.61L61.72 -42.08L51.07 -51.36L46.74 -49.89Z",
+              "fill": "#5d6862",
+              "stroke": "#2c3330",
+              "stroke-width": 0.22,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M57.39 -30.96L61.72 -32.43L61.72 -42.08L57.39 -40.61Z",
+              "fill": "#4b5751",
+              "stroke": "#2c3330",
+              "stroke-width": 0.22,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M57.39 -30.96L46.74 -40.25L46.74 -49.89L57.39 -40.61Z",
+              "fill": "#434e49",
+              "stroke": "#2c3330",
+              "stroke-width": 0.22,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M58.38 -43.49L60.93 -44.36L50.33 -53.60L47.78 -52.73Z",
+              "fill": "#3a423e",
+              "stroke": "#1f2522",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M58.38 -33.76L60.93 -34.63L60.93 -44.36L58.38 -43.49Z",
+              "fill": "#2c3330",
+              "stroke": "#1f2522",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M58.38 -33.76L47.78 -43.00L47.78 -52.73L58.38 -43.49Z",
+              "fill": "#2c3330",
+              "stroke": "#1f2522",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M47.78 -52.73L50.33 -53.60L48.42 -55.26L45.88 -54.39Z",
+              "fill": "#3a423e",
+              "stroke": "#1f2522",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M47.78 -43.00L50.33 -43.87L50.33 -53.60L47.78 -52.73Z",
+              "fill": "#2c3330",
+              "stroke": "#1f2522",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M47.78 -43.00L45.88 -44.66L45.88 -54.39L47.78 -52.73Z",
+              "fill": "#33403f",
+              "stroke": "#1f2522",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M60.29 -41.83L62.84 -42.70L60.93 -44.36L58.38 -43.49Z",
+              "fill": "#e06a6a",
+              "stroke": "#1f2522",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M60.29 -32.10L62.84 -32.97L62.84 -42.70L60.29 -41.83Z",
+              "fill": "#d64d4d",
+              "stroke": "#1f2522",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M60.29 -32.10L58.38 -33.76L58.38 -43.49L60.29 -41.83Z",
+              "fill": "#c94444",
+              "stroke": "#1f2522",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M13.46 -28.68L46.37 -39.87L34.92 -49.85L2.02 -38.65Z",
+              "fill": "#f7f6f1",
+              "stroke": "#55695f",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M13.46 -21.21L46.37 -32.41L46.37 -39.87L13.46 -28.68Z",
+              "fill": "#eeede7",
+              "stroke": "#55695f",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M13.46 -21.21L2.02 -31.19L2.02 -38.65L13.46 -28.68Z",
+              "fill": "#e4e3dc",
+              "stroke": "#55695f",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M13.46 -24.35L46.37 -35.55L46.37 -36.74L13.46 -25.54Z",
+              "fill": "#2c3330",
+              "stroke": "none",
+              "stroke-width": 0,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M13.46 -24.35L2.02 -34.32L2.02 -35.52L13.46 -25.54Z",
+              "fill": "#2c3330",
+              "stroke": "none",
+              "stroke-width": 0,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M6.61 -34.71L64.23 -54.31L48.06 -68.40L-9.55 -48.80Z",
+              "fill": "#fbfaf5",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M6.61 -33.11L64.23 -52.72L64.23 -54.31L6.61 -34.71Z",
+              "fill": "#fbfaf5",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M6.61 -33.11L-9.55 -47.20L-9.55 -48.80L6.61 -34.71Z",
+              "fill": "#ecebe6",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M6.36 -8.87L180.21 -68.04L180.21 -97.56L6.36 -38.40Z",
+              "fill": "#b9b2a3",
+              "stroke": "none",
+              "stroke-width": 0,
+              "stroke-linejoin": "round",
+              "when": "closed"
+            },
+            {
+              "el": "path",
+              "d": "M6.36 -8.87L180.21 -68.04L180.21 -69.55L6.36 -10.38Z",
+              "fill": "#d3c4aa",
+              "stroke": "#55695f",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M-3.97 -10.17L-23.85 -27.49L-23.85 -57.02L-3.97 -39.69Z",
+              "fill": "#ece3cf",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.97 -10.17L-23.26 -26.99L-23.26 -56.26L-3.97 -39.44Z",
+              "fill": "#2d322f",
+              "stroke": "none",
+              "stroke-width": 0,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-21.57 -25.51L-22.63 -26.43L-22.63 -55.70L-21.57 -54.78Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-19.87 -24.03L-20.93 -24.95L-20.93 -54.22L-19.87 -53.30Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-18.18 -22.55L-19.24 -23.48L-19.24 -52.75L-18.18 -51.82Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-16.48 -21.07L-17.54 -22.00L-17.54 -51.27L-16.48 -50.34Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-14.78 -19.60L-15.84 -20.52L-15.84 -49.79L-14.78 -48.87Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-13.09 -18.12L-14.15 -19.04L-14.15 -48.31L-13.09 -47.39Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-11.39 -16.64L-12.45 -17.56L-12.45 -46.83L-11.39 -45.91Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-9.70 -15.16L-10.76 -16.09L-10.76 -45.36L-9.70 -44.43Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-8.00 -13.68L-9.06 -14.61L-9.06 -43.88L-8.00 -42.95Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-6.31 -12.21L-7.37 -13.13L-7.37 -42.40L-6.31 -41.48Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-4.61 -10.73L-5.67 -11.65L-5.67 -40.92L-4.61 -40.00Z",
+              "fill": "#e3d6bb",
+              "stroke": "#c4b08c",
+              "stroke-width": 0.08,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.97 -10.17L-3.27 -9.66L-3.27 -39.18L-3.97 -39.69Z",
+              "fill": "#e4e3de",
+              "stroke": "#e4e3de",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.27 -9.66L-2.43 -9.21L-2.43 -38.73L-3.27 -39.18Z",
+              "fill": "#e8e7e2",
+              "stroke": "#e8e7e2",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-2.43 -9.21L-1.48 -8.84L-1.48 -38.36L-2.43 -38.73Z",
+              "fill": "#ebebe6",
+              "stroke": "#ebebe6",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-1.48 -8.84L-0.42 -8.55L-0.42 -38.07L-1.48 -38.36Z",
+              "fill": "#efeee9",
+              "stroke": "#efeee9",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-0.42 -8.55L0.70 -8.36L0.70 -37.88L-0.42 -38.07Z",
+              "fill": "#f2f1ec",
+              "stroke": "#f2f1ec",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M0.70 -8.36L1.86 -8.26L1.86 -37.78L0.70 -37.88Z",
+              "fill": "#f5f4ef",
+              "stroke": "#f5f4ef",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M1.86 -8.26L3.04 -8.27L3.04 -37.79L1.86 -37.78Z",
+              "fill": "#f7f6f1",
+              "stroke": "#f7f6f1",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M3.04 -8.27L4.20 -8.37L4.20 -37.90L3.04 -37.79Z",
+              "fill": "#f9f8f3",
+              "stroke": "#f9f8f3",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M4.20 -8.37L5.32 -8.58L5.32 -38.10L4.20 -37.90Z",
+              "fill": "#faf9f4",
+              "stroke": "#faf9f4",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M5.32 -8.58L6.36 -8.87L6.36 -38.40L5.32 -38.10Z",
+              "fill": "#fbfaf5",
+              "stroke": "#fbfaf5",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.97 -39.69L-3.27 -39.18L-3.27 -39.18L-2.43 -38.73L-2.43 -38.73L-1.48 -38.36L-1.48 -38.36L-0.42 -38.07L-0.42 -38.07L0.70 -37.88L0.70 -37.88L1.86 -37.78L1.86 -37.78L3.04 -37.79L3.04 -37.79L4.20 -37.90L4.20 -37.90L5.32 -38.10L5.32 -38.10L6.36 -38.40",
+              "fill": "none",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.97 -10.17L-3.27 -9.66L-3.27 -9.66L-2.43 -9.21L-2.43 -9.21L-1.48 -8.84L-1.48 -8.84L-0.42 -8.55L-0.42 -8.55L0.70 -8.36L0.70 -8.36L1.86 -8.26L1.86 -8.26L3.04 -8.27L3.04 -8.27L4.20 -8.37L4.20 -8.37L5.32 -8.58L5.32 -8.58L6.36 -8.87",
+              "fill": "none",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M180.21 -68.04L181.16 -68.42L181.16 -97.94L180.21 -97.56Z",
+              "fill": "#fbfaf5",
+              "stroke": "#fbfaf5",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M181.16 -68.42L181.98 -68.88L181.98 -98.40L181.16 -97.94Z",
+              "fill": "#faf9f4",
+              "stroke": "#faf9f4",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M181.98 -68.88L182.66 -69.40L182.66 -98.92L181.98 -98.40Z",
+              "fill": "#f9f8f3",
+              "stroke": "#f9f8f3",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M182.66 -69.40L183.19 -69.97L183.19 -99.50L182.66 -98.92Z",
+              "fill": "#f7f6f1",
+              "stroke": "#f7f6f1",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M183.19 -69.97L183.54 -70.59L183.54 -100.11L183.19 -99.50Z",
+              "fill": "#f5f4ef",
+              "stroke": "#f5f4ef",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M183.54 -70.59L183.72 -71.22L183.72 -100.74L183.54 -100.11Z",
+              "fill": "#f2f1ec",
+              "stroke": "#f2f1ec",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M180.21 -97.56L181.16 -97.94L181.16 -97.94L181.98 -98.40L181.98 -98.40L182.66 -98.92L182.66 -98.92L183.19 -99.50L183.19 -99.50L183.54 -100.11L183.54 -100.11L183.72 -100.74",
+              "fill": "none",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M180.21 -68.04L181.16 -68.42L181.16 -68.42L181.98 -68.88L181.98 -68.88L182.66 -69.40L182.66 -69.40L183.19 -69.97L183.19 -69.97L183.54 -70.59L183.54 -70.59L183.72 -71.22",
+              "fill": "none",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M6.36 -38.40L180.21 -97.56L180.21 -99.07L6.36 -39.90Z",
+              "fill": "#efe6d6",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.97 -39.69L-23.85 -57.02L-23.85 -58.52L-3.97 -41.20Z",
+              "fill": "#e3dacb",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.97 -39.69L-3.27 -39.18L-3.27 -40.69L-3.97 -41.20Z",
+              "fill": "#d9d1c2",
+              "stroke": "#d9d1c2",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.27 -39.18L-2.43 -38.73L-2.43 -40.24L-3.27 -40.69Z",
+              "fill": "#ddd4c6",
+              "stroke": "#ddd4c6",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-2.43 -38.73L-1.48 -38.36L-1.48 -39.87L-2.43 -40.24Z",
+              "fill": "#e0d8c9",
+              "stroke": "#e0d8c9",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-1.48 -38.36L-0.42 -38.07L-0.42 -39.58L-1.48 -39.87Z",
+              "fill": "#e4dbcc",
+              "stroke": "#e4dbcc",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-0.42 -38.07L0.70 -37.88L0.70 -39.39L-0.42 -39.58Z",
+              "fill": "#e7dece",
+              "stroke": "#e7dece",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M0.70 -37.88L1.86 -37.78L1.86 -39.29L0.70 -39.39Z",
+              "fill": "#e9e0d1",
+              "stroke": "#e9e0d1",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M1.86 -37.78L3.04 -37.79L3.04 -39.30L1.86 -39.29Z",
+              "fill": "#ebe3d3",
+              "stroke": "#ebe3d3",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M3.04 -37.79L4.20 -37.90L4.20 -39.41L3.04 -39.30Z",
+              "fill": "#ede4d4",
+              "stroke": "#ede4d4",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M4.20 -37.90L5.32 -38.10L5.32 -39.61L4.20 -39.41Z",
+              "fill": "#eee5d5",
+              "stroke": "#eee5d5",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M5.32 -38.10L6.36 -38.40L6.36 -39.90L5.32 -39.61Z",
+              "fill": "#efe6d6",
+              "stroke": "#efe6d6",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.97 -41.20L-3.27 -40.69L-3.27 -40.69L-2.43 -40.24L-2.43 -40.24L-1.48 -39.87L-1.48 -39.87L-0.42 -39.58L-0.42 -39.58L0.70 -39.39L0.70 -39.39L1.86 -39.29L1.86 -39.29L3.04 -39.30L3.04 -39.30L4.20 -39.41L4.20 -39.41L5.32 -39.61L5.32 -39.61L6.36 -39.90",
+              "fill": "none",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.97 -39.69L-3.27 -39.18L-3.27 -39.18L-2.43 -38.73L-2.43 -38.73L-1.48 -38.36L-1.48 -38.36L-0.42 -38.07L-0.42 -38.07L0.70 -37.88L0.70 -37.88L1.86 -37.78L1.86 -37.78L3.04 -37.79L3.04 -37.79L4.20 -37.90L4.20 -37.90L5.32 -38.10L5.32 -38.10L6.36 -38.40",
+              "fill": "none",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M180.21 -97.56L181.16 -97.94L181.16 -99.45L180.21 -99.07Z",
+              "fill": "#efe6d6",
+              "stroke": "#efe6d6",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M181.16 -97.94L181.98 -98.40L181.98 -99.91L181.16 -99.45Z",
+              "fill": "#eee5d5",
+              "stroke": "#eee5d5",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M181.98 -98.40L182.66 -98.92L182.66 -100.43L181.98 -99.91Z",
+              "fill": "#ede4d4",
+              "stroke": "#ede4d4",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M182.66 -98.92L183.19 -99.50L183.19 -101.00L182.66 -100.43Z",
+              "fill": "#ebe3d3",
+              "stroke": "#ebe3d3",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M183.19 -99.50L183.54 -100.11L183.54 -101.62L183.19 -101.00Z",
+              "fill": "#e9e0d1",
+              "stroke": "#e9e0d1",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M183.54 -100.11L183.72 -100.74L183.72 -102.25L183.54 -101.62Z",
+              "fill": "#e7dece",
+              "stroke": "#e7dece",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M180.21 -99.07L181.16 -99.45L181.16 -99.45L181.98 -99.91L181.98 -99.91L182.66 -100.43L182.66 -100.43L183.19 -101.00L183.19 -101.00L183.54 -101.62L183.54 -101.62L183.72 -102.25",
+              "fill": "none",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M180.21 -97.56L181.16 -97.94L181.16 -97.94L181.98 -98.40L181.98 -98.40L182.66 -98.92L182.66 -98.92L183.19 -99.50L183.19 -99.50L183.54 -100.11L183.54 -100.11L183.72 -100.74",
+              "fill": "none",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-23.85 -58.52L-3.97 -41.20L-3.27 -40.69L-2.43 -40.24L-1.48 -39.87L-0.42 -39.58L0.70 -39.39L1.86 -39.29L3.04 -39.30L4.20 -39.41L5.32 -39.61L6.36 -39.90L180.21 -99.07L181.16 -99.45L181.98 -99.91L182.66 -100.43L183.19 -101.00L183.54 -101.62L183.72 -102.25L183.71 -102.89L183.51 -103.52L183.14 -104.13L182.60 -104.70L162.72 -122.02Z",
+              "fill": "#efe6d6",
+              "stroke": "#2f443c",
+              "stroke-width": 0.35,
+              "stroke-linejoin": "round"
+            },
+            {
+              "el": "path",
+              "d": "M49.83 -76.53L74.00 -84.76L73.81 -84.99L73.77 -85.25L73.88 -85.50L74.12 -85.72L74.47 -85.88L74.91 -85.98L75.37 -86.01L75.83 -85.95L76.23 -85.82L76.54 -85.62L100.71 -93.85L95.41 -98.47L44.53 -81.15L49.83 -76.53",
+              "fill": "none",
+              "stroke": "#2f443c",
+              "stroke-width": 0.25,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M-3.97 -10.17L-23.85 -27.49",
+              "fill": "none",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linecap": "round"
+            },
+            {
+              "el": "path",
+              "d": "M6.61 -9.09L64.23 -28.69L64.23 -56.49L6.61 -36.89Z",
+              "fill": "#fbfaf5",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linejoin": "round",
+              "when": "closed"
+            },
+            {
+              "el": "path",
+              "d": "M6.61 -36.89L64.23 -56.49L63.22 -57.37L5.61 -37.77Z",
+              "fill": "#e6e2d8",
+              "stroke": "#2f443c",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "closed"
+            },
+            {
+              "el": "path",
+              "d": "M64.48 -28.78L122.09 -48.39L122.09 -76.19L64.48 -56.58Z",
+              "fill": "#fbfaf5",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linejoin": "round",
+              "when": "closed"
+            },
+            {
+              "el": "path",
+              "d": "M64.48 -56.58L122.09 -76.19L121.08 -77.07L63.47 -57.46Z",
+              "fill": "#e6e2d8",
+              "stroke": "#2f443c",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "closed"
+            },
+            {
+              "el": "path",
+              "d": "M122.35 -48.47L179.96 -68.08L179.96 -95.88L122.35 -76.27Z",
+              "fill": "#fbfaf5",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linejoin": "round",
+              "when": "closed"
+            },
+            {
+              "el": "path",
+              "d": "M122.35 -76.27L179.96 -95.88L178.95 -96.76L121.34 -77.15Z",
+              "fill": "#e6e2d8",
+              "stroke": "#2f443c",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "closed"
+            },
+            {
+              "el": "path",
+              "d": "M124.73 -51.62L177.72 -69.65L177.72 -84.50L124.73 -66.47Z",
+              "fill": "#e6e8e3",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M145.29 -34.20L198.28 -52.24L177.08 -70.71L124.10 -52.68Z",
+              "fill": "#f3efe6",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M197.26 -51.39L176.07 -69.86L176.07 -84.71L197.26 -66.23Z",
+              "fill": "#dadcd8",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M170.37 -50.02L170.88 -50.19L151.48 -67.10L150.97 -66.93Z",
+              "fill": "#d9cdb5",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M170.37 -44.15L170.88 -44.32L170.88 -50.19L170.37 -50.02Z",
+              "fill": "#d3c4aa",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M170.37 -44.15L150.97 -61.05L150.97 -66.93L170.37 -50.02Z",
+              "fill": "#c9b99c",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M145.29 -33.70L124.10 -52.18L124.10 -67.02L145.29 -48.55Z",
+              "fill": "#dfe2dc",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M145.29 -48.55L124.10 -67.02L125.11 -67.37L146.31 -48.89Z",
+              "fill": "#f4f5f2",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M143.54 -30.00L201.15 -49.60L201.15 -77.41L143.54 -57.80Z",
+              "fill": "#fbfaf5",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M143.54 -57.80L201.15 -77.41L200.15 -78.28L142.54 -58.68Z",
+              "fill": "#e6e2d8",
+              "stroke": "#2f443c",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M143.54 -30.00L142.54 -30.88L142.54 -58.68L143.54 -57.80Z",
+              "fill": "#e7e6e1",
+              "stroke": "#2f443c",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M69.02 -32.66L118.96 -49.66L118.96 -64.50L69.02 -47.51Z",
+              "fill": "#e6e8e3",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M84.29 -19.86L134.22 -36.86L118.32 -50.71L68.39 -33.72Z",
+              "fill": "#f3efe6",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M133.20 -36.01L117.30 -49.86L117.30 -64.71L133.20 -50.85Z",
+              "fill": "#dadcd8",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M107.83 -35.16L108.34 -35.33L94.25 -47.62L93.74 -47.45Z",
+              "fill": "#d9cdb5",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M107.83 -29.29L108.34 -29.46L108.34 -35.33L107.83 -35.16Z",
+              "fill": "#d3c4aa",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M107.83 -29.29L93.74 -41.58L93.74 -47.45L107.83 -35.16Z",
+              "fill": "#c9b99c",
+              "stroke": "#b9a98d",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M84.29 -19.36L68.39 -33.22L68.39 -48.06L84.29 -34.21Z",
+              "fill": "#dfe2dc",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.25,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M84.29 -34.21L68.39 -48.06L69.41 -48.41L85.30 -34.55Z",
+              "fill": "#f4f5f2",
+              "stroke": "#7f8c84",
+              "stroke-width": 0.15,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M80.38 -14.92L137.99 -34.53L137.99 -62.33L80.38 -42.72Z",
+              "fill": "#fbfaf5",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M80.38 -42.72L137.99 -62.33L136.98 -63.21L79.37 -43.60Z",
+              "fill": "#e6e2d8",
+              "stroke": "#2f443c",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M80.38 -14.92L79.37 -15.80L79.37 -43.60L80.38 -42.72Z",
+              "fill": "#e7e6e1",
+              "stroke": "#2f443c",
+              "stroke-width": 0.2,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M8.95 -32.68L66.56 -52.28L64.23 -54.31L6.61 -34.71Z",
+              "fill": "#fbfaf5",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M8.95 -31.08L66.56 -50.69L66.56 -52.28L8.95 -32.68Z",
+              "fill": "#fbfaf5",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linejoin": "round",
+              "when": "open"
+            },
+            {
+              "el": "path",
+              "d": "M8.95 -31.08L6.61 -33.11L6.61 -34.71L8.95 -32.68Z",
+              "fill": "#ecebe6",
+              "stroke": "#2f443c",
+              "stroke-width": 0.3,
+              "stroke-linejoin": "round",
+              "when": "open"
+            }
+          ]
+        },
+        {
           "id": "wall",
           "name": "電視牆",
           "kind": "front",
