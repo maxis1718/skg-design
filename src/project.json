@@ -683,7 +683,7 @@
       "english": "Kitchen",
       "number": "02",
       "focus": "檯面代碼、laminate 與家電尺寸",
-      "key": "LG 電磁爐、Franke 水槽已買 · 櫃 Cashmere"
+      "key": "LG 電磁爐、Franke 水槽已買 · 櫃 Warm Cream"
     },
     {
       "id": "master",
@@ -5075,7 +5075,7 @@
             },
             {
               "label": "門板",
-              "value": "Ultra Matt Cashmere ES1-7011 UM laminate · 無把手"
+              "value": "Ultra Matt Warm Cream ES1-7008 UM laminate · 無把手"
             },
             {
               "label": "爐具",
@@ -9641,7 +9641,7 @@
         {
           "zone": "門板（全廚房一致）",
           "h": "無把手",
-          "note": "Ultra Matt Cashmere ES1-7011 UM；內部 MIDORI 1600 Light Grey"
+          "note": "Ultra Matt Warm Cream ES1-7008 UM；內部 MIDORI 1600 Light Grey"
         },
         {
           "zone": "外窗",
@@ -21705,10 +21705,18 @@
       ]
     },
     {
-      "text": "📌 廚房櫃外 laminate：Ultra Matt Cashmere ES1-7011 UM",
+      "text": "📌 廚房櫃外、鋼琴背板上半 laminate：Ultra Matt Warm Cream ES1-7008 UM",
       "go": [
         {
           "photo": "kitchen-ext"
+        }
+      ]
+    },
+    {
+      "text": "📌 鋼琴背板下半：FWPC 031 Stoffa Grigo",
+      "go": [
+        {
+          "photo": "piano-back-lower"
         }
       ]
     },
@@ -21974,7 +21982,7 @@
     {
       "id": "todo-floor-laminate",
       "room": "floor",
-      "text": "laminate 已定：衣櫃 EDL Itaca Kin ELS 8120D；廚房櫃外 Ultra Matt Cashmere ES1-7011 UM、內 MIDORI 1600 Light Grey；鏡櫃內 MIDORI 8118 Roman Woven",
+      "text": "laminate 已定：衣櫃 EDL Itaca Kin ELS 8120D；廚房櫃外 Ultra Matt Warm Cream ES1-7008 UM、內 MIDORI 1600 Light Grey；鏡櫃內 MIDORI 8118 Roman Woven",
       "status": "done",
       "kind": "reno",
       "priority": 1
@@ -23667,20 +23675,34 @@
     },
     {
       "id": "kitchen-ext",
-      "label": "廚房櫃外部",
-      "img": "finishes/ultramatt-cashmere-es1-7011um-v2.jpg",
+      "label": "廚房櫃外部、鋼琴背板上半",
+      "img": "finishes/ultramatt-warm-cream-es1-7008um.jpg",
       "objects": [
         "kitchen-upper-worktop",
         "kitchen-lower-worktop",
         "kitchen-sink",
         "kitchen-oven",
         "kitchen-hob",
-        "appliance-tower"
+        "appliance-tower",
+        "piano"
       ],
       "rooms": [
-        "kitchen"
+        "kitchen",
+        "living"
       ],
-      "spec": "Ultra Matt Cashmere ES1-7011 UM"
+      "spec": "Ultra Matt Warm Cream ES1-7008 UM"
+    },
+    {
+      "id": "piano-back-lower",
+      "label": "鋼琴背板下半",
+      "img": "finishes/fwpc-031-stoffa-grigo.jpg",
+      "objects": [
+        "piano"
+      ],
+      "rooms": [
+        "living"
+      ],
+      "spec": "FWPC 031 Stoffa Grigo"
     },
     {
       "id": "kitchen-int",
