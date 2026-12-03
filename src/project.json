@@ -846,7 +846,7 @@
           },
           {
             "label": "床",
-            "value": "167 × 90 · Natty Bedside Bed（試放）"
+            "value": "160 × 80"
           },
           {
             "label": "清淨機",
@@ -857,7 +857,7 @@
         "clearances": [],
         "build": []
       },
-      "key": "Natty 床試放在窗邊"
+      "key": "床 160 × 80 在窗邊"
     },
     {
       "id": "study",
@@ -3953,31 +3953,28 @@
       "id": "kid-bed",
       "code": "KID-03",
       "room_id": "kid",
-      "name": "言言的床 · Natty Bedside Bed",
+      "name": "言言的床",
       "bounds_pt": [
         273.36,
         149.01,
-        320.7,
-        174.52
+        318.714,
+        171.687
       ],
       "dimensions": {
         "w": {
-          "cm": 167,
+          "cm": 160,
           "status": "design"
         },
         "d": {
-          "cm": 90,
+          "cm": 80,
           "status": "design"
         }
       },
       "actual": {
-        "w": 167,
-        "d": 90,
-        "h": 68.5,
-        "brand": "Little Kingdom by Unisprings",
-        "model": "Natty Bedside Bed (AUS) Single"
+        "w": 160,
+        "d": 80
       },
-      "source_note": "167 × 90 × 68.5，床墊 160 × 79\n長邊沿窗、離窗 15；可拆側護欄",
+      "source_note": "160 × 80",
       "status": "user-design"
     }
   ],
