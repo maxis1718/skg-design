@@ -1171,7 +1171,7 @@
         "items": [
           {
             "label": "鏡櫃",
-            "value": "197.7 寬 · 深 19 · 115–237，3 門",
+            "value": "195 寬 · 深 19 · 115–237",
             "object": "bath1-mirror-cabinet"
           }
         ],
@@ -1183,7 +1183,7 @@
         ],
         "build": []
       },
-      "key": "3 門鏡櫃到頂"
+      "key": "鏡櫃到頂 · 分片 A／B／C"
     },
     {
       "id": "bath2",
@@ -7787,7 +7787,7 @@
       ],
       "units": {
         "fill-l": {
-          "w": 1.5,
+          "w": 1.35,
           "h": 125,
           "noCarcass": true,
           "bands": [
@@ -7798,7 +7798,7 @@
           ]
         },
         "fill-r": {
-          "w": 1.5,
+          "w": 1.35,
           "h": 125,
           "noCarcass": true,
           "bands": [
@@ -7808,8 +7808,8 @@
             }
           ]
         },
-        "a-l": {
-          "w": 58.5,
+        "a-on-0": {
+          "w": 45,
           "d": 19,
           "h": 125,
           "board": 1.8,
@@ -7848,12 +7848,12 @@
               ],
               "mirror": true,
               "swing": true,
-              "label": "吹風機",
-              "vertical": true
+              "vertical": true,
+              "label": "吹風機"
             }
           ]
         },
-        "a-c": {
+        "a-on-1": {
           "w": 70,
           "d": 19,
           "h": 125,
@@ -7872,14 +7872,7 @@
                 60,
                 90
               ],
-              "items": [
-                {
-                  "name": "漱口杯",
-                  "w": 8,
-                  "h": 11,
-                  "size": false
-                }
-              ]
+              "items": []
             },
             {
               "kind": "board",
@@ -7898,17 +7891,17 @@
               "to": 122,
               "count": 1,
               "hinges": [
-                "L"
+                "R"
               ],
               "mirror": true,
               "swing": true,
-              "label": "洗手台 · 除霧",
-              "vertical": true
+              "vertical": true,
+              "label": "洗手台 · 除霧"
             }
           ]
         },
-        "a-r": {
-          "w": 66.2,
+        "a-on-2": {
+          "w": 40,
           "d": 19,
           "h": 125,
           "board": 1.8,
@@ -7926,14 +7919,7 @@
                 60,
                 90
               ],
-              "items": [
-                {
-                  "name": "電動牙刷",
-                  "w": 7,
-                  "h": 24,
-                  "size": false
-                }
-              ]
+              "items": []
             },
             {
               "kind": "board",
@@ -7956,21 +7942,647 @@
               ],
               "mirror": true,
               "swing": true,
-              "label": "保養品、牙刷",
-              "vertical": true
+              "vertical": true,
+              "label": "保養品、牙刷"
+            }
+          ]
+        },
+        "a-on-3": {
+          "w": 40,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                30,
+                60,
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "count": 1,
+              "hinges": [
+                "R"
+              ],
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "label": "保養品"
+            }
+          ]
+        },
+        "a-off-0": {
+          "w": 195,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                30,
+                60,
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "leaves": [
+                {
+                  "x": 0.2,
+                  "w": 44.6,
+                  "hinge": "L"
+                },
+                {
+                  "x": 45.2,
+                  "w": 69.6,
+                  "hinge": "R"
+                },
+                {
+                  "x": 115.2,
+                  "w": 39.6,
+                  "hinge": "L"
+                },
+                {
+                  "x": 155.2,
+                  "w": 39.6,
+                  "hinge": "R"
+                }
+              ]
+            }
+          ]
+        },
+        "b-on-0": {
+          "w": 45,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "count": 1,
+              "hinges": [
+                "L"
+              ],
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "label": "吹風機"
+            }
+          ]
+        },
+        "b-on-1": {
+          "w": 60,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                30,
+                60,
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "count": 1,
+              "hinges": [
+                "R"
+              ],
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "label": "洗手台 · 除霧"
+            }
+          ]
+        },
+        "b-on-2": {
+          "w": 45,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                30,
+                60,
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "count": 1,
+              "hinges": [
+                "L"
+              ],
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "label": "保養品、牙刷"
+            }
+          ]
+        },
+        "b-on-3": {
+          "w": 45,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                30,
+                60,
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "count": 1,
+              "hinges": [
+                "R"
+              ],
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "label": "保養品"
+            }
+          ]
+        },
+        "b-off-0": {
+          "w": 195,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                30,
+                60,
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "leaves": [
+                {
+                  "x": 0.2,
+                  "w": 44.6,
+                  "hinge": "L"
+                },
+                {
+                  "x": 45.2,
+                  "w": 59.6,
+                  "hinge": "R"
+                },
+                {
+                  "x": 105.2,
+                  "w": 44.6,
+                  "hinge": "L"
+                },
+                {
+                  "x": 150.2,
+                  "w": 44.6,
+                  "hinge": "R"
+                }
+              ]
+            }
+          ]
+        },
+        "c-on-0": {
+          "w": 45,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "count": 1,
+              "hinges": [
+                "L"
+              ],
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "label": "吹風機"
+            }
+          ]
+        },
+        "c-on-1": {
+          "w": 70,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                30,
+                60,
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "count": 1,
+              "hinges": [
+                "R"
+              ],
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "label": "洗手台 · 除霧"
+            }
+          ]
+        },
+        "c-on-2": {
+          "w": 50,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                30,
+                60,
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "count": 1,
+              "hinges": [
+                "R"
+              ],
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "label": "保養品"
+            }
+          ]
+        },
+        "c-on-3": {
+          "w": 30,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": false,
+              "shelves": [
+                40,
+                80
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ]
+        },
+        "c-off-0": {
+          "w": 165,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": true,
+              "shelves": [
+                30,
+                60,
+                90
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "door",
+              "from": 0,
+              "to": 122,
+              "mirror": true,
+              "swing": true,
+              "vertical": true,
+              "leaves": [
+                {
+                  "x": 0.2,
+                  "w": 44.6,
+                  "hinge": "L"
+                },
+                {
+                  "x": 45.2,
+                  "w": 69.6,
+                  "hinge": "R"
+                },
+                {
+                  "x": 115.2,
+                  "w": 49.6,
+                  "hinge": "R"
+                }
+              ]
+            }
+          ]
+        },
+        "c-off-n": {
+          "w": 30,
+          "d": 19,
+          "h": 125,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "cabinet",
+              "h": 118.4,
+              "glass": false,
+              "shelves": [
+                40,
+                80
+              ],
+              "items": []
+            },
+            {
+              "kind": "board",
+              "h": 1.8
+            },
+            {
+              "kind": "filler",
+              "h": 3,
+              "label": "天花收邊"
             }
           ]
         }
       },
       "views": [
         {
-          "id": "a",
-          "name": "正立面",
+          "id": "a-on",
+          "axis": {
+            "split": "A",
+            "bar": "on"
+          },
+          "name": "A 有隔板",
           "kind": "front",
           "detail": false,
           "labels": true,
           "width": 197.7,
           "font": 6.2,
+          "verdict": "45／70／80，右邊兩扇對開 · 每扇門一格，層板各自調",
           "units": [
             {
               "ref": "fill-l",
@@ -7978,23 +8590,28 @@
               "y": 115
             },
             {
-              "ref": "a-l",
-              "x": 1.5,
+              "ref": "a-on-0",
+              "x": 1.35,
               "y": 115
             },
             {
-              "ref": "a-c",
-              "x": 60.0,
+              "ref": "a-on-1",
+              "x": 46.35,
               "y": 115
             },
             {
-              "ref": "a-r",
-              "x": 130.0,
+              "ref": "a-on-2",
+              "x": 116.35,
+              "y": 115
+            },
+            {
+              "ref": "a-on-3",
+              "x": 156.35,
               "y": 115
             },
             {
               "ref": "fill-r",
-              "x": 196.2,
+              "x": 196.35,
               "y": 115
             }
           ],
@@ -8019,9 +8636,9 @@
               "top": 3,
               "plinth": true,
               "basin": 53,
-              "basinX": 68.5,
+              "basinX": 54.85,
               "basinDepth": 14,
-              "tapX": 95,
+              "tapX": 81.35,
               "tap": 20,
               "tapLabel": "龍頭 20",
               "label": "洗手台",
@@ -8031,9 +8648,9 @@
           "extras": [
             {
               "type": "led",
-              "x": 1.5,
+              "x": 1.35,
               "y": 115,
-              "w": 194.7
+              "w": 195
             },
             {
               "type": "clear",
@@ -8044,15 +8661,8 @@
               "label": "30"
             },
             {
-              "type": "clear",
-              "x0": 0,
-              "x1": 95,
-              "y": 62,
-              "label": "盆中心 95"
-            },
-            {
               "type": "note",
-              "x": 95,
+              "x": 81.35,
               "y": 150,
               "label": "除霧片",
               "size": 0.56,
@@ -8063,7 +8673,7 @@
               "type": "socket",
               "x": 190,
               "y": 128,
-              "label": "S-06",
+              "label": "牙刷",
               "fs": 0.62,
               "when": "open"
             },
@@ -8081,32 +8691,10 @@
               "when": "open"
             },
             {
-              "type": "rect",
-              "x": 30,
-              "y": 176,
-              "w": 6,
-              "h": 12,
-              "fill": "#e4e6e2",
-              "stroke": "#55695f",
-              "rx": 1.4,
-              "when": "open"
-            },
-            {
-              "type": "rect",
-              "x": 37,
-              "y": 176,
-              "w": 4.5,
-              "h": 12,
-              "fill": "#e4e6e2",
-              "stroke": "#55695f",
-              "rx": 1.4,
-              "when": "open"
-            },
-            {
               "type": "socket",
               "x": 34,
               "y": 140,
-              "label": "S-15",
+              "label": "吹風機",
               "fs": 0.62,
               "when": "open"
             },
@@ -8129,7 +8717,7 @@
               "type": "rect",
               "tag": "makeup",
               "when": "closed",
-              "x": 62.0,
+              "x": 48.35,
               "y": 120,
               "w": 3,
               "h": 80,
@@ -8142,7 +8730,7 @@
               "type": "rect",
               "tag": "makeup",
               "when": "closed",
-              "x": 125.0,
+              "x": 111.35,
               "y": 120,
               "w": 3,
               "h": 80,
@@ -8153,7 +8741,7 @@
             },
             {
               "type": "note",
-              "x": 95.0,
+              "x": 81.35,
               "y": 203,
               "label": "化妝燈",
               "size": 0.56,
@@ -8163,10 +8751,971 @@
           ],
           "hcuts": [
             0,
-            1.5,
-            60.0,
-            130.0,
-            196.2,
+            1.35,
+            46.35,
+            116.35,
+            156.35,
+            196.35,
+            197.7
+          ],
+          "totalLabel": "197.7 整面",
+          "levels": [
+            {
+              "y": 85,
+              "label": "檯面"
+            },
+            {
+              "y": 115,
+              "label": "鏡櫃底"
+            }
+          ]
+        },
+        {
+          "id": "a-off",
+          "axis": {
+            "split": "A",
+            "bar": "off"
+          },
+          "name": "A 無隔板",
+          "kind": "front",
+          "detail": false,
+          "labels": true,
+          "width": 197.7,
+          "font": 6.2,
+          "verdict": "45／70／80，右邊兩扇對開 · 一整格，層板整排同高",
+          "units": [
+            {
+              "ref": "fill-l",
+              "x": 0,
+              "y": 115
+            },
+            {
+              "ref": "a-off-0",
+              "x": 1.35,
+              "y": 115
+            },
+            {
+              "ref": "fill-r",
+              "x": 196.35,
+              "y": 115
+            }
+          ],
+          "under": [
+            {
+              "type": "wall",
+              "x": -4,
+              "w": 4,
+              "h": 240
+            },
+            {
+              "type": "wall",
+              "x": 197.7,
+              "w": 4,
+              "h": 240
+            },
+            {
+              "type": "vanity",
+              "x": 0,
+              "w": 197.7,
+              "y": 85,
+              "top": 3,
+              "plinth": true,
+              "basin": 53,
+              "basinX": 54.85,
+              "basinDepth": 14,
+              "tapX": 81.35,
+              "tap": 20,
+              "tapLabel": "龍頭 20",
+              "label": "洗手台",
+              "sub": "197.7 × 50"
+            }
+          ],
+          "extras": [
+            {
+              "type": "led",
+              "x": 1.35,
+              "y": 115,
+              "w": 195
+            },
+            {
+              "type": "clear",
+              "vertical": true,
+              "x": 140,
+              "y0": 85,
+              "y1": 115,
+              "label": "30"
+            },
+            {
+              "type": "note",
+              "x": 81.35,
+              "y": 150,
+              "label": "除霧片",
+              "size": 0.56,
+              "color": "#7f8c84",
+              "when": "closed"
+            },
+            {
+              "type": "socket",
+              "x": 190,
+              "y": 128,
+              "label": "牙刷",
+              "fs": 0.62,
+              "when": "open"
+            },
+            {
+              "type": "rect",
+              "x": 6.5,
+              "y": 117,
+              "w": 35,
+              "h": 8,
+              "fill": "#eadcc4",
+              "stroke": "#55695f",
+              "label": "線材籃",
+              "size": 0.5,
+              "color": "#2f443c",
+              "when": "open"
+            },
+            {
+              "type": "socket",
+              "x": 34,
+              "y": 140,
+              "label": "吹風機",
+              "fs": 0.62,
+              "when": "open"
+            },
+            {
+              "type": "dryer",
+              "x": 16,
+              "y": 196,
+              "cord": [
+                34,
+                136
+              ],
+              "sag": 8,
+              "label": "Dyson",
+              "lx": 30,
+              "ly": 160,
+              "size": 0.5,
+              "when": "open"
+            },
+            {
+              "type": "rect",
+              "tag": "makeup",
+              "when": "closed",
+              "x": 48.35,
+              "y": 120,
+              "w": 3,
+              "h": 80,
+              "fill": "#f6dc9b",
+              "stroke": "#d9a84a",
+              "sw": 0.3,
+              "rx": 0.6
+            },
+            {
+              "type": "rect",
+              "tag": "makeup",
+              "when": "closed",
+              "x": 111.35,
+              "y": 120,
+              "w": 3,
+              "h": 80,
+              "fill": "#f6dc9b",
+              "stroke": "#d9a84a",
+              "sw": 0.3,
+              "rx": 0.6
+            },
+            {
+              "type": "note",
+              "x": 81.35,
+              "y": 203,
+              "label": "化妝燈",
+              "size": 0.56,
+              "color": "#a07a2c",
+              "when": "closed"
+            }
+          ],
+          "hcuts": [
+            0,
+            1.35,
+            46.35,
+            116.35,
+            156.35,
+            196.35,
+            197.7
+          ],
+          "totalLabel": "197.7 整面",
+          "levels": [
+            {
+              "y": 85,
+              "label": "檯面"
+            },
+            {
+              "y": 115,
+              "label": "鏡櫃底"
+            }
+          ]
+        },
+        {
+          "id": "b-on",
+          "axis": {
+            "split": "B",
+            "bar": "on"
+          },
+          "name": "B 有隔板",
+          "kind": "front",
+          "detail": false,
+          "labels": true,
+          "width": 197.7,
+          "font": 6.2,
+          "verdict": "45／60／45／45 · 每扇門一格，層板各自調",
+          "units": [
+            {
+              "ref": "fill-l",
+              "x": 0,
+              "y": 115
+            },
+            {
+              "ref": "b-on-0",
+              "x": 1.35,
+              "y": 115
+            },
+            {
+              "ref": "b-on-1",
+              "x": 46.35,
+              "y": 115
+            },
+            {
+              "ref": "b-on-2",
+              "x": 106.35,
+              "y": 115
+            },
+            {
+              "ref": "b-on-3",
+              "x": 151.35,
+              "y": 115
+            },
+            {
+              "ref": "fill-r",
+              "x": 196.35,
+              "y": 115
+            }
+          ],
+          "under": [
+            {
+              "type": "wall",
+              "x": -4,
+              "w": 4,
+              "h": 240
+            },
+            {
+              "type": "wall",
+              "x": 197.7,
+              "w": 4,
+              "h": 240
+            },
+            {
+              "type": "vanity",
+              "x": 0,
+              "w": 197.7,
+              "y": 85,
+              "top": 3,
+              "plinth": true,
+              "basin": 53,
+              "basinX": 54.85,
+              "basinDepth": 14,
+              "tapX": 81.35,
+              "tap": 20,
+              "tapLabel": "龍頭 20",
+              "label": "洗手台",
+              "sub": "197.7 × 50"
+            }
+          ],
+          "extras": [
+            {
+              "type": "led",
+              "x": 1.35,
+              "y": 115,
+              "w": 195
+            },
+            {
+              "type": "clear",
+              "vertical": true,
+              "x": 140,
+              "y0": 85,
+              "y1": 115,
+              "label": "30"
+            },
+            {
+              "type": "note",
+              "x": 76.35,
+              "y": 150,
+              "label": "除霧片",
+              "size": 0.56,
+              "color": "#7f8c84",
+              "when": "closed"
+            },
+            {
+              "type": "socket",
+              "x": 190,
+              "y": 128,
+              "label": "牙刷",
+              "fs": 0.62,
+              "when": "open"
+            },
+            {
+              "type": "rect",
+              "x": 6.5,
+              "y": 117,
+              "w": 35,
+              "h": 8,
+              "fill": "#eadcc4",
+              "stroke": "#55695f",
+              "label": "線材籃",
+              "size": 0.5,
+              "color": "#2f443c",
+              "when": "open"
+            },
+            {
+              "type": "socket",
+              "x": 34,
+              "y": 140,
+              "label": "吹風機",
+              "fs": 0.62,
+              "when": "open"
+            },
+            {
+              "type": "dryer",
+              "x": 16,
+              "y": 196,
+              "cord": [
+                34,
+                136
+              ],
+              "sag": 8,
+              "label": "Dyson",
+              "lx": 30,
+              "ly": 160,
+              "size": 0.5,
+              "when": "open"
+            },
+            {
+              "type": "rect",
+              "tag": "makeup",
+              "when": "closed",
+              "x": 48.35,
+              "y": 120,
+              "w": 3,
+              "h": 80,
+              "fill": "#f6dc9b",
+              "stroke": "#d9a84a",
+              "sw": 0.3,
+              "rx": 0.6
+            },
+            {
+              "type": "rect",
+              "tag": "makeup",
+              "when": "closed",
+              "x": 101.35,
+              "y": 120,
+              "w": 3,
+              "h": 80,
+              "fill": "#f6dc9b",
+              "stroke": "#d9a84a",
+              "sw": 0.3,
+              "rx": 0.6
+            },
+            {
+              "type": "note",
+              "x": 76.35,
+              "y": 203,
+              "label": "化妝燈",
+              "size": 0.56,
+              "color": "#a07a2c",
+              "when": "closed"
+            }
+          ],
+          "hcuts": [
+            0,
+            1.35,
+            46.35,
+            106.35,
+            151.35,
+            196.35,
+            197.7
+          ],
+          "totalLabel": "197.7 整面",
+          "levels": [
+            {
+              "y": 85,
+              "label": "檯面"
+            },
+            {
+              "y": 115,
+              "label": "鏡櫃底"
+            }
+          ]
+        },
+        {
+          "id": "b-off",
+          "axis": {
+            "split": "B",
+            "bar": "off"
+          },
+          "name": "B 無隔板",
+          "kind": "front",
+          "detail": false,
+          "labels": true,
+          "width": 197.7,
+          "font": 6.2,
+          "verdict": "45／60／45／45 · 一整格，層板整排同高",
+          "units": [
+            {
+              "ref": "fill-l",
+              "x": 0,
+              "y": 115
+            },
+            {
+              "ref": "b-off-0",
+              "x": 1.35,
+              "y": 115
+            },
+            {
+              "ref": "fill-r",
+              "x": 196.35,
+              "y": 115
+            }
+          ],
+          "under": [
+            {
+              "type": "wall",
+              "x": -4,
+              "w": 4,
+              "h": 240
+            },
+            {
+              "type": "wall",
+              "x": 197.7,
+              "w": 4,
+              "h": 240
+            },
+            {
+              "type": "vanity",
+              "x": 0,
+              "w": 197.7,
+              "y": 85,
+              "top": 3,
+              "plinth": true,
+              "basin": 53,
+              "basinX": 54.85,
+              "basinDepth": 14,
+              "tapX": 81.35,
+              "tap": 20,
+              "tapLabel": "龍頭 20",
+              "label": "洗手台",
+              "sub": "197.7 × 50"
+            }
+          ],
+          "extras": [
+            {
+              "type": "led",
+              "x": 1.35,
+              "y": 115,
+              "w": 195
+            },
+            {
+              "type": "clear",
+              "vertical": true,
+              "x": 140,
+              "y0": 85,
+              "y1": 115,
+              "label": "30"
+            },
+            {
+              "type": "note",
+              "x": 76.35,
+              "y": 150,
+              "label": "除霧片",
+              "size": 0.56,
+              "color": "#7f8c84",
+              "when": "closed"
+            },
+            {
+              "type": "socket",
+              "x": 190,
+              "y": 128,
+              "label": "牙刷",
+              "fs": 0.62,
+              "when": "open"
+            },
+            {
+              "type": "rect",
+              "x": 6.5,
+              "y": 117,
+              "w": 35,
+              "h": 8,
+              "fill": "#eadcc4",
+              "stroke": "#55695f",
+              "label": "線材籃",
+              "size": 0.5,
+              "color": "#2f443c",
+              "when": "open"
+            },
+            {
+              "type": "socket",
+              "x": 34,
+              "y": 140,
+              "label": "吹風機",
+              "fs": 0.62,
+              "when": "open"
+            },
+            {
+              "type": "dryer",
+              "x": 16,
+              "y": 196,
+              "cord": [
+                34,
+                136
+              ],
+              "sag": 8,
+              "label": "Dyson",
+              "lx": 30,
+              "ly": 160,
+              "size": 0.5,
+              "when": "open"
+            },
+            {
+              "type": "rect",
+              "tag": "makeup",
+              "when": "closed",
+              "x": 48.35,
+              "y": 120,
+              "w": 3,
+              "h": 80,
+              "fill": "#f6dc9b",
+              "stroke": "#d9a84a",
+              "sw": 0.3,
+              "rx": 0.6
+            },
+            {
+              "type": "rect",
+              "tag": "makeup",
+              "when": "closed",
+              "x": 101.35,
+              "y": 120,
+              "w": 3,
+              "h": 80,
+              "fill": "#f6dc9b",
+              "stroke": "#d9a84a",
+              "sw": 0.3,
+              "rx": 0.6
+            },
+            {
+              "type": "note",
+              "x": 76.35,
+              "y": 203,
+              "label": "化妝燈",
+              "size": 0.56,
+              "color": "#a07a2c",
+              "when": "closed"
+            }
+          ],
+          "hcuts": [
+            0,
+            1.35,
+            46.35,
+            106.35,
+            151.35,
+            196.35,
+            197.7
+          ],
+          "totalLabel": "197.7 整面",
+          "levels": [
+            {
+              "y": 85,
+              "label": "檯面"
+            },
+            {
+              "y": 115,
+              "label": "鏡櫃底"
+            }
+          ]
+        },
+        {
+          "id": "c-on",
+          "axis": {
+            "split": "C",
+            "bar": "on"
+          },
+          "name": "C 有隔板",
+          "kind": "front",
+          "detail": false,
+          "labels": true,
+          "width": 197.7,
+          "font": 6.2,
+          "verdict": "45／70／50＋開放格 30 · 每扇門一格，層板各自調",
+          "units": [
+            {
+              "ref": "fill-l",
+              "x": 0,
+              "y": 115
+            },
+            {
+              "ref": "c-on-0",
+              "x": 1.35,
+              "y": 115
+            },
+            {
+              "ref": "c-on-1",
+              "x": 46.35,
+              "y": 115
+            },
+            {
+              "ref": "c-on-2",
+              "x": 116.35,
+              "y": 115
+            },
+            {
+              "ref": "c-on-3",
+              "x": 166.35,
+              "y": 115
+            },
+            {
+              "ref": "fill-r",
+              "x": 196.35,
+              "y": 115
+            }
+          ],
+          "under": [
+            {
+              "type": "wall",
+              "x": -4,
+              "w": 4,
+              "h": 240
+            },
+            {
+              "type": "wall",
+              "x": 197.7,
+              "w": 4,
+              "h": 240
+            },
+            {
+              "type": "vanity",
+              "x": 0,
+              "w": 197.7,
+              "y": 85,
+              "top": 3,
+              "plinth": true,
+              "basin": 53,
+              "basinX": 54.85,
+              "basinDepth": 14,
+              "tapX": 81.35,
+              "tap": 20,
+              "tapLabel": "龍頭 20",
+              "label": "洗手台",
+              "sub": "197.7 × 50"
+            }
+          ],
+          "extras": [
+            {
+              "type": "led",
+              "x": 1.35,
+              "y": 115,
+              "w": 195
+            },
+            {
+              "type": "clear",
+              "vertical": true,
+              "x": 140,
+              "y0": 85,
+              "y1": 115,
+              "label": "30"
+            },
+            {
+              "type": "note",
+              "x": 81.35,
+              "y": 150,
+              "label": "除霧片",
+              "size": 0.56,
+              "color": "#7f8c84",
+              "when": "closed"
+            },
+            {
+              "type": "socket",
+              "x": 190,
+              "y": 128,
+              "label": "牙刷",
+              "fs": 0.62,
+              "when": "open"
+            },
+            {
+              "type": "rect",
+              "x": 6.5,
+              "y": 117,
+              "w": 35,
+              "h": 8,
+              "fill": "#eadcc4",
+              "stroke": "#55695f",
+              "label": "線材籃",
+              "size": 0.5,
+              "color": "#2f443c",
+              "when": "open"
+            },
+            {
+              "type": "socket",
+              "x": 34,
+              "y": 140,
+              "label": "吹風機",
+              "fs": 0.62,
+              "when": "open"
+            },
+            {
+              "type": "dryer",
+              "x": 16,
+              "y": 196,
+              "cord": [
+                34,
+                136
+              ],
+              "sag": 8,
+              "label": "Dyson",
+              "lx": 30,
+              "ly": 160,
+              "size": 0.5,
+              "when": "open"
+            },
+            {
+              "type": "rect",
+              "tag": "makeup",
+              "when": "closed",
+              "x": 48.35,
+              "y": 120,
+              "w": 3,
+              "h": 80,
+              "fill": "#f6dc9b",
+              "stroke": "#d9a84a",
+              "sw": 0.3,
+              "rx": 0.6
+            },
+            {
+              "type": "rect",
+              "tag": "makeup",
+              "when": "closed",
+              "x": 111.35,
+              "y": 120,
+              "w": 3,
+              "h": 80,
+              "fill": "#f6dc9b",
+              "stroke": "#d9a84a",
+              "sw": 0.3,
+              "rx": 0.6
+            },
+            {
+              "type": "note",
+              "x": 81.35,
+              "y": 203,
+              "label": "化妝燈",
+              "size": 0.56,
+              "color": "#a07a2c",
+              "when": "closed"
+            }
+          ],
+          "hcuts": [
+            0,
+            1.35,
+            46.35,
+            116.35,
+            166.35,
+            196.35,
+            197.7
+          ],
+          "totalLabel": "197.7 整面",
+          "levels": [
+            {
+              "y": 85,
+              "label": "檯面"
+            },
+            {
+              "y": 115,
+              "label": "鏡櫃底"
+            }
+          ]
+        },
+        {
+          "id": "c-off",
+          "axis": {
+            "split": "C",
+            "bar": "off"
+          },
+          "name": "C 無隔板",
+          "kind": "front",
+          "detail": false,
+          "labels": true,
+          "width": 197.7,
+          "font": 6.2,
+          "verdict": "45／70／50＋開放格 30 · 一整格，層板整排同高",
+          "units": [
+            {
+              "ref": "fill-l",
+              "x": 0,
+              "y": 115
+            },
+            {
+              "ref": "c-off-0",
+              "x": 1.35,
+              "y": 115
+            },
+            {
+              "ref": "c-off-n",
+              "x": 166.35,
+              "y": 115
+            },
+            {
+              "ref": "fill-r",
+              "x": 196.35,
+              "y": 115
+            }
+          ],
+          "under": [
+            {
+              "type": "wall",
+              "x": -4,
+              "w": 4,
+              "h": 240
+            },
+            {
+              "type": "wall",
+              "x": 197.7,
+              "w": 4,
+              "h": 240
+            },
+            {
+              "type": "vanity",
+              "x": 0,
+              "w": 197.7,
+              "y": 85,
+              "top": 3,
+              "plinth": true,
+              "basin": 53,
+              "basinX": 54.85,
+              "basinDepth": 14,
+              "tapX": 81.35,
+              "tap": 20,
+              "tapLabel": "龍頭 20",
+              "label": "洗手台",
+              "sub": "197.7 × 50"
+            }
+          ],
+          "extras": [
+            {
+              "type": "led",
+              "x": 1.35,
+              "y": 115,
+              "w": 195
+            },
+            {
+              "type": "clear",
+              "vertical": true,
+              "x": 140,
+              "y0": 85,
+              "y1": 115,
+              "label": "30"
+            },
+            {
+              "type": "note",
+              "x": 81.35,
+              "y": 150,
+              "label": "除霧片",
+              "size": 0.56,
+              "color": "#7f8c84",
+              "when": "closed"
+            },
+            {
+              "type": "socket",
+              "x": 190,
+              "y": 128,
+              "label": "牙刷",
+              "fs": 0.62,
+              "when": "open"
+            },
+            {
+              "type": "rect",
+              "x": 6.5,
+              "y": 117,
+              "w": 35,
+              "h": 8,
+              "fill": "#eadcc4",
+              "stroke": "#55695f",
+              "label": "線材籃",
+              "size": 0.5,
+              "color": "#2f443c",
+              "when": "open"
+            },
+            {
+              "type": "socket",
+              "x": 34,
+              "y": 140,
+              "label": "吹風機",
+              "fs": 0.62,
+              "when": "open"
+            },
+            {
+              "type": "dryer",
+              "x": 16,
+              "y": 196,
+              "cord": [
+                34,
+                136
+              ],
+              "sag": 8,
+              "label": "Dyson",
+              "lx": 30,
+              "ly": 160,
+              "size": 0.5,
+              "when": "open"
+            },
+            {
+              "type": "rect",
+              "tag": "makeup",
+              "when": "closed",
+              "x": 48.35,
+              "y": 120,
+              "w": 3,
+              "h": 80,
+              "fill": "#f6dc9b",
+              "stroke": "#d9a84a",
+              "sw": 0.3,
+              "rx": 0.6
+            },
+            {
+              "type": "rect",
+              "tag": "makeup",
+              "when": "closed",
+              "x": 111.35,
+              "y": 120,
+              "w": 3,
+              "h": 80,
+              "fill": "#f6dc9b",
+              "stroke": "#d9a84a",
+              "sw": 0.3,
+              "rx": 0.6
+            },
+            {
+              "type": "note",
+              "x": 81.35,
+              "y": 203,
+              "label": "化妝燈",
+              "size": 0.56,
+              "color": "#a07a2c",
+              "when": "closed"
+            }
+          ],
+          "hcuts": [
+            0,
+            1.35,
+            46.35,
+            116.35,
+            166.35,
+            196.35,
             197.7
           ],
           "totalLabel": "197.7 整面",
@@ -8184,49 +9733,29 @@
       ],
       "spec": [
         {
-          "zone": "鏡門 ×3",
+          "zone": "鏡櫃",
           "h": "115–237",
-          "note": "58.5／70／66.2；中門 70 中心 95 對齊龍頭。"
-        },
-        {
-          "zone": "鉸鏈",
-          "h": "全部左",
-          "note": ""
-        },
-        {
-          "zone": "玻璃層板",
-          "h": "146.8／176.8／206.8",
-          "note": "強化玻璃；吹風機門只在 206.8 一片"
+          "note": "深 19；4 mm 銀鏡門；強化玻璃活動層板"
         },
         {
           "zone": "吹風機門",
-          "h": "最左",
+          "h": "最左 45",
           "note": "Dyson 吹風機吊掛；底部線材籃"
         },
         {
-          "zone": "中門 · 除霧片",
-          "h": "70",
-          "note": ""
-        },
-        {
-          "zone": "中門兩側 · 化妝燈",
-          "h": "120–200",
-          "note": "直條 LED ×2，4000K"
-        },
-        {
-          "zone": "最右門 · 牙刷",
-          "h": "櫃內插座",
-          "note": ""
+          "zone": "中門 · 對洗手台",
+          "h": "",
+          "note": "除霧片；兩側直條化妝燈 120–200，4000K"
         },
         {
           "zone": "鏡櫃底 · LED 燈帶",
           "h": "115",
-          "note": "檯面上 30；燈帶兼夜燈。"
+          "note": "檯面上 30；兼夜燈"
         },
         {
           "zone": "洗手台",
           "h": "檯面 85",
-          "note": "197.7 × 50，單盆。"
+          "note": "197.7 × 50，單盆"
         }
       ],
       "hardware": [
@@ -8240,6 +9769,40 @@
         "Dyson safety instructions: https://support.dyson.co.nz/support/hd01/supersonic-black-nickel/using-your-dyson-appliance/important-safety-instructions",
         "EMA RCCB requirement: https://www.ema.gov.sg/RCCB_Requirement.aspx",
         "BS 7671 section 701 summary: https://www.voltimum.co.uk/news/section-701-locations-containing-bath-or"
+      ],
+      "axes": [
+        {
+          "id": "split",
+          "name": "分片",
+          "options": [
+            {
+              "id": "A",
+              "name": "A"
+            },
+            {
+              "id": "B",
+              "name": "B"
+            },
+            {
+              "id": "C",
+              "name": "C"
+            }
+          ]
+        },
+        {
+          "id": "bar",
+          "name": "隔板",
+          "options": [
+            {
+              "id": "on",
+              "name": "有隔板"
+            },
+            {
+              "id": "off",
+              "name": "無隔板"
+            }
+          ]
+        }
       ]
     },
     "bath2-mirror-cabinet": {
