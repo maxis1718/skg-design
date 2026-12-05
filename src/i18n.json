@@ -438,7 +438,6 @@
   "網路孔": "Data",
   "網路定案 UniFi、拿掉方案切換並併入智能家居；客廳 AP 移到鋼琴上方；主臥預留 Cat6；客房網路孔移到書桌下；女傭房不做電動窗簾；陽台插座改拖地機 H14 Ultra。": "Network set to UniFi, scheme toggle removed and merged into Smart home; living AP moved above the piano; Cat6 pre-wired to the master; guest data jack under the desk; no motorised curtain in the helper's room; balcony socket renamed to the H14 Ultra floor washer.",
   "網路線": "Cat6",
-  "線材籃": "Cable tray",
   "編號": "Code",
   "腳下 62.5": "Knee 62.5",
   "腳下空間": "Knee space",
@@ -456,7 +455,6 @@
   "衛浴 2 洗手台＋整面鏡櫃": "Bath 2 vanity + full-width mirror cab.",
   "衛浴 2 鏡櫃：六扇 27.8 鏡門到頂，取消固定鏡與上櫃": "Bath 2 mirror cabinet: six 27.8 mirror doors to the ceiling; no fixed mirror or upper cabinets",
   "衛浴 2": "Bath 2",
-  "衛生紙": "Toilet rolls",
   "衣櫃": "Wardrobe",
   "衣櫃或管道，待確認": "Wardrobe or shaft, TBC",
   "衣櫃設計與臥室配置": "Wardrobes & bedroom layout",
@@ -1192,7 +1190,6 @@
   "置中於爐下櫃 80": "Centred on the 80 under-hob cabinet",
   "已買 · Mega Discount Store · LG 保固 2 年": "Bought · Mega Discount Store · LG 2-year warranty",
   "鏡門 4 mm 銀鏡；Blum CLIP top": "Mirror doors 4 mm silver mirror; Blum CLIP top",
-  "Dyson 吹風機吊掛；底部線材籃": "Dyson hairdryer hangs inside; cable basket at the bottom",
   "原廠白色面板、無把手": "Factory white panel, no handle",
   "保留頂蓋直接放入": "Fits with its top cover kept",
   "雙門，放清潔用品": "Double doors, cleaning supplies",
@@ -1458,13 +1455,14 @@
   "強化玻璃；左邊三扇門內一整格": "Tempered glass; one open bay behind the left three doors",
   "吹風機門 · 最右 25": "Hair-dryer door · far right 25",
   "獨立一格": "Own bay",
-  "Dyson 吹風機吊掛；雙孔插座；底部線材籃": "Dyson dryer hook; double socket; cable tray at base",
   "寬 60": "W60",
   "170 整面牆": "170 full wall",
   "洗手台凹位 89.9": "Vanity recess 89.9",
   "170 寬 · 深 19 · 115–237，4 門": "W170 · D19 · 115–237, 4 doors",
   "衛浴 2 鏡櫃內 · 最右門": "Bath 2 mirror cabinet · far-right door",
   "吹風機、刮鬍刀、牙刷": "Hair dryer, shaver, toothbrush",
-  "鏡門": "Mirror doors"
+  "鏡門": "Mirror doors",
+  "Dyson 吹風機吊掛；雙孔插座": "Dyson dryer hook; double socket",
+  "Dyson 吹風機吊掛": "Dyson dryer hook"
  }
 }

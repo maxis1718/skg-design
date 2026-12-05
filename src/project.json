@@ -8613,19 +8613,6 @@
               "when": "closed"
             },
             {
-              "type": "rect",
-              "x": 6.5,
-              "y": 117,
-              "w": 35,
-              "h": 8,
-              "fill": "#eadcc4",
-              "stroke": "#55695f",
-              "label": "線材籃",
-              "size": 0.5,
-              "color": "#2f443c",
-              "when": "open"
-            },
-            {
               "type": "socket",
               "x": 32,
               "y": 140,
@@ -8759,19 +8746,6 @@
               "size": 0.56,
               "color": "#7f8c84",
               "when": "closed"
-            },
-            {
-              "type": "rect",
-              "x": 6.5,
-              "y": 117,
-              "w": 35,
-              "h": 8,
-              "fill": "#eadcc4",
-              "stroke": "#55695f",
-              "label": "線材籃",
-              "size": 0.5,
-              "color": "#2f443c",
-              "when": "open"
             },
             {
               "type": "socket",
@@ -8924,19 +8898,6 @@
               "when": "closed"
             },
             {
-              "type": "rect",
-              "x": 6.5,
-              "y": 117,
-              "w": 35,
-              "h": 8,
-              "fill": "#eadcc4",
-              "stroke": "#55695f",
-              "label": "線材籃",
-              "size": 0.5,
-              "color": "#2f443c",
-              "when": "open"
-            },
-            {
               "type": "socket",
               "x": 32,
               "y": 140,
@@ -9072,19 +9033,6 @@
               "size": 0.56,
               "color": "#7f8c84",
               "when": "closed"
-            },
-            {
-              "type": "rect",
-              "x": 6.5,
-              "y": 117,
-              "w": 35,
-              "h": 8,
-              "fill": "#eadcc4",
-              "stroke": "#55695f",
-              "label": "線材籃",
-              "size": 0.5,
-              "color": "#2f443c",
-              "when": "open"
             },
             {
               "type": "socket",
@@ -9239,19 +9187,6 @@
               "when": "closed"
             },
             {
-              "type": "rect",
-              "x": 6.5,
-              "y": 117,
-              "w": 35,
-              "h": 8,
-              "fill": "#eadcc4",
-              "stroke": "#55695f",
-              "label": "線材籃",
-              "size": 0.5,
-              "color": "#2f443c",
-              "when": "open"
-            },
-            {
               "type": "socket",
               "x": 32,
               "y": 140,
@@ -9394,19 +9329,6 @@
               "when": "closed"
             },
             {
-              "type": "rect",
-              "x": 6.5,
-              "y": 117,
-              "w": 35,
-              "h": 8,
-              "fill": "#eadcc4",
-              "stroke": "#55695f",
-              "label": "線材籃",
-              "size": 0.5,
-              "color": "#2f443c",
-              "when": "open"
-            },
-            {
               "type": "socket",
               "x": 32,
               "y": 140,
@@ -9469,7 +9391,7 @@
         {
           "zone": "吹風機門",
           "h": "最左 45",
-          "note": "Dyson 吹風機吊掛；底部線材籃"
+          "note": "Dyson 吹風機吊掛"
         },
         {
           "zone": "中門 · 對洗手台",
@@ -9569,15 +9491,7 @@
                 60,
                 90
               ],
-              "items": [
-                {
-                  "name": "衛生紙",
-                  "w": 19,
-                  "h": 22,
-                  "box": true,
-                  "size": false
-                }
-              ]
+              "items": []
             },
             {
               "kind": "board",
@@ -9677,7 +9591,7 @@
         {
           "zone": "吹風機門 · 最右 25",
           "h": "獨立一格",
-          "note": "Dyson 吹風機吊掛；雙孔插座；底部線材籃"
+          "note": "Dyson 吹風機吊掛；雙孔插座"
         },
         {
           "zone": "洗手台門 · 除霧片",
@@ -9820,19 +9734,6 @@
               "size": 0.56,
               "color": "#7f8c84",
               "when": "closed"
-            },
-            {
-              "type": "rect",
-              "x": 146.8,
-              "y": 117,
-              "w": 21.4,
-              "h": 7,
-              "fill": "#eadcc4",
-              "stroke": "#55695f",
-              "label": "線材籃",
-              "size": 0.46,
-              "color": "#2f443c",
-              "when": "open"
             },
             {
               "type": "socket",
