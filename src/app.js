@@ -26,7 +26,7 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const NS='http://www.w3.org/2000/svg';
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=n=>Number(n).toLocaleString('en-US',{maximumFractionDigits:1});
-let elevView={},elevState='closed';
+let elevView={},elevState='closed',booting=true;
 let roomId='floor', objectId=null, showDims=true;
 // Smart-home tab (#smart): not a room — whole-home plan with the ⚡ layer filtered to project.smart.categories[].kinds. smartCat = opened category, smartHover = hovered header.
 const SMART='smart',isHome=id=>id==='floor'||id===SMART;
@@ -91,9 +91,11 @@ function elevationBlock(){
 }
 function bindElevation(){
  $$('#elevation [data-open-room]').forEach(b=>b.onclick=()=>selectRoom(b.dataset.openRoom));
- $$('[data-elev-view]').forEach(b=>b.onclick=()=>{elevView[elevId()]=b.dataset.elevView;refreshElevation();});
+ $$('[data-elev-view]').forEach(b=>b.onclick=()=>{elevView[elevId()]=b.dataset.elevView;refreshElevation();syncViewURL();});
  $$('[data-elev-state]').forEach(b=>b.onclick=()=>{elevState=b.dataset.elevState;refreshElevation();});
 }
+// ?view=<elevation view id> when a non-default view is picked, so the link shares that scheme.
+function syncViewURL(){const id=elevId(),e=id&&elevationFor(id),v=id&&elevView[id],u=new URL(location.href);if(e&&v&&v!==e.views[0].id)u.searchParams.set('view',v);else u.searchParams.delete('view');history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();}
 function refreshElevation(){const el=$('#elevation');if(!el)return;el.outerHTML=elevationBlock();bindElevation();}
 function buildTabs(){
   $('#tabs').innerHTML=[{id:'floor',name:t('全屋'),number:'00'},...(project.smart?[{id:SMART,name:project.smart.title}]:[]),...project.rooms].map(r=>`<button class="tab" role="tab" id="tab-${r.id}" aria-controls="main-panel" aria-selected="${r.id===roomId}" tabindex="${r.id===roomId?'0':'-1'}" data-room="${r.id}">${r.name}</button>`).join('');
@@ -445,6 +447,7 @@ function selectRoom(id,{keepObject=false}={}){
   $$('[data-label-room]').forEach(z=>z.classList.toggle('muted',id!=='floor'&&z.dataset.labelRoom!==id));
   const grp=objectId&&object(objectId)?.group;$$('.object-hit').forEach(z=>z.classList.toggle('selected',z.dataset.object===objectId||(!!grp&&object(z.dataset.object)?.group===grp)));
   history.replaceState(null,'','#'+(objectId?'object-'+objectId:id));
+  if(!booting)syncViewURL();
   renderKitchenVersion();renderDimensions();renderInspector();renderDetails();renderSmart();renderTodos();renderLightLayer();hideTip();
 }
 function selectObject(id,{scroll=false}={}){
@@ -654,7 +657,7 @@ $('#research-dialog')?.addEventListener('close',()=>{researchId=null;setResearch
 $$('[data-lang]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();setLang(a.dataset.lang);}));
 applyStatic();syncKitchenURL();
 buildTabs();buildPlan();buildReference();renderKitchenVersion();
-const hash=decodeURIComponent(location.hash.slice(1));if(hash.startsWith('object-')&&object(hash.slice(7)))selectObject(hash.slice(7));else selectRoom(room(hash)||(hash===SMART&&project.smart)?hash:'floor');
+const VIEW0=new URL(location.href).searchParams.get('view');const hash=decodeURIComponent(location.hash.slice(1));if(hash.startsWith('object-')&&object(hash.slice(7)))selectObject(hash.slice(7));else selectRoom(room(hash)||(hash===SMART&&project.smart)?hash:'floor');booting=false;{const id=elevId(),e=id&&elevationFor(id);if(VIEW0&&e?.views.some(v=>v.id===VIEW0)){elevView[id]=VIEW0;refreshElevation();}syncViewURL();}
 {const rid=new URLSearchParams(location.search).get('research');if(rid)openResearch(rid);}
 // Expose a read-only snapshot for focused QA and efficient future updates.
 window.SKGAtlas={lang:()=>LANG,setLang,snapshot:()=>({roomId,objectId,showDims,showPower,showNet,powerId,selectedVersions:{...selectedVersions},project:structuredClone(project)})};
