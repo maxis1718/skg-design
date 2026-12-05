@@ -1447,12 +1447,8 @@
   "鋼琴背板下半": "Piano back panel (lower)",
   "📌 廚房櫃外、鋼琴背板上半 laminate：Ultra Matt Warm Cream ES1-7008 UM": "📌 Kitchen cabinet exterior & piano back panel (upper) laminate: Ultra Matt Warm Cream ES1-7008 UM",
   "📌 鋼琴背板下半：FWPC 031 Stoffa Grigo": "📌 Piano back panel (lower): FWPC 031 Stoffa Grigo",
-  "45／70／80，右邊兩扇對開 · 每扇門一格，層板各自調": "45/70/80, right pair of doors · One bay per door, shelves adjust independently",
-  "45／70／80，右邊兩扇對開 · 一整格，層板整排同高": "45/70/80, right pair of doors · One open interior, shelves run full width",
   "A 有隔板": "A with dividers",
   "A 無隔板": "A no dividers",
-  "45／60／45／45 · 每扇門一格，層板各自調": "45/60/45/45 · One bay per door, shelves adjust independently",
-  "45／60／45／45 · 一整格，層板整排同高": "45/60/45/45 · One open interior, shelves run full width",
   "B 有隔板": "B with dividers",
   "B 無隔板": "B no dividers",
   "45／70／50＋開放格 30 · 每扇門一格，層板各自調": "45/70/50 + 30 open niche · One bay per door, shelves adjust independently",
@@ -1470,6 +1466,10 @@
   "深 19；4 mm 銀鏡門；強化玻璃活動層板": "D19; 4 mm silver mirror doors; adjustable tempered-glass shelves",
   "鏡櫃到頂 · 分片 A／B／C": "Full-height mirror cabinet · split A/B/C",
   "195 寬 · 深 19 · 115–237": "W195 · D19 · 115–237",
-  "鏡櫃底燈帶": "LED strip under mirror cabinet"
+  "鏡櫃底燈帶": "LED strip under mirror cabinet",
+  "45／70／80，右邊一大片 · 每扇門一格，層板各自調": "45/70/80, one large right door · One bay per door, shelves adjust independently",
+  "45／70／80，右邊一大片 · 一整格，層板整排同高": "45/70/80, one large right door · One open interior, shelves run full width",
+  "45／60／45／45，右邊切兩片 · 每扇門一格，層板各自調": "45/60/45/45, right split in two · One bay per door, shelves adjust independently",
+  "45／60／45／45，右邊切兩片 · 一整格，層板整排同高": "45/60/45/45, right split in two · One open interior, shelves run full width"
  }
 }
