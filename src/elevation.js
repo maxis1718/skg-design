@@ -1023,7 +1023,7 @@ function renderFront(elev, view, state) {
   const rcSpec = fr0 ? (fSide === 'right' ? {ref:fr0.ref} : null) : view.rightChain;
   const lcSpec = fr0 ? (fSide === 'left' ? {ref:fr0.ref} : null) : view.leftChain;
   const rc = rcSpec && units.find(r => r.ref === rcSpec.ref);
-  const m = {l: levelMargin(view, f), r: view.marginR != null ? f * view.marginR : chainUnit ? f * 8 : f * 2, t: f * 2.4, b: f * (view.hcuts ? 5.4 : 3.6) + (fr0 ? f * 1.8 : 0)};
+  const m = {l: levelMargin(view, f), r: view.marginR != null ? f * view.marginR : chainUnit ? f * 8 : f * 2, t: f * (view.topCuts ? 4.2 : 2.4), b: f * (view.hcuts ? 5.4 : 3.6) + (fr0 ? f * 1.8 : 0)};
   const g = canvas(H, f);
   if (rc) m.r = Math.max(m.r, rightChainWidth(g, rc.u, rcSpec));
   const lc = lcSpec && units.find(r => r.ref === lcSpec.ref);
@@ -1056,6 +1056,8 @@ function renderFront(elev, view, state) {
     for (let i = 0; i < cuts.length - 1; i++) { const w = cuts[i + 1] - cuts[i], txt = fmt(w); hdim(g, cuts[i], cuts[i + 1], -f * 1.6, fits(w, txt) ? txt : '', hit(cuts[i], cuts[i + 1]), hit(cuts[i], cuts[i + 1])); }
     hdim(g, cuts[0], cuts[cuts.length - 1], -f * 3.6, view.totalLabel || fmt(cuts[cuts.length - 1] - cuts[0]), true);
   }
+  // view.topCuts: a second width chain above the ceiling line (door widths read at the top of a tall front).
+  if (view.topCuts) { const c = view.topCuts; for (let i = 0; i < c.length - 1; i++) hdim(g, c[i], c[i + 1], H + f * 2.2, fmt(c[i + 1] - c[i]), true); }
   if (fr0) {
     const txt = `${T('寬')} ${fmt(fx1 - fx0)} · ${T('深')} ${fmt(Math.max(...fu.map(r => r.u.d)))} · ${T('高')} ${fmt(Math.max(...fu.map(r => r.u.h)))}`, half = em(txt) * f * .85 * .5;
     const cx = Math.min(Math.max((fx0 + fx1) / 2, half), W - half);
