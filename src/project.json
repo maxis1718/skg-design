@@ -1295,7 +1295,7 @@
         "items": [
           {
             "label": "整面鏡櫃",
-            "value": "169.8 寬 · 深 19 · 115–237，4 門",
+            "value": "170 寬 · 深 19 · 115–237，4 門",
             "object": "bath2-mirror-cabinet"
           },
           {
@@ -8613,14 +8613,6 @@
               "when": "closed"
             },
             {
-              "type": "socket",
-              "x": 190,
-              "y": 128,
-              "label": "牙刷",
-              "fs": 0.62,
-              "when": "open"
-            },
-            {
               "type": "rect",
               "x": 6.5,
               "y": 117,
@@ -8635,9 +8627,10 @@
             },
             {
               "type": "socket",
-              "x": 34,
+              "x": 32,
               "y": 140,
-              "label": "吹風機",
+              "gang": 2,
+              "label": "雙孔插座",
               "fs": 0.62,
               "when": "open"
             },
@@ -8768,14 +8761,6 @@
               "when": "closed"
             },
             {
-              "type": "socket",
-              "x": 190,
-              "y": 128,
-              "label": "牙刷",
-              "fs": 0.62,
-              "when": "open"
-            },
-            {
               "type": "rect",
               "x": 6.5,
               "y": 117,
@@ -8790,9 +8775,10 @@
             },
             {
               "type": "socket",
-              "x": 34,
+              "x": 32,
               "y": 140,
-              "label": "吹風機",
+              "gang": 2,
+              "label": "雙孔插座",
               "fs": 0.62,
               "when": "open"
             },
@@ -8938,14 +8924,6 @@
               "when": "closed"
             },
             {
-              "type": "socket",
-              "x": 190,
-              "y": 128,
-              "label": "牙刷",
-              "fs": 0.62,
-              "when": "open"
-            },
-            {
               "type": "rect",
               "x": 6.5,
               "y": 117,
@@ -8960,9 +8938,10 @@
             },
             {
               "type": "socket",
-              "x": 34,
+              "x": 32,
               "y": 140,
-              "label": "吹風機",
+              "gang": 2,
+              "label": "雙孔插座",
               "fs": 0.62,
               "when": "open"
             },
@@ -9095,14 +9074,6 @@
               "when": "closed"
             },
             {
-              "type": "socket",
-              "x": 190,
-              "y": 128,
-              "label": "牙刷",
-              "fs": 0.62,
-              "when": "open"
-            },
-            {
               "type": "rect",
               "x": 6.5,
               "y": 117,
@@ -9117,9 +9088,10 @@
             },
             {
               "type": "socket",
-              "x": 34,
+              "x": 32,
               "y": 140,
-              "label": "吹風機",
+              "gang": 2,
+              "label": "雙孔插座",
               "fs": 0.62,
               "when": "open"
             },
@@ -9267,14 +9239,6 @@
               "when": "closed"
             },
             {
-              "type": "socket",
-              "x": 190,
-              "y": 128,
-              "label": "牙刷",
-              "fs": 0.62,
-              "when": "open"
-            },
-            {
               "type": "rect",
               "x": 6.5,
               "y": 117,
@@ -9289,9 +9253,10 @@
             },
             {
               "type": "socket",
-              "x": 34,
+              "x": 32,
               "y": 140,
-              "label": "吹風機",
+              "gang": 2,
+              "label": "雙孔插座",
               "fs": 0.62,
               "when": "open"
             },
@@ -9429,14 +9394,6 @@
               "when": "closed"
             },
             {
-              "type": "socket",
-              "x": 190,
-              "y": 128,
-              "label": "牙刷",
-              "fs": 0.62,
-              "when": "open"
-            },
-            {
               "type": "rect",
               "x": 6.5,
               "y": 117,
@@ -9451,9 +9408,10 @@
             },
             {
               "type": "socket",
-              "x": 34,
+              "x": 32,
               "y": 140,
-              "label": "吹風機",
+              "gang": 2,
+              "label": "雙孔插座",
               "fs": 0.62,
               "when": "open"
             },
@@ -9592,30 +9550,8 @@
         }
       ],
       "units": {
-        "fill-l": {
-          "w": 1.5,
-          "h": 125,
-          "noCarcass": true,
-          "bands": [
-            {
-              "kind": "panel",
-              "h": 125
-            }
-          ]
-        },
-        "fill-r": {
-          "w": 1.5,
-          "h": 125,
-          "noCarcass": true,
-          "bands": [
-            {
-              "kind": "panel",
-              "h": 125
-            }
-          ]
-        },
-        "d1": {
-          "w": 49.3,
+        "main": {
+          "w": 145,
           "d": 19,
           "h": 125,
           "board": 1.8,
@@ -9658,19 +9594,31 @@
               "kind": "door",
               "from": 0,
               "to": 122,
-              "count": 1,
-              "hinges": [
-                "L"
-              ],
               "mirror": true,
               "swing": true,
-              "label": "衛生紙、清潔備品",
-              "vertical": true
+              "vertical": true,
+              "leaves": [
+                {
+                  "x": 0.2,
+                  "w": 42.1,
+                  "hinge": "L"
+                },
+                {
+                  "x": 42.7,
+                  "w": 42.1,
+                  "hinge": "R"
+                },
+                {
+                  "x": 85.2,
+                  "w": 59.6,
+                  "hinge": "L"
+                }
+              ]
             }
           ]
         },
-        "d2": {
-          "w": 49.3,
+        "dryer": {
+          "w": 25,
           "d": 19,
           "h": 125,
           "board": 1.8,
@@ -9705,7 +9653,7 @@
               "to": 122,
               "count": 1,
               "hinges": [
-                "L"
+                "R"
               ],
               "mirror": true,
               "swing": true,
@@ -9713,140 +9661,27 @@
               "vertical": true
             }
           ]
-        },
-        "d3": {
-          "w": 50,
-          "d": 19,
-          "h": 125,
-          "board": 1.8,
-          "bands": [
-            {
-              "kind": "board",
-              "h": 1.8
-            },
-            {
-              "kind": "cabinet",
-              "h": 118.4,
-              "glass": true,
-              "shelves": [
-                30,
-                60,
-                90
-              ],
-              "items": [
-                {
-                  "name": "保養品",
-                  "w": 6,
-                  "h": 16,
-                  "size": false
-                }
-              ]
-            },
-            {
-              "kind": "board",
-              "h": 1.8
-            },
-            {
-              "kind": "filler",
-              "h": 3,
-              "label": "天花收邊"
-            }
-          ],
-          "fronts": [
-            {
-              "kind": "door",
-              "from": 0,
-              "to": 122,
-              "count": 1,
-              "hinges": [
-                "L"
-              ],
-              "mirror": true,
-              "swing": true,
-              "label": "洗手台 · 除霧",
-              "vertical": true
-            }
-          ]
-        },
-        "d4": {
-          "w": 18.2,
-          "d": 19,
-          "h": 125,
-          "board": 1.8,
-          "bands": [
-            {
-              "kind": "board",
-              "h": 1.8
-            },
-            {
-              "kind": "cabinet",
-              "h": 118.4,
-              "glass": true,
-              "shelves": [
-                30,
-                60,
-                90
-              ],
-              "items": [
-                {
-                  "name": "漱口杯",
-                  "w": 8,
-                  "h": 11,
-                  "size": false
-                }
-              ]
-            },
-            {
-              "kind": "board",
-              "h": 1.8
-            },
-            {
-              "kind": "filler",
-              "h": 3,
-              "label": "天花收邊"
-            }
-          ],
-          "fronts": [
-            {
-              "kind": "door",
-              "from": 0,
-              "to": 122,
-              "count": 1,
-              "hinges": [
-                "L"
-              ],
-              "mirror": true,
-              "swing": true,
-              "label": "牙刷",
-              "vertical": true
-            }
-          ]
         }
       },
       "spec": [
         {
-          "zone": "鏡門 ×4",
+          "zone": "鏡門",
           "h": "115–237 · 高 122",
-          "note": "49.3／49.3／50／18.2；50 中心 125.1 對齊龍頭；全部左鉸鏈。"
+          "note": "42.5／42.5／60／25；60 對洗手台"
         },
         {
           "zone": "玻璃層板",
           "h": "146.8／176.8／206.8",
-          "note": "強化玻璃；吹風機門只在 206.8 一片"
+          "note": "強化玻璃；左邊三扇門內一整格"
         },
         {
-          "zone": "吹風機門",
-          "h": "寬 49.3",
-          "note": "Dyson 吹風機吊掛；底部線材籃"
+          "zone": "吹風機門 · 最右 25",
+          "h": "獨立一格",
+          "note": "Dyson 吹風機吊掛；雙孔插座；底部線材籃"
         },
         {
           "zone": "洗手台門 · 除霧片",
-          "h": "寬 50",
-          "note": ""
-        },
-        {
-          "zone": "牙刷門",
-          "h": "寬 18.2",
+          "h": "寬 60",
           "note": ""
         },
         {
@@ -9874,37 +9709,17 @@
           "kind": "front",
           "detail": false,
           "labels": true,
-          "width": 169.8,
+          "width": 170,
           "font": 5.8,
           "units": [
             {
-              "ref": "fill-l",
+              "ref": "main",
               "x": 0,
               "y": 115
             },
             {
-              "ref": "d1",
-              "x": 1.5,
-              "y": 115
-            },
-            {
-              "ref": "d2",
-              "x": 50.8,
-              "y": 115
-            },
-            {
-              "ref": "d3",
-              "x": 100.1,
-              "y": 115
-            },
-            {
-              "ref": "d4",
-              "x": 150.1,
-              "y": 115
-            },
-            {
-              "ref": "fill-r",
-              "x": 168.3,
+              "ref": "dryer",
+              "x": 145,
               "y": 115
             }
           ],
@@ -9917,7 +9732,7 @@
             },
             {
               "type": "wall",
-              "x": 169.8,
+              "x": 170,
               "w": 4,
               "h": 240
             },
@@ -9947,14 +9762,14 @@
             {
               "type": "vanity",
               "x": 80.1,
-              "w": 89.7,
+              "w": 89.9,
               "y": 85,
               "top": 3,
               "plinth": true,
               "basin": 45,
-              "basinX": 102.45,
+              "basinX": 92.5,
               "basinDepth": 14,
-              "tapX": 124.95,
+              "tapX": 115,
               "tap": 20,
               "tapLabel": "龍頭 20",
               "label": "洗手台"
@@ -9963,9 +9778,9 @@
           "extras": [
             {
               "type": "led",
-              "x": 1.5,
+              "x": 0,
               "y": 115,
-              "w": 166.8
+              "w": 170
             },
             {
               "type": "clear",
@@ -9993,13 +9808,13 @@
             {
               "type": "clear",
               "x0": 80.1,
-              "x1": 169.8,
+              "x1": 170,
               "y": 64,
-              "label": "洗手台凹位 89.7"
+              "label": "洗手台凹位 89.9"
             },
             {
               "type": "note",
-              "x": 125.1,
+              "x": 115,
               "y": 150,
               "label": "除霧片",
               "size": 0.56,
@@ -10008,9 +9823,9 @@
             },
             {
               "type": "rect",
-              "x": 58.9,
+              "x": 146.8,
               "y": 117,
-              "w": 21.8,
+              "w": 21.4,
               "h": 7,
               "fill": "#eadcc4",
               "stroke": "#55695f",
@@ -10020,46 +9835,25 @@
               "when": "open"
             },
             {
-              "type": "rect",
-              "x": 73.2,
-              "y": 176,
-              "w": 5,
-              "h": 12,
-              "fill": "#e4e6e2",
-              "stroke": "#55695f",
-              "rx": 1.4,
-              "when": "open"
-            },
-            {
-              "type": "rect",
-              "x": 79.2,
-              "y": 176,
-              "w": 3.8,
-              "h": 12,
-              "fill": "#e4e6e2",
-              "stroke": "#55695f",
-              "rx": 1.4,
-              "when": "open"
-            },
-            {
               "type": "socket",
-              "x": 78.2,
+              "x": 157.5,
               "y": 140,
-              "label": "S-16",
-              "fs": 0.62,
+              "gang": 2,
+              "label": "雙孔插座",
+              "fs": 0.6,
               "when": "open"
             },
             {
               "type": "dryer",
-              "x": 66,
+              "x": 151,
               "y": 196,
               "cord": [
-                78.2,
+                157.5,
                 136
               ],
-              "sag": 6,
+              "sag": 5,
               "label": "Dyson",
-              "lx": 66,
+              "lx": 151,
               "ly": 150,
               "size": 0.46,
               "when": "open"
@@ -10067,14 +9861,12 @@
           ],
           "hcuts": [
             0,
-            1.5,
-            50.8,
-            100.1,
-            150.1,
-            168.3,
-            169.8
+            42.5,
+            85,
+            145,
+            170
           ],
-          "totalLabel": "169.8 整面牆",
+          "totalLabel": "170 整面牆",
           "levels": [
             {
               "y": 85,
@@ -10088,6 +9880,13 @@
               "y": 115,
               "label": "鏡櫃底"
             }
+          ],
+          "topCuts": [
+            0,
+            42.5,
+            85,
+            145,
+            170
           ]
         }
       ]
@@ -22041,20 +21840,6 @@
         "gang": 1
       },
       {
-        "id": "sock-bath1",
-        "code": "S-06",
-        "kind": "socket",
-        "x": 259.2,
-        "y": 348.86,
-        "place": "主浴鏡櫃內 · 外牆端",
-        "mount": 128,
-        "name": "插座 · 主浴鏡櫃",
-        "notes": "・附開關",
-        "room": "bath1",
-        "use": "刮鬍刀、牙刷",
-        "gang": 1
-      },
-      {
         "id": "sock-bath1-dryer",
         "code": "S-15",
         "kind": "socket",
@@ -22065,8 +21850,8 @@
         "name": "插座 · 主浴吹風機",
         "notes": "・附開關",
         "room": "bath1",
-        "use": "吹風機",
-        "gang": 1
+        "use": "吹風機、刮鬍刀、牙刷",
+        "gang": 2
       },
       {
         "id": "hub",
@@ -22466,14 +22251,14 @@
         "code": "S-16",
         "kind": "socket",
         "x": 351.5,
-        "y": 300.43,
-        "place": "衛浴 2 鏡櫃內 · 吹風機門",
+        "y": 319.06,
+        "place": "衛浴 2 鏡櫃內 · 最右門",
         "mount": 140,
         "name": "插座 · 衛浴 2 吹風機",
         "notes": "・附開關",
         "room": "bath2",
         "use": "吹風機",
-        "gang": 1
+        "gang": 2
       },
       {
         "id": "sock-tv-l",
