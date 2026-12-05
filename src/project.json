@@ -8712,41 +8712,6 @@
               "ly": 160,
               "size": 0.5,
               "when": "open"
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 48.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 111.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "note",
-              "x": 81.35,
-              "y": 203,
-              "label": "化妝燈",
-              "size": 0.56,
-              "color": "#a07a2c",
-              "when": "closed"
             }
           ],
           "hcuts": [
@@ -8897,41 +8862,6 @@
               "ly": 160,
               "size": 0.5,
               "when": "open"
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 48.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 111.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "note",
-              "x": 81.35,
-              "y": 203,
-              "label": "化妝燈",
-              "size": 0.56,
-              "color": "#a07a2c",
-              "when": "closed"
             }
           ],
           "hcuts": [
@@ -9097,41 +9027,6 @@
               "ly": 160,
               "size": 0.5,
               "when": "open"
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 48.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 101.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "note",
-              "x": 76.35,
-              "y": 203,
-              "label": "化妝燈",
-              "size": 0.56,
-              "color": "#a07a2c",
-              "when": "closed"
             }
           ],
           "hcuts": [
@@ -9282,41 +9177,6 @@
               "ly": 160,
               "size": 0.5,
               "when": "open"
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 48.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 101.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "note",
-              "x": 76.35,
-              "y": 203,
-              "label": "化妝燈",
-              "size": 0.56,
-              "color": "#a07a2c",
-              "when": "closed"
             }
           ],
           "hcuts": [
@@ -9482,41 +9342,6 @@
               "ly": 160,
               "size": 0.5,
               "when": "open"
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 48.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 111.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "note",
-              "x": 81.35,
-              "y": 203,
-              "label": "化妝燈",
-              "size": 0.56,
-              "color": "#a07a2c",
-              "when": "closed"
             }
           ],
           "hcuts": [
@@ -9672,41 +9497,6 @@
               "ly": 160,
               "size": 0.5,
               "when": "open"
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 48.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "rect",
-              "tag": "makeup",
-              "when": "closed",
-              "x": 111.35,
-              "y": 120,
-              "w": 3,
-              "h": 80,
-              "fill": "#f6dc9b",
-              "stroke": "#d9a84a",
-              "sw": 0.3,
-              "rx": 0.6
-            },
-            {
-              "type": "note",
-              "x": 81.35,
-              "y": 203,
-              "label": "化妝燈",
-              "size": 0.56,
-              "color": "#a07a2c",
-              "when": "closed"
             }
           ],
           "hcuts": [
@@ -9745,7 +9535,7 @@
         {
           "zone": "中門 · 對洗手台",
           "h": "",
-          "note": "除霧片；兩側直條化妝燈 120–200，4000K"
+          "note": "除霧片"
         },
         {
           "zone": "鏡櫃底 · LED 燈帶",
@@ -24109,11 +23899,6 @@
         "color": "#c98a00"
       },
       {
-        "id": "b1-mk",
-        "name": "衛浴 1 化妝燈",
-        "color": "#c2410c"
-      },
-      {
         "id": "b2-main",
         "name": "衛浴 2 燈",
         "color": "#c98a00"
@@ -24846,25 +24631,11 @@
                 348.5
               ]
             ]
-          },
-          {
-            "id": "b1-mk1",
-            "type": "wall",
-            "x": 253.4,
-            "y": 312.6,
-            "group": "b1-mk"
-          },
-          {
-            "id": "b1-mk2",
-            "type": "wall",
-            "x": 253.4,
-            "y": 330.4,
-            "group": "b1-mk"
           }
         ],
         "notes": [
           "嵌燈 ×2（IP44）＋淋浴間 ×1（IP65），4000K",
-          "鏡櫃中門兩側化妝燈 4000K；鏡櫃底燈帶"
+          "鏡櫃底燈帶"
         ]
       },
       "kid": {

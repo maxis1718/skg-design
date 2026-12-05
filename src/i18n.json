@@ -524,7 +524,7 @@
   "關門": "Closed",
   "關閉 ✕": "Close ✕",
   "關閉": "Close",
-  "除霧片": "Demister",
+  "除霧片": "Demister pad",
   "陽台 Dreame 底座改貼西牆；曬衣架轉南北向，曬被子不擋客廳採光。": "Balcony Dreame dock moved against the west wall; drying rack turned north–south so bedding doesn't block living-room sun.",
   "陽台": "Balcony",
   "陽台收納櫃": "Balcony cabinet",
@@ -805,7 +805,6 @@
   "鏡": "Mirror",
   "電視櫃底燈": "TV console toe light",
   "女傭房床尾改開放層架（IKEA BURHULT/SIBBHULT ×2）、加 45° 透視與俯視圖；電子鍋與電鍋對調；電視牆靠陽台端加底燈開關；取消拉繩窗簾與左格常開風扇；主浴牙刷插座只做 13A。": "Helper room: open wall shelves at bed foot (IKEA BURHULT/SIBBHULT ×2), new 45° and plan views; rice cooker and steamer tiers swapped; toe-light switch on the TV wall (balcony end); cord-draw curtains and always-on fan dropped; master bath shaver point now plain 13A.",
-  "化妝燈": "Make-up light",
   "防倒帶": "Anti-tip strap",
   "陽台隱形鐵窗": "Balcony invisible grilles",
   "客房掛桿降到 185；主浴鏡櫃加化妝燈；鋼琴加插座；喇叭腳架加防倒帶；女傭房 45° 透視圖改正方向；新增研究「隱形鐵窗」與待拍板。": "Guest rail lowered to 185; make-up lights on the master bath mirror cabinet; piano socket; anti-tip straps for speaker stands; helper 45° view handedness fixed; new invisible-grille research and decision.",
@@ -1028,7 +1027,6 @@
   "主臥燈": "Master light",
   "主臥床頭燈條": "Master bed-head strip",
   "衛浴 1 燈": "Bath 1 light",
-  "衛浴 1 化妝燈": "Bath 1 make-up light",
   "衛浴 2 燈": "Bath 2 light",
   "小孩房燈": "Kid’s room light",
   "客房燈": "Guest room light",
@@ -1147,7 +1145,6 @@
   "床頭閱讀壁燈 IKEA NYMÅNE＋SOLHETTA 2700K": "Bedside reading wall lamp IKEA NYMÅNE + SOLHETTA 2700K",
   "玄關：現有天窗燈 ×3，不加嵌燈": "Foyer: existing skylight panels ×3, no downlights",
   "衣櫃層板底燈帶＋感應": "Wardrobe strip under the shelf + sensor",
-  "鏡櫃中門兩側化妝燈 4000K；鏡櫃底燈帶": "Make-up lights either side of the centre mirror door 4000K; strip under the mirror cabinet",
   "鏡櫃底燈帶兼夜燈": "Strip under the mirror cabinet, doubles as night light",
   "電視櫃底燈條 3000K": "TV console under-strip 3000K",
   "電視牆燈條 Aqara LED Strip T1：看電視當背光": "TV-wall strip Aqara LED Strip T1: backlight for TV time",
@@ -1471,8 +1468,8 @@
   "隔板": "Dividers",
   "檯面上 30；兼夜燈": "30 above counter; doubles as night light",
   "深 19；4 mm 銀鏡門；強化玻璃活動層板": "D19; 4 mm silver mirror doors; adjustable tempered-glass shelves",
-  "除霧片；兩側直條化妝燈 120–200，4000K": "Demister pad; vertical vanity LEDs both sides 120–200, 4000K",
   "鏡櫃到頂 · 分片 A／B／C": "Full-height mirror cabinet · split A/B/C",
-  "195 寬 · 深 19 · 115–237": "W195 · D19 · 115–237"
+  "195 寬 · 深 19 · 115–237": "W195 · D19 · 115–237",
+  "鏡櫃底燈帶": "LED strip under mirror cabinet"
  }
 }
