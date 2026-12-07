@@ -884,7 +884,6 @@
   "客房床頭牆 · 靠窗側": "Guest bedhead wall · window side",
   "插座 · 客房床邊（靠窗側）": "Socket · guest bedside (window side)",
   "小孩房 · 清淨機旁": "Kid's room · beside the purifier",
-  "雲朵燈、夜燈": "Cloud lamp, night light",
   "書房 · 電腦桌下": "Study · under the desk",
   "進門走道（書椅到側牆）": "Entry aisle (desk chair to side wall)",
   "100 × 50 · 靠門對面那側牆": "100 × 50 · on the wall away from the door",
@@ -1343,8 +1342,6 @@
   "已定淘寶款式 8：軟包床頭＋三抽＋排骨架，1500 × 1900，高 32，抽屜在走道側；床墊 Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21。": "Decided: Taobao style 8 — upholstered headboard + three drawers + slatted base, 1500 × 1900, height 32, drawers on the walkway side; mattress Tempur® Prima SmartCool™ Firm Mattress 150 × 190 × 21.",
   "- [淘寶款式 8](https://e.tb.cn/h.jKQNUezkDxSx1pW?tk=qwGo677gDzk)": "- [Taobao style 8](https://e.tb.cn/h.jKQNUezkDxSx1pW?tk=qwGo677gDzk)",
   "全屋燈光": "Whole-home lighting",
-  "客餐廳嵌燈已裝；臥室與書房 IKEA NYMÅNE 4 燈軌道燈；吊扇客廳 56″、陽台 44″。": "Living/dining downlights installed; bedrooms and study IKEA NYMÅNE 4-spot track lights; ceiling fans 56″ living, 44″ balcony.",
-  "- 嵌燈：客餐廳已裝，可調光、可調色溫\n- 主臥、小孩房、客房、書房：原燈位 IKEA NYMÅNE 4 燈白色軌道燈 ×4（S$49.90，[IKEA SG](https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/)）\n  - 燈泡：臥室 Philips MASTER LED ExpertColor GU10 5.5-50W 930 36D；書房 GU10 3500K Ra ≥ 90（淘寶）\n- 燈條：Aqara LED Strip T1 ×2，電視牆、主臥床頭\n- 閱讀壁燈：客房、女傭房 IKEA NYMÅNE 接線式＋SOLHETTA 2700K\n- 吊扇：客廳 56″ 2 葉不帶燈；客廳陽台 44″ 帶燈、IP44 以上（型號待選）\n- 女傭房：吸頂無葉風扇燈，見「女傭房吸頂風扇」": "- Downlights: living/dining installed, dimmable and tunable white\n- Master, kid room, guest room, study: IKEA NYMÅNE 4-spot white track light ×4 at the existing points (S$49.90, [IKEA SG](https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/))\n  - Bulbs: bedrooms Philips MASTER LED ExpertColor GU10 5.5-50W 930 36D; study GU10 3500K Ra ≥ 90 (Taobao)\n- Light strips: Aqara LED Strip T1 ×2, TV wall and master bedhead\n- Reading wall lamps: guest and helper rooms IKEA NYMÅNE wired-in + SOLHETTA 2700K\n- Ceiling fans: living 56″ 2-blade without light; living balcony 44″ with light, IP44 or better (model to choose)\n- Helper room: bladeless ceiling fan light, see \"Helper-room ceiling fan\"",
   "向內平開門，鉸鏈在側牆那邊；laminate 實心門、門底自動落下密封條。": "Inward swing door hinged on the side-wall side; solid laminate door with an automatic drop seal.",
   "攝影機與 Wi-Fi": "Cameras & Wi-Fi",
   "網路：UCG Ultra＋TL-SG1005P＋U7 Lite ×3＋電視櫃 5 口交換器，約 S$801；攝影機：Aqara Camera Hub G350 ×3，約 S$1,683。": "Network: UCG Ultra + TL-SG1005P + U7 Lite ×3 + 5-port switch at the TV console, about S$801; cameras: Aqara Camera Hub G350 ×3, about S$1,683.",
@@ -1384,7 +1381,6 @@
   "・LG CI5Z2420BN，32A": "・LG CI5Z2420BN, 32A",
   "・清淨機；另一孔除濕棒或鋼琴燈": "・Purifier; other outlet for a dehumidifier rod or piano lamp",
   "・KEF 左喇叭": "・KEF left speaker",
-  "・雲朵燈、夜燈；窗簾下": "・Cloud lamp, night light; below the curtain",
   "・附 USB-C；手機充電": "・With USB-C; phone charging",
   "・電視、充電": "・TV, charging",
   "・LG WashTower": "・LG WashTower",
@@ -1463,6 +1459,12 @@
   "吹風機、刮鬍刀、牙刷": "Hair dryer, shaver, toothbrush",
   "鏡門": "Mirror doors",
   "Dyson 吹風機吊掛；雙孔插座": "Dyson dryer hook; double socket",
-  "Dyson 吹風機吊掛": "Dyson dryer hook"
+  "Dyson 吹風機吊掛": "Dyson dryer hook",
+  "雲朵吸頂燈": "Cloud ceiling light",
+  "雲朵吸頂燈 60.5 × 42，可調光調色": "Cloud ceiling light 60.5 × 42, dimmable and tunable",
+  "夜燈": "Night light",
+  "・夜燈；窗簾下": "・Night light; under the curtain",
+  "- 嵌燈：客餐廳已裝，可調光、可調色溫\n- 主臥、客房、書房：原燈位 IKEA NYMÅNE 4 燈白色軌道燈 ×3（S$49.90，[IKEA SG](https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/)）\n  - 燈泡：臥室 Philips MASTER LED ExpertColor GU10 5.5-50W 930 36D；書房 GU10 3500K Ra ≥ 90（淘寶）\n- 小孩房：雲朵吸頂燈 60.5 × 42，可調光調色（3500–5000K）\n- 燈條：Aqara LED Strip T1 ×2，電視牆、主臥床頭\n- 閱讀壁燈：客房、女傭房 IKEA NYMÅNE 接線式＋SOLHETTA 2700K\n- 吊扇：客廳 56″ 2 葉不帶燈；客廳陽台 44″ 帶燈、IP44 以上（型號待選）\n- 女傭房：吸頂無葉風扇燈，見「女傭房吸頂風扇」": "- Downlights: living/dining installed, dimmable and tunable white\n- Master, guest room, study: IKEA NYMÅNE 4-spot white track light ×3 at the existing points (S$49.90, [IKEA SG](https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/))\n  - Bulbs: bedrooms Philips MASTER LED ExpertColor GU10 5.5-50W 930 36D; study GU10 3500K Ra ≥ 90 (Taobao)\n- Kid room: cloud ceiling light 60.5 × 42, dimmable and tunable (3500–5000K)\n- Light strips: Aqara LED Strip T1 ×2, TV wall and master bedhead\n- Reading wall lamps: guest and helper rooms IKEA NYMÅNE wired-in + SOLHETTA 2700K\n- Ceiling fans: living 56″ 2-blade without light; living balcony 44″ with light, IP44 or better (model to choose)\n- Helper room: bladeless ceiling fan light, see \"Helper-room ceiling fan\"",
+  "客餐廳嵌燈已裝；主臥、客房、書房 IKEA NYMÅNE 4 燈軌道燈；小孩房雲朵吸頂燈；吊扇客廳 56″、陽台 44″。": "Living/dining downlights installed; master, guest room and study IKEA NYMÅNE 4-spot track lights; kid room cloud ceiling light; ceiling fans 56″ living, 44″ balcony."
  }
 }

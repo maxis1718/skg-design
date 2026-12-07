@@ -214,6 +214,9 @@ function buildLight(){
       else if(l.type==='down'){const d=svgEl('g',{class:'ld'+(l.surface?' ld-surface':''),transform:`translate(${l.x} ${l.y})`});if(l.ip)d.append(svgEl('circle',{class:'ld-ip',r:2.7}));d.append(svgEl('circle',{r:2.1,fill:c,'fill-opacity':.16}),svgEl('circle',{r:1.25,fill:'#fff',stroke:c,'stroke-width':.5}),svgEl('circle',{r:.6,fill:c}));g.append(d);}
       else if(l.line){g.append(svgEl('polyline',{class:'ll-glow',points:pts(l.line),stroke:c}),svgEl('polyline',{class:'ll ll-'+l.type,points:pts(l.line),stroke:c}));}
       else if(l.type==='pendant'){const w=l.w/cm,h=l.l/cm;g.append(svgEl('rect',{class:'lp',x:l.x-w/2,y:l.y-h/2,width:w,height:h,rx:w/2,fill:c,stroke:c}));}
+      else if(l.type==='cloud'){// cloud-shaped ceiling light, w × l cm bounding box
+        const w=l.w/cm,h=l.l/cm,x=l.x-w/2,y=l.y-h/2,P=(fx,fy)=>`${(x+fx*w).toFixed(2)} ${(y+fy*h).toFixed(2)}`,rx=k=>(k*w).toFixed(2),ry=k=>(k*h).toFixed(2);
+        g.append(svgEl('path',{class:'lcl',d:`M${P(.12,.92)}A${rx(.13)} ${ry(.2)} 0 0 1 ${P(.1,.5)}A${rx(.17)} ${ry(.25)} 0 0 1 ${P(.36,.2)}A${rx(.2)} ${ry(.3)} 0 0 1 ${P(.74,.22)}A${rx(.16)} ${ry(.24)} 0 0 1 ${P(.9,.58)}A${rx(.11)} ${ry(.17)} 0 0 1 ${P(.86,.92)}Z`,fill:c,stroke:c}),svgEl('circle',{cx:l.x,cy:l.y,r:.6,fill:c}));}
       else if(l.type==='ceil'){const R=l.d/2/cm;g.append(svgEl('circle',{class:'lcl',cx:l.x,cy:l.y,r:R,fill:c,stroke:c}),svgEl('circle',{cx:l.x,cy:l.y,r:.6,fill:c}));}
       else if(l.type==='wall'){g.append(svgEl('rect',{class:'lw',x:l.x-1.1,y:l.y-1.1,width:2.2,height:2.2,rx:.4,fill:'#fff',stroke:c}),svgEl('circle',{cx:l.x,cy:l.y,r:.55,fill:c}));}
       else if(l.type==='twin'){// R141 twin-head wall washer: trim + 2 heads, plan beam wedges to the wall face `toWall` cm away along `dir`°, heads splayed by `aims`°
@@ -241,7 +244,7 @@ function renderLightLayer(){
   $('#light-layer').style.display=on?'':'none';$('#plan').classList.toggle('light-mode',on&&here.length>0);
   const lg=$('#light-legend'),blk=$('#light-block');lg.hidden=!on||!here.length;blk.hidden=lg.hidden||isHome(roomId);if(lg.hidden){lg.innerHTML=blk.innerHTML='';return;}
   const all=here.flatMap(id=>lightRooms()[id].lights||[]).map(l=>l.surface?{...l,type:'surface'}:l),chip=(cls,c,txt)=>`<span><i class="lk lk-${cls}" style="--c:${c}"></i>${esc(txt)}</span>`,chips=[];
-  const TYPES=[['down','嵌燈'],['track','軌道燈'],['fanlight','吊扇燈'],['surface','明裝筒燈'],['cove','燈槽'],['wash','洗牆燈'],['twin','雙頭洗牆燈'],['skylight','天窗燈（現有）'],['strip','燈帶'],['pir','衣櫃感應燈'],['wall','壁燈'],['ceil','吸頂燈'],['pendant','吊燈']];
+  const TYPES=[['down','嵌燈'],['track','軌道燈'],['fanlight','吊扇燈'],['surface','明裝筒燈'],['cove','燈槽'],['wash','洗牆燈'],['twin','雙頭洗牆燈'],['skylight','天窗燈（現有）'],['strip','燈帶'],['pir','衣櫃感應燈'],['wall','壁燈'],['ceil','吸頂燈'],['cloud','雲朵吸頂燈'],['pendant','吊燈']];
   if(isHome(roomId)){for(const[ty,nm]of TYPES){const n=all.filter(l=>l.type===ty).length;if(n)chips.push(chip(ty,'#8a6d1f',ty==='down'||ty==='surface'||ty==='track'||ty==='skylight'?`${t(nm)} ${n}`:t(nm)));}if(all.some(l=>l.ip))chips.push(chip('ip','#2b6cb0',t('防水')));}
   else for(const gr of L.groups){const ls=all.filter(l=>l.group===gr.id),k=gr.name;for(const[ty,nm]of TYPES){const n=ls.filter(l=>l.type===ty).length;if(n)chips.push(chip(ty,gr.color,ty==='down'||ty==='surface'||ty==='track'||ty==='skylight'?`${t(nm)} ${n} · ${k}`:`${t(nm)} · ${k}`));}}
   if(here.some(id=>lightRooms()[id].fan))chips.push(chip('fan','#24443b',t('吊扇 · 外圈內不放燈')));

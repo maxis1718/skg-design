@@ -22131,8 +22131,8 @@
         "mount": 30,
         "place": "小孩房 · 日後床頭 · 靠窗角（靠主臥那面牆）",
         "name": "插座 · 小孩房床頭",
-        "use": "雲朵燈、夜燈",
-        "notes": "・雲朵燈、夜燈；窗簾下"
+        "use": "夜燈",
+        "notes": "・夜燈；窗簾下"
       },
       {
         "id": "sock-helper-bed",
@@ -23267,8 +23267,8 @@
     "lighting-design": {
       "title": "全屋燈光",
       "updated": "2026-11-29",
-      "summary": "客餐廳嵌燈已裝；臥室與書房 IKEA NYMÅNE 4 燈軌道燈；吊扇客廳 56″、陽台 44″。",
-      "body": "- 嵌燈：客餐廳已裝，可調光、可調色溫\n- 主臥、小孩房、客房、書房：原燈位 IKEA NYMÅNE 4 燈白色軌道燈 ×4（S$49.90，[IKEA SG](https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/)）\n  - 燈泡：臥室 Philips MASTER LED ExpertColor GU10 5.5-50W 930 36D；書房 GU10 3500K Ra ≥ 90（淘寶）\n- 燈條：Aqara LED Strip T1 ×2，電視牆、主臥床頭\n- 閱讀壁燈：客房、女傭房 IKEA NYMÅNE 接線式＋SOLHETTA 2700K\n- 吊扇：客廳 56″ 2 葉不帶燈；客廳陽台 44″ 帶燈、IP44 以上（型號待選）\n- 女傭房：吸頂無葉風扇燈，見「女傭房吸頂風扇」",
+      "summary": "客餐廳嵌燈已裝；主臥、客房、書房 IKEA NYMÅNE 4 燈軌道燈；小孩房雲朵吸頂燈；吊扇客廳 56″、陽台 44″。",
+      "body": "- 嵌燈：客餐廳已裝，可調光、可調色溫\n- 主臥、客房、書房：原燈位 IKEA NYMÅNE 4 燈白色軌道燈 ×3（S$49.90，[IKEA SG](https://www.ikea.com/sg/en/p/nymane-ceiling-spotlight-with-4-spots-white-70337701/)）\n  - 燈泡：臥室 Philips MASTER LED ExpertColor GU10 5.5-50W 930 36D；書房 GU10 3500K Ra ≥ 90（淘寶）\n- 小孩房：雲朵吸頂燈 60.5 × 42，可調光調色（3500–5000K）\n- 燈條：Aqara LED Strip T1 ×2，電視牆、主臥床頭\n- 閱讀壁燈：客房、女傭房 IKEA NYMÅNE 接線式＋SOLHETTA 2700K\n- 吊扇：客廳 56″ 2 葉不帶燈；客廳陽台 44″ 帶燈、IP44 以上（型號待選）\n- 女傭房：吸頂無葉風扇燈，見「女傭房吸頂風扇」",
       "sources": [
         {
           "title": "Aqara LED Strip T1 規格（600 lm／2 m、2700–6500K、5 W/m）",
@@ -24308,7 +24308,7 @@
       "kid": {
         "name": "小孩房",
         "cct": {
-          "k": "3000K",
+          "k": "3500–5000K",
           "at": [
             276.0,
             191.5
@@ -24316,45 +24316,17 @@
         },
         "lights": [
           {
-            "id": "k-track",
-            "type": "track",
+            "id": "k-cloud",
+            "type": "cloud",
             "group": "kid",
-            "line": [
-              [
-                298.47,
-                187.3
-              ],
-              [
-                319.17,
-                187.3
-              ]
-            ],
-            "spots": [
-              [
-                301.17,
-                187.3,
-                -162
-              ],
-              [
-                306.27,
-                187.3,
-                122
-              ],
-              [
-                311.37,
-                187.3,
-                71
-              ],
-              [
-                316.47,
-                187.3,
-                -18
-              ]
-            ]
+            "x": 308.82,
+            "y": 187.3,
+            "w": 60.5,
+            "l": 42
           }
         ],
         "notes": [
-          "原有燈位明裝 IKEA NYMÅNE 4 燈軌道燈 3000K，燈頭不朝床頭"
+          "雲朵吸頂燈 60.5 × 42，可調光調色"
         ]
       },
       "guest": {
