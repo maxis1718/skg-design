@@ -1178,6 +1178,8 @@ function renderSection(elev, view, state) {
       // b.inset: inner drawer behind a door — front set back by inset; b.groove: top finger groove on classic fronts.
       const dx = open ? (view.drawerExtension ?? ext - 5) : 0, bx = b.boxFrom ?? back, bt = b.boxTo ?? D - 4, ins = b.inset ?? 0;
       g.rect(bx + dx, y0 + (b.boxLift ?? 2), bt - bx, b.boxH ?? b.h - 6, {fill:b.boxH ? '#f3efe6' : 'none', stroke:C.thin, 'stroke-width':.3});
+      // b.inner {h, label}: a shallow drawer nested at the top of this drawer box (drawer-in-drawer), moves with it.
+      if (b.inner) { const ih = b.inner.h, iy = y0 + (b.boxLift ?? 2) + (b.boxH ?? b.h - 6) - ih - 1; g.rect(bx + dx + 3, iy, bt - bx - 7, ih, {fill:'#fac775', 'fill-opacity':.55, stroke:'#854f0b', 'stroke-width':.35}); if (b.inner.label) g.text(bx + dx + 5, iy + ih / 2 - f * .3, b.inner.label, {fill:'#633806', 'font-size':f * .66}); }
       g.rect(D - ins - 1.8 + dx, y0 + .2, 1.8, b.h - .4 - (FS ? FS.groove ?? 2 : b.groove ?? 0), {fill:C.front, stroke:C.line, 'stroke-width':.35});
       if (!b.noLabel) g.text(D + dx + 1.6, y0 + b.h / 2 - f * .3, b.short || b.label, {fill:C.line, 'font-size':f * .74});
     } else if (b.kind === 'cabinet') {

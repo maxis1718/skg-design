@@ -7638,7 +7638,7 @@
         {
           "id": "b",
           "name": "B",
-          "note": "B：電器櫃最下格改開門＋內抽（45 高外抽屜太深）",
+          "note": "B：鍋具抽屜裡上方再套一個淺內抽，放鍋鏟、蓋子；下層放鍋子",
           "units": {
             "tower": {
               "w": 60,
@@ -7655,9 +7655,12 @@
                 {
                   "kind": "drawers",
                   "h": 45,
-                  "label": "開門＋內抽",
-                  "short": "內抽",
-                  "inset": 2.5
+                  "label": "鍋具抽屜＋內抽",
+                  "short": "鍋具抽屜",
+                  "inner": {
+                    "h": 10,
+                    "label": "內抽"
+                  }
                 },
                 {
                   "kind": "board",
@@ -7756,14 +7759,10 @@
               ],
               "fronts": [
                 {
-                  "kind": "door",
+                  "kind": "drawer",
                   "from": 7.5,
                   "to": 52.5,
-                  "count": 1,
-                  "hinges": [
-                    "R"
-                  ],
-                  "label": "開門＋內抽"
+                  "label": "鍋具抽屜"
                 },
                 {
                   "kind": "door",
@@ -7780,9 +7779,9 @@
           },
           "spec": {
             "鍋具抽屜": {
-              "zone": "開門＋內抽",
+              "zone": "鍋具抽屜＋內抽",
               "h": "面板 45",
-              "note": "門內 Blum LEGRABOX 內抽"
+              "note": "Blum LEGRABOX；裡面上方淺內抽"
             }
           }
         }
