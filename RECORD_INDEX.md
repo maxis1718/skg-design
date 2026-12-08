@@ -34,7 +34,7 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | KIT-03 | `kitchen-upper-worktop` | Dry kitchen | 167.5 × 65 |
 | KIT-21 | `coffee-machine` | 咖啡機 | 8.4 × 33 |
 | KIT-22 | `water-purifier` | 飲水機 | 8.8 × 8.8 |
-| KIT-04 | `kitchen-lower-worktop` | Wet kitchen | 320.5 × 65 |
+| KIT-04 | `kitchen-lower-worktop` | Wet kitchen | 335.8 × 65 |
 | HLP-01 | `helper-bed` | 女傭房收納床台 | 107 × 205 |
 | HLP-03 | `helper-wall-cabinet` | 女傭房床尾層架 | 59 × 20 |
 | HLP-04 | `helper-mirror` | 女傭房鏡子 | 3 × 30 |
@@ -47,7 +47,7 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | BTH-01 | `bath1-mirror-cabinet` | 主浴洗手台＋鏡櫃 | 197.7 × 50 |
 | BTH-02 | `bath2-mirror-cabinet` | 衛浴 2 洗手台＋整面鏡櫃 | 169.8 × 57.2 |
 | KIT-05 | `kitchen-sink` | 水槽 | 61 × 50 |
-| KIT-10 | `kitchen-oven` | 爐下烤箱 | 80 × 60 |
+| KIT-10 | `kitchen-oven` | 爐下烤箱 | 60 × 60 |
 | KIT-06 | `kitchen-hob` | 電磁爐 LG CI5Z2420BN | 75 × 42 |
 | KIT-07 | `appliance-tower` | 電器櫃 | 60 × 65 |
 | KIT-08 | `dishwasher` | 洗碗機 | 60 × 60 |
