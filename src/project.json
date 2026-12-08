@@ -2720,7 +2720,7 @@
       "id": "spice-pullout-r",
       "code": "KIT-11",
       "room_id": "kitchen",
-      "name": "窄拉籃 · 右",
+      "name": "爐右抽屜",
       "bounds_pt": [
         515.61,
         334.75,
@@ -2729,7 +2729,7 @@
       ],
       "dimensions": {
         "w": {
-          "cm": 20,
+          "cm": 41.5,
           "status": "design"
         },
         "d": {
@@ -7073,34 +7073,6 @@
             }
           ]
         },
-        "narrow": {
-          "w": 21.5,
-          "h": 87,
-          "bands": [
-            {
-              "kind": "plinth",
-              "h": 7.5,
-              "label": "踢腳"
-            },
-            {
-              "kind": "cabinet",
-              "h": 79.5,
-              "label": "窄櫃"
-            }
-          ],
-          "fronts": [
-            {
-              "kind": "door",
-              "from": 7.5,
-              "to": 87,
-              "count": 1,
-              "hinges": [
-                "L"
-              ],
-              "label": "窄櫃"
-            }
-          ]
-        },
         "end-r": {
           "w": 2,
           "h": 240,
@@ -7120,6 +7092,57 @@
             {
               "kind": "panel",
               "h": 85
+            }
+          ]
+        },
+        "drawers-r": {
+          "w": 41.5,
+          "d": 60,
+          "h": 87,
+          "board": 1.8,
+          "bands": [
+            {
+              "kind": "plinth",
+              "h": 7.5,
+              "label": "踢腳"
+            },
+            {
+              "kind": "drawers",
+              "h": 34.5,
+              "label": "下層抽屜",
+              "short": "下層"
+            },
+            {
+              "kind": "drawers",
+              "h": 27.5,
+              "label": "中層抽屜",
+              "short": "中層"
+            },
+            {
+              "kind": "drawers",
+              "h": 17.5,
+              "label": "上層 · 鍋鏟、刀具",
+              "short": "上層"
+            }
+          ],
+          "fronts": [
+            {
+              "kind": "drawer",
+              "from": 7.5,
+              "to": 42,
+              "label": "下層抽屜"
+            },
+            {
+              "kind": "drawer",
+              "from": 42,
+              "to": 69.5,
+              "label": "中層抽屜"
+            },
+            {
+              "kind": "drawer",
+              "from": 69.5,
+              "to": 87,
+              "label": "上層"
             }
           ]
         }
@@ -7201,12 +7224,8 @@
               "x": 22
             },
             {
-              "ref": "spice-r",
+              "ref": "drawers-r",
               "x": 82
-            },
-            {
-              "ref": "narrow",
-              "x": 102
             },
             {
               "ref": "dw",
@@ -7297,7 +7316,6 @@
             2,
             22,
             82,
-            102,
             123.5,
             186.5
           ],
@@ -7359,12 +7377,8 @@
           "width": 191.8,
           "units": [
             {
-              "ref": "spice-r",
+              "ref": "drawers-r",
               "x": 0
-            },
-            {
-              "ref": "narrow",
-              "x": 20
             },
             {
               "ref": "dw",
@@ -7438,7 +7452,6 @@
           ],
           "hcuts": [
             0,
-            20,
             41.5,
             104.5,
             191.8
@@ -7479,12 +7492,8 @@
               "x": 22
             },
             {
-              "ref": "spice-r",
+              "ref": "drawers-r",
               "x": 82
-            },
-            {
-              "ref": "narrow",
-              "x": 102
             },
             {
               "ref": "dw",
@@ -7607,7 +7616,6 @@
             2,
             22,
             82,
-            102,
             123.5,
             186.5,
             273.8,
@@ -7824,8 +7832,8 @@
             },
             {
               "x": 80,
-              "w": 20,
-              "label": "拉籃"
+              "w": 41.5,
+              "label": "抽屜"
             }
           ],
           "hood": {
@@ -7953,8 +7961,8 @@
         },
         {
           "zone": "窄拉籃",
-          "h": "寬 20 ×2",
-          "note": "左離門端 2"
+          "h": "寬 20",
+          "note": "爐左"
         },
         {
           "zone": "踢腳",
@@ -7981,16 +7989,22 @@
     "spice-pullout-r": {
       "alias": "kitchen-hob",
       "object_id": "spice-pullout-r",
-      "title": "窄拉籃 · 右",
+      "title": "爐右抽屜",
       "views": [
-        "wall",
-        "spice-section"
+        "wall"
       ],
       "focus": [
-        "spice-r"
+        "drawers-r"
       ],
       "specFirst": [
-        "窄拉籃"
+        "爐右抽屜"
+      ],
+      "spec": [
+        {
+          "zone": "爐右抽屜",
+          "h": "寬 41.5",
+          "note": "3 層：上層鍋鏟、刀具；中下層保鮮膜、乾貨"
+        }
       ]
     },
     "bath1-mirror-cabinet": {
@@ -10209,18 +10223,7 @@
               "el": "rect",
               "x": 82,
               "y": 22,
-              "width": 20,
-              "height": 60,
-              "fill": "none",
-              "stroke": "#b9c2bb",
-              "stroke-width": 0.22,
-              "stroke-dasharray": "1.6 1"
-            },
-            {
-              "el": "rect",
-              "x": 102,
-              "y": 22,
-              "width": 21.5,
+              "width": 41.5,
               "height": 60,
               "fill": "none",
               "stroke": "#b9c2bb",
@@ -10240,20 +10243,11 @@
             },
             {
               "el": "text",
-              "x": 92,
+              "x": 102.75,
               "y": 68,
               "font-size": 5.6,
               "fill": "#7f8c84",
-              "label": "拉籃",
-              "text-anchor": "middle"
-            },
-            {
-              "el": "text",
-              "x": 112.75,
-              "y": 68,
-              "font-size": 5.6,
-              "fill": "#7f8c84",
-              "label": "窄櫃",
+              "label": "抽屜",
               "text-anchor": "middle"
             },
             {

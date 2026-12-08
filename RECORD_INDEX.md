@@ -52,7 +52,7 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | KIT-07 | `appliance-tower` | 電器櫃 | 60 × 65 |
 | KIT-08 | `dishwasher` | 洗碗機 | 60 × 60 |
 | KIT-09 | `spice-pullout` | 窄拉籃 · 左 | 20 × 60 |
-| KIT-11 | `spice-pullout-r` | 窄拉籃 · 右 | 20 × 60 |
+| KIT-11 | `spice-pullout-r` | 爐右抽屜 | 41.5 × 60 |
 | KID-01 | `kid-wardrobe` | 小孩房衣櫃 | 120 × 60 |
 | STD-04 | `study-wardrobe` | 書房衣櫃 | 120 × 60 |
 | STD-05 | `study-desk` | 書房電腦桌 | 100 × 50 |
