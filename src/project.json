@@ -11315,11 +11315,11 @@
             },
             {
               "type": "dk-socket",
-              "x": 208.5,
-              "y": 70,
+              "x": 160.5,
+              "y": 80,
               "dashed": true,
               "label": "櫃內雙孔插座",
-              "anchor": "end",
+              "anchor": "start",
               "size": 0.55,
               "when": "open"
             },
@@ -11500,11 +11500,11 @@
             },
             {
               "type": "dk-socket",
-              "x": 55.5,
-              "y": 70,
+              "x": 7.5,
+              "y": 80,
               "dashed": true,
               "label": "櫃內雙孔插座",
-              "anchor": "end",
+              "anchor": "start",
               "size": 0.55,
               "when": "open"
             },
