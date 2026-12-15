@@ -45,7 +45,7 @@ selectedVersions.master=MASTER_KEYS[(new URLSearchParams(location.search).get('m
 // TV console (R149): decided three bays 220 = console-3 (base data + elevations['tv-console']); the four-bay 230 scheme deleted. No selector; any old ?console= value is dropped from the URL.
 // Kid room schemes: A = kid-a (bed 160 × 80), B = kid-b (extendable cloud bed 130 × 132–212). ?kid=a|b. Plan geometry toggles via [data-kid-plan].
 const KID_KEYS={a:'kid-a',b:'kid-b'};
-selectedVersions.kid=KID_KEYS[(new URLSearchParams(location.search).get('kid')||'').toLowerCase()]||KID_KEYS.a;
+selectedVersions.kid=KID_KEYS[(new URLSearchParams(location.search).get('kid')||'').toLowerCase()]||KID_KEYS.a;selectedVersions.kidStage=new URLSearchParams(location.search).get('kidstage')||'';
 const LIVING_KEYS={a:'console-3'};
 selectedVersions.living=LIVING_KEYS.a;
 const room=id=>project.rooms.find(r=>r.id===id), baseObject=id=>project.objects.find(o=>o.id===id);
@@ -349,10 +349,12 @@ function renderKidVersion(){
  seg.innerHTML=kidVersions().map(x=>`<button type="button" class="tool ${x.id===v.id?'active':''}" data-kid-version="${esc(x.id)}" aria-pressed="${x.id===v.id}" title="${esc(x.name)}">${esc(shortV(x.name))}</button>`).join('');
  $('#kid-version-group').hidden=roomId!=='kid'||kidVersions().length<2;
  $$('[data-kid-plan]').forEach(g=>g.toggleAttribute('hidden',g.dataset.kidPlan!==v.layout));
+ // v.stages [{id,name}]: sub-states inside a scheme (e.g. extendable bed lengths), drawn as [data-kid-stage] groups; ?kidstage=<id>.
+ const st=$('#kid-stage');if(st){const ss=v.stages||[],cur=ss.find(x=>x.id===selectedVersions.kidStage)||ss[0];st.hidden=!ss.length||roomId!=='kid';st.innerHTML=ss.map(x=>`<button type="button" class="tool ${x===cur?'active':''}" data-kid-stage-btn="${esc(x.id)}" aria-pressed="${x===cur}">${esc(x.name)}</button>`).join('');$$('[data-kid-stage]').forEach(g=>g.toggleAttribute('hidden',!cur||g.dataset.kidStage!==cur.id));}
 }
 function chooseKidVersion(id){
- if(!kidVersions().some(v=>v.id===id)||id===kidVersion()?.id)return;selectedVersions.kid=id;
- const key=Object.keys(KID_KEYS).find(k=>KID_KEYS[k]===id),u=new URL(location.href);if(key!=='a')u.searchParams.set('kid',key);else u.searchParams.delete('kid');history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();
+ if(!kidVersions().some(v=>v.id===id)||id===kidVersion()?.id)return;selectedVersions.kid=id;selectedVersions.kidStage='';
+ const key=Object.keys(KID_KEYS).find(k=>KID_KEYS[k]===id),u=new URL(location.href);u.searchParams.delete('kidstage');if(key!=='a')u.searchParams.set('kid',key);else u.searchParams.delete('kid');history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();
  buildPower();selectRoom(roomId,{keepObject:true});
 }
 function chooseMasterVersion(id){
@@ -591,6 +593,7 @@ $('#kitchen-version').addEventListener('click',e=>{const b=e.target.closest('[da
 $('#layout-version').addEventListener('click',e=>{const b=e.target.closest('[data-layout-version]');if(b)chooseLayout(b.dataset.layoutVersion);});
 $('#guest-version').addEventListener('click',e=>{const b=e.target.closest('[data-guest-version]');if(b)chooseGuestVersion(b.dataset.guestVersion);});
 $('#master-version').addEventListener('click',e=>{const b=e.target.closest('[data-master-version]');if(b)chooseMasterVersion(b.dataset.masterVersion);});
+$('#kid-stage')?.addEventListener('click',e=>{const b=e.target.closest('[data-kid-stage-btn]');if(!b)return;selectedVersions.kidStage=b.dataset.kidStageBtn;const u=new URL(location.href),v=kidVersion();if(b.dataset.kidStageBtn!==v?.stages?.[0]?.id)u.searchParams.set('kidstage',b.dataset.kidStageBtn);else u.searchParams.delete('kidstage');history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();renderKidVersion();});
 $('#kid-version').addEventListener('click',e=>{const b=e.target.closest('[data-kid-version]');if(b)chooseKidVersion(b.dataset.kidVersion);});
 $('.brand').addEventListener('click',e=>{e.preventDefault();selectRoom('floor');});
 // Static shell text: translate text nodes and a few attributes, remembering the Chinese source per node.
