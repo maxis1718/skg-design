@@ -1,6 +1,23 @@
 <g data-object="kid-bed" class="furnishing-group">
-<path class="furnishing" d="M273.36 149.01 L318.71 149.01 L318.71 171.69 L273.36 171.69 Z" fill="none" stroke="currentColor" stroke-width="0.36" stroke-linejoin="round"/>
-<path class="furnishing" d="M274.35 150.57 L317.72 150.57 L317.72 170.13 L274.35 170.13 Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M274.92 153.51 L282.86 153.51 L282.86 167.19 L274.92 167.19 Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M284.70 171.41 L311.62 171.41" fill="none" stroke="currentColor" stroke-width="0.3" stroke-dasharray="1 .6"/>
+<g data-kid-stage="a-1">
+<path class="furnishing" d="M273.36 149.58 L314.46 149.58 L314.46 175.23 L273.36 175.23 Z" fill="none" stroke="currentColor" stroke-width="0.36" stroke-linejoin="round"/>
+<path class="furnishing" d="M273.36 149.01 L274.21 149.01 L274.21 175.80 L273.36 175.80 Z" fill="none" stroke="currentColor" stroke-width="0.3" stroke-linejoin="round"/>
+<path class="furnishing" d="M313.90 149.58 L314.46 149.58 L314.46 175.23 L313.90 175.23 Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.41 156.40 L281.41 156.40 L281.41 168.40 L275.41 168.40 Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<text x="296.91" y="163.40" font-size="2.6" fill="currentColor" stroke="none" text-anchor="middle" opacity=".6">長 145</text>
+</g>
+<g data-kid-stage="a-2" hidden>
+<path class="furnishing" d="M273.36 149.58 L322.97 149.58 L322.97 175.23 L273.36 175.23 Z" fill="none" stroke="currentColor" stroke-width="0.36" stroke-linejoin="round"/>
+<path class="furnishing" d="M273.36 149.01 L274.21 149.01 L274.21 175.80 L273.36 175.80 Z" fill="none" stroke="currentColor" stroke-width="0.3" stroke-linejoin="round"/>
+<path class="furnishing" d="M322.40 149.58 L322.97 149.58 L322.97 175.23 L322.40 175.23 Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.41 156.40 L281.41 156.40 L281.41 168.40 L275.41 168.40 Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<text x="301.16" y="163.40" font-size="2.6" fill="currentColor" stroke="none" text-anchor="middle" opacity=".6">長 175</text>
+</g>
+<g data-kid-stage="a-3" hidden>
+<path class="furnishing" d="M273.36 149.58 L331.47 149.58 L331.47 175.23 L273.36 175.23 Z" fill="none" stroke="currentColor" stroke-width="0.36" stroke-linejoin="round"/>
+<path class="furnishing" d="M273.36 149.01 L274.21 149.01 L274.21 175.80 L273.36 175.80 Z" fill="none" stroke="currentColor" stroke-width="0.3" stroke-linejoin="round"/>
+<path class="furnishing" d="M330.90 149.58 L331.47 149.58 L331.47 175.23 L330.90 175.23 Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.41 156.40 L281.41 156.40 L281.41 168.40 L275.41 168.40 Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<text x="305.42" y="163.40" font-size="2.6" fill="currentColor" stroke="none" text-anchor="middle" opacity=".6">長 205</text>
+</g>
 </g>

@@ -846,7 +846,7 @@
           },
           {
             "label": "床",
-            "value": "160 × 80"
+            "value": "90.5 × 145／175／205 · 伸縮兒童床 3 檔，靠窗"
           },
           {
             "label": "清淨機",
@@ -857,7 +857,7 @@
         "clearances": [],
         "build": []
       },
-      "key": "床 160 × 80 在窗邊"
+      "key": "伸縮兒童床 90.5 × 145–205，靠窗"
     },
     {
       "id": "study",
@@ -3957,24 +3957,20 @@
       "bounds_pt": [
         273.36,
         149.01,
-        318.714,
-        171.687
+        314.462,
+        175.797
       ],
       "dimensions": {
         "w": {
-          "cm": 160,
+          "cm": 145,
           "status": "design"
         },
         "d": {
-          "cm": 80,
+          "cm": 90.5,
           "status": "design"
         }
       },
-      "actual": {
-        "w": 160,
-        "d": 80
-      },
-      "source_note": "160 × 80",
+      "source_note": "伸縮兒童床 · 櫻桃色 · 橡膠木\n寬 90.5（床頭 94.5）；長 145／175／205（床墊 80 × 141／171／201）；床頭高 70",
       "status": "user-design"
     }
   ],
@@ -5426,7 +5422,81 @@
         "id": "kid-a",
         "name": "方案 A",
         "layout": "kid-a",
-        "tagline": "床 160 × 80"
+        "tagline": "伸縮兒童床 90.5 × 145–205",
+        "stages": [
+          {
+            "id": "a-1",
+            "name": "1 檔",
+            "objectOverrides": {
+              "kid-bed": {
+                "bounds_pt": [
+                  273.36,
+                  149.01,
+                  314.462,
+                  175.797
+                ],
+                "dimensions": {
+                  "w": {
+                    "cm": 145,
+                    "status": "design"
+                  },
+                  "d": {
+                    "cm": 90.5,
+                    "status": "design"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "a-2",
+            "name": "2 檔",
+            "objectOverrides": {
+              "kid-bed": {
+                "bounds_pt": [
+                  273.36,
+                  149.01,
+                  322.966,
+                  175.797
+                ],
+                "dimensions": {
+                  "w": {
+                    "cm": 175,
+                    "status": "design"
+                  },
+                  "d": {
+                    "cm": 90.5,
+                    "status": "design"
+                  }
+                }
+              }
+            }
+          },
+          {
+            "id": "a-3",
+            "name": "3 檔",
+            "objectOverrides": {
+              "kid-bed": {
+                "bounds_pt": [
+                  273.36,
+                  149.01,
+                  331.47,
+                  175.797
+                ],
+                "dimensions": {
+                  "w": {
+                    "cm": 205,
+                    "status": "design"
+                  },
+                  "d": {
+                    "cm": 90.5,
+                    "status": "design"
+                  }
+                }
+              }
+            }
+          }
+        ]
       },
       {
         "id": "kid-b",
@@ -5479,76 +5549,53 @@
         "stages": [
           {
             "id": "b-1",
-            "name": "收合"
+            "name": "收合",
+            "objectOverrides": {
+              "kid-bed": {
+                "bounds_pt": [
+                  273.36,
+                  149.01,
+                  310.777,
+                  185.86
+                ],
+                "dimensions": {
+                  "w": {
+                    "cm": 132,
+                    "status": "design"
+                  },
+                  "d": {
+                    "cm": 130,
+                    "status": "design"
+                  }
+                }
+              }
+            }
           },
           {
             "id": "b-2",
-            "name": "展開"
+            "name": "展開",
+            "objectOverrides": {
+              "kid-bed": {
+                "bounds_pt": [
+                  273.36,
+                  149.01,
+                  333.454,
+                  185.86
+                ],
+                "dimensions": {
+                  "w": {
+                    "cm": 212,
+                    "status": "design"
+                  },
+                  "d": {
+                    "cm": 130,
+                    "status": "design"
+                  }
+                }
+              }
+            }
           }
         ]
-      },
-      {
-        "id": "kid-c",
-        "name": "方案 C",
-        "layout": "kid-c",
-        "tagline": "伸縮兒童床 90.5 × 145–205",
-        "key": "伸縮兒童床 90.5 × 145–205，靠窗",
-        "plan": {
-          "watch": [],
-          "items": [
-            {
-              "label": "衣櫃",
-              "value": "120 × 60 · 原有",
-              "object": "kid-wardrobe"
-            },
-            {
-              "label": "床",
-              "value": "90.5 × 145／175／205 · 伸縮兒童床 3 檔，靠窗"
-            },
-            {
-              "label": "清淨機",
-              "value": "Dyson Purifier Cool Formaldehyde TP09",
-              "object": "kid-fan"
-            }
-          ],
-          "clearances": [],
-          "build": []
-        },
-        "stages": [
-          {
-            "id": "c-1",
-            "name": "1 檔"
-          },
-          {
-            "id": "c-2",
-            "name": "2 檔"
-          },
-          {
-            "id": "c-3",
-            "name": "3 檔"
-          }
-        ],
-        "objectOverrides": {
-          "kid-bed": {
-            "bounds_pt": [
-              273.36,
-              149.01,
-              331.47,
-              175.797
-            ],
-            "dimensions": {
-              "w": {
-                "cm": 205,
-                "status": "design"
-              },
-              "d": {
-                "cm": 90.5,
-                "status": "design"
-              }
-            },
-            "source_note": "伸縮兒童床 · 櫻桃色 · 橡膠木\n寬 90.5（床頭 94.5）；長 145／175／205（床墊 80 × 141／171／201）；床頭高 70"
-          }
-        }
       }
     ]
   },
