@@ -43,6 +43,9 @@ selectedVersions.guest=GUEST_KEYS.a;
 const MASTER_KEYS={a:'master-a'};
 selectedVersions.master=MASTER_KEYS[(new URLSearchParams(location.search).get('master')||'').toLowerCase()]||MASTER_KEYS.a;
 // TV console (R149): decided three bays 220 = console-3 (base data + elevations['tv-console']); the four-bay 230 scheme deleted. No selector; any old ?console= value is dropped from the URL.
+// Kid room schemes: A = kid-a (bed 160 × 80), B = kid-b (extendable cloud bed 130 × 132–212). ?kid=a|b. Plan geometry toggles via [data-kid-plan].
+const KID_KEYS={a:'kid-a',b:'kid-b'};
+selectedVersions.kid=KID_KEYS[(new URLSearchParams(location.search).get('kid')||'').toLowerCase()]||KID_KEYS.a;
 const LIVING_KEYS={a:'console-3'};
 selectedVersions.living=LIVING_KEYS.a;
 const room=id=>project.rooms.find(r=>r.id===id), baseObject=id=>project.objects.find(o=>o.id===id);
@@ -51,13 +54,15 @@ function layoutSpec(){return (project.layouts||[]).find(l=>l.id===layoutId);}
 function guestVersions(){return project.roomVersions?.guest||[];}
 function masterVersions(){return project.roomVersions?.master||[];}
 function masterVersion(){const vs=masterVersions();return vs.find(v=>v.id===selectedVersions.master)||vs[0];}
+function kidVersions(){return project.roomVersions?.kid||[];}
+function kidVersion(){const vs=kidVersions();return vs.find(v=>v.id===selectedVersions.kid)||vs[0];}
 function livingVersions(){return project.roomVersions?.living||[];}
 function livingVersion(){const vs=livingVersions();return vs.find(v=>v.id===selectedVersions.living)||vs[0];}
 function guestVersion(){const vs=guestVersions();return vs.find(v=>v.id===selectedVersions.guest)||vs[0];}
 function kitchenVersion(){const vs=kitchenVersions();return vs.find(v=>v.id===selectedVersions.kitchen)||vs.find(v=>v.id===KITCHEN_KEYS.a)||vs[0];}
 function syncLangLinks(){$$('[data-lang]').forEach(a=>{const u=new URL(location.href);u.searchParams.set('lang',a.dataset.lang);a.href=u.pathname+u.search+u.hash;});}
-function syncKitchenURL(){const u=new URL(location.href);const dead=['kitchen','console',...[['master',MASTER_KEYS],['layout',LAYOUT_KEYS],['guest',GUEST_KEYS]].filter(([,K])=>Object.keys(K).length<2).map(([k])=>k),...(u.searchParams.get('lang')==='zh'?['lang']:[])];if(dead.some(k=>u.searchParams.has(k))){dead.forEach(k=>u.searchParams.delete(k));history.replaceState(null,'',u.pathname+u.search+u.hash);}syncLangLinks();}
-function object(id){const o=baseObject(id);if(!o)return;const patch=o.room_id==='kitchen'?kitchenVersion()?.objectOverrides?.[id]:o.room_id==='master'?masterVersion()?.objectOverrides?.[id]:o.room_id==='living'?livingVersion()?.objectOverrides?.[id]:null;return patch?{...o,...patch,dimensions:patch.dimensions?{...o.dimensions,...patch.dimensions}:o.dimensions}:o;}
+function syncKitchenURL(){const u=new URL(location.href);const dead=['kitchen','console',...[['master',MASTER_KEYS],['kid',KID_KEYS],['layout',LAYOUT_KEYS],['guest',GUEST_KEYS]].filter(([,K])=>Object.keys(K).length<2).map(([k])=>k),...(u.searchParams.get('lang')==='zh'?['lang']:[])];if(dead.some(k=>u.searchParams.has(k))){dead.forEach(k=>u.searchParams.delete(k));history.replaceState(null,'',u.pathname+u.search+u.hash);}syncLangLinks();}
+function object(id){const o=baseObject(id);if(!o)return;const patch=o.room_id==='kitchen'?kitchenVersion()?.objectOverrides?.[id]:o.room_id==='master'?masterVersion()?.objectOverrides?.[id]:o.room_id==='kid'?kidVersion()?.objectOverrides?.[id]:o.room_id==='living'?livingVersion()?.objectOverrides?.[id]:null;return patch?{...o,...patch,dimensions:patch.dimensions?{...o.dimensions,...patch.dimensions}:o.dimensions}:o;}
 function visibleObjects(){return project.objects.filter(o=>(!o.onlyLayouts||o.onlyLayouts.includes(kitchenVersion()?.layout))&&(!o.onlyGuest||o.onlyGuest.includes(guestVersion()?.layout))&&(!o.onlyMaster||o.onlyMaster.includes(masterVersion()?.layout))).map(o=>object(o.id));}
 const actual=o=>o.actual||{};
 const dimension=d=>num(d.cm);
@@ -317,7 +322,7 @@ function renderKitchenVersion(){
    tower.append(svgEl('rect',{x:x0,y:y0,width:x1-x0,height:y1-y0,fill:'#d5c2a5','fill-opacity':'.65',stroke:'#8e704c','stroke-width':'.5'}));
    tower.append(svgEl('path',{d:`M${x0+2} ${y0+5}H${x1-2}M${x0+2} ${y0+9}H${x1-2}M${x0+2} ${y0+13}H${x1-2}`,stroke:'#8e704c','stroke-width':'.4'}));
  }
- renderGuestVersion();renderMasterVersion();
+ renderGuestVersion();renderMasterVersion();renderKidVersion();
  $('#kitchen-version-group').hidden=roomId!=='kitchen'||kitchenVersions().length<2;renderLayoutVersion();$('#version-toolbar').hidden=$$('#version-toolbar .version-group').every(g=>g.hidden);
  const visible=new Set(visibleObjects().map(o=>o.id));
  $$('.object-hit,.object-fill').forEach(el=>{const o=object(el.dataset.object);el.style.display=visible.has(o.id)?'':'none';const[x0,y0,x1,y1]=o.bounds_pt;for(const[k,v]of Object.entries({x:x0,y:y0,width:x1-x0,height:y1-y0}))el.setAttribute(k,v);if(el.classList.contains('object-hit')){el.setAttribute('aria-label',`${o.name}${t('，')}${size(o)} cm`);}});
@@ -337,6 +342,18 @@ function renderMasterVersion(){
  seg.innerHTML=masterVersions().map(x=>`<button type="button" class="tool ${x.id===v.id?'active':''}" data-master-version="${esc(x.id)}" aria-pressed="${x.id===v.id}" title="${esc(x.name)}">${esc(shortV(x.name))}</button>`).join('');
  $('#master-version-group').hidden=roomId!=='master'||masterVersions().length<2;
  $$('[data-master-plan]').forEach(g=>g.toggleAttribute('hidden',g.dataset.masterPlan!==v.layout));
+}
+function renderKidVersion(){
+ const v=kidVersion(),seg=$('#kid-version');if(!v||!seg){$('#kid-version-group')&&($('#kid-version-group').hidden=true);return;}
+ seg.setAttribute('aria-label',t('切換小孩房方案'));
+ seg.innerHTML=kidVersions().map(x=>`<button type="button" class="tool ${x.id===v.id?'active':''}" data-kid-version="${esc(x.id)}" aria-pressed="${x.id===v.id}" title="${esc(x.name)}">${esc(shortV(x.name))}</button>`).join('');
+ $('#kid-version-group').hidden=roomId!=='kid'||kidVersions().length<2;
+ $$('[data-kid-plan]').forEach(g=>g.toggleAttribute('hidden',g.dataset.kidPlan!==v.layout));
+}
+function chooseKidVersion(id){
+ if(!kidVersions().some(v=>v.id===id)||id===kidVersion()?.id)return;selectedVersions.kid=id;
+ const key=Object.keys(KID_KEYS).find(k=>KID_KEYS[k]===id),u=new URL(location.href);if(key!=='a')u.searchParams.set('kid',key);else u.searchParams.delete('kid');history.replaceState(null,'',u.pathname+u.search+u.hash);syncLangLinks();
+ buildPower();selectRoom(roomId,{keepObject:true});
 }
 function chooseMasterVersion(id){
  if(!masterVersions().some(v=>v.id===id)||id===masterVersion()?.id)return;selectedVersions.master=id;
@@ -474,7 +491,7 @@ node.hidden=!show;node.innerHTML=show?powerSummary():'';bindPowerRows();
 }
 const riskBox=(rk,title='需評估')=>rk?.length?`<div class="elev-risk-callout" role="note"><h4 class="elev-risk-title">${t(title)}</h4><ul class="elev-risks">${rk.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:'';
 // plan {summary, watch[], items[{label,value,object?,status 定|建議}], clearances[{label,value}], build[]}: schemes carry their own full copy.
-function versionFor(r){return !r?null:r.id==='kitchen'?kitchenVersion():r.id==='guest'?guestVersion():r.id==='master'?masterVersion():r.id==='living'?livingVersion():null;}
+function versionFor(r){return !r?null:r.id==='kitchen'?kitchenVersion():r.id==='guest'?guestVersion():r.id==='master'?masterVersion():r.id==='kid'?kidVersion():r.id==='living'?livingVersion():null;}
 function planFor(r){if(!r)return null;return versionFor(r)?.plan||r.plan||null;}
 const openTodos=id=>(project.todos||[]).filter(x=>x.room===id&&x.status!=='done').length;
 const roomPower=id=>powerPoints().filter(p=>powerRoom(p)===id).sort((a,b)=>String(a.code).localeCompare(String(b.code),'en',{numeric:true}));
@@ -510,7 +527,7 @@ function roomCard(r){
   const todos=all.length?`${open.length?`<ul class="todo-list">${open.map(todoLi).join('')}</ul>`:`<p class="rc-none">${esc(t('無待拍板'))}</p>`}${done.length?`<details class="rc-done"><summary>${esc(tf('已完成 {n}',{n:done.length}))}</summary><ul class="todo-list">${done.map(todoLi).join('')}</ul></details>`:''}`:'';
   const main=`${sec('rc-todos','待辦',todos,open.length)}${sec('rc-items','配置',items&&`<ul>${items}</ul>`)}${sec('rc-clear','淨距',(p.clearances||[]).length&&`<ul>${p.clearances.map(c=>`<li><span>${esc(c.label)}</span><b>${esc(c.value)}</b></li>`).join('')}</ul>`)}`;
   const side=`${p.watch?.length?`<div class="rc-watch">${riskBox(p.watch,'注意')}</div>`:''}${sec('rc-build','已定',(p.build||[]).length&&`<ul>${p.build.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`)}${pts.length&&(showPower||showNet)?powerList(pts):''}`;
-  const tag=r.key,res=(r.research||[]).filter(id=>project.research?.[id]);
+  const tag=versionFor(r)?.key||r.key,res=(r.research||[]).filter(id=>project.research?.[id]);
   const resRow=res.length?`<div class="rc-research">${res.map(id=>{const x=project.research[id];return `<button type="button" class="research-link rc-research-btn" data-research="${esc(id)}" title="${esc(x.title||id)}">${esc(x.short||x.title||id)} ↗</button>`;}).join('')}</div>`:'';
   if(!main&&!side&&!resRow&&!finishesFor({room:r.id}).length)return '';
   return `<article class="room-card">${tag?`<p class="rc-tagline">${esc(tag)}</p>`:''}${resRow}${finishBlock(finishesFor({room:r.id}))}<div class="rc-cols">${main?`<div class="rc-col rc-main">${main}</div>`:''}${side?`<div class="rc-col rc-side">${side}</div>`:''}</div></article>`;
@@ -574,6 +591,7 @@ $('#kitchen-version').addEventListener('click',e=>{const b=e.target.closest('[da
 $('#layout-version').addEventListener('click',e=>{const b=e.target.closest('[data-layout-version]');if(b)chooseLayout(b.dataset.layoutVersion);});
 $('#guest-version').addEventListener('click',e=>{const b=e.target.closest('[data-guest-version]');if(b)chooseGuestVersion(b.dataset.guestVersion);});
 $('#master-version').addEventListener('click',e=>{const b=e.target.closest('[data-master-version]');if(b)chooseMasterVersion(b.dataset.masterVersion);});
+$('#kid-version').addEventListener('click',e=>{const b=e.target.closest('[data-kid-version]');if(b)chooseKidVersion(b.dataset.kidVersion);});
 $('.brand').addEventListener('click',e=>{e.preventDefault();selectRoom('floor');});
 // Static shell text: translate text nodes and a few attributes, remembering the Chinese source per node.
 const DYNAMIC='#photo-title,#photo-caption,#light-legend,#light-block,#smart-block,#brief-list,#todo-all,#todo-badge,#smart-record,#power-legend,#power-layer,#inspector,#details-content,#elevation-slot,#tabs,#room-labels,#tooltip,#change-list,#kitchen-version,#drawing-title,#source-caption,#todo-count,#todo-list,#research-title,#research-content,script,style';

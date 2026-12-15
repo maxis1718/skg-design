@@ -5420,6 +5420,63 @@
           "build": []
         }
       }
+    ],
+    "kid": [
+      {
+        "id": "kid-a",
+        "name": "方案 A",
+        "layout": "kid-a",
+        "tagline": "床 160 × 80"
+      },
+      {
+        "id": "kid-b",
+        "name": "方案 B",
+        "layout": "kid-b",
+        "tagline": "伸縮成長床 130 × 132–212",
+        "plan": {
+          "watch": [],
+          "items": [
+            {
+              "label": "衣櫃",
+              "value": "120 × 60 · 原有",
+              "object": "kid-wardrobe"
+            },
+            {
+              "label": "床",
+              "value": "130 × 132–212 · 伸縮成長床，靠窗"
+            },
+            {
+              "label": "清淨機",
+              "value": "Dyson Purifier Cool Formaldehyde TP09",
+              "object": "kid-fan"
+            }
+          ],
+          "clearances": [],
+          "build": []
+        },
+        "objectOverrides": {
+          "kid-bed": {
+            "bounds_pt": [
+              273.36,
+              149.01,
+              333.454,
+              185.86
+            ],
+            "dimensions": {
+              "w": {
+                "cm": 212,
+                "status": "design"
+              },
+              "d": {
+                "cm": 130,
+                "status": "design"
+              }
+            },
+            "source_note": "長伴成長床 · 雲夢雪粒白＋雙短護欄\n寬 130；長 132，拉出 212；床頭高 100"
+          }
+        },
+        "key": "伸縮成長床 130 × 132–212，靠窗"
+      }
     ]
   },
   "elevations": {
