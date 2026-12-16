@@ -3788,7 +3788,7 @@
       "id": "living-curtain",
       "code": "LIV-12",
       "room_id": "living",
-      "name": "窗簾盒（雙軌）",
+      "name": "窗簾盒 · 電動遮光簾",
       "label": "Curtain pocket, double track",
       "bounds_pt": [
         425.64,
@@ -3816,7 +3816,7 @@
       "mount": "ceiling",
       "status": "user-design",
       "notes": "R55/R77: ceiling curtain pocket 20 deep along the whole balcony glass (560), double track — sheer on the glass side (≈6), blackout inside (≈14). All living clearances are measured from the pocket face (20 from the glass). Curtains manual (R69), hem 1 above the floor.",
-      "source_note": "紗簾靠玻璃、遮光在內；手動，離地 1"
+      "source_note": "Aqara C100 電動＋蛇形簾（S-fold），只做遮光簾；窗簾盒內留插座"
     },
     {
       "id": "robot-vacuum",
@@ -22684,6 +22684,62 @@
         "place": "書房 · 進門左側、靠窗",
         "notes": "",
         "use": "備用"
+      },
+      {
+        "id": "sock-curtain-living",
+        "code": "S-53",
+        "kind": "socket",
+        "gang": 1,
+        "x": 581.5,
+        "y": 174.47,
+        "mount": "ceiling",
+        "room": "living",
+        "place": "客廳 · 窗簾盒內右端",
+        "name": "插座 · 電動窗簾",
+        "use": "Aqara C100",
+        "notes": "・窗簾盒內，給 C100 馬達插電"
+      },
+      {
+        "id": "sock-curtain-master",
+        "code": "S-54",
+        "kind": "socket",
+        "gang": 1,
+        "x": 189.0,
+        "y": 188.0,
+        "mount": "ceiling",
+        "room": "master",
+        "place": "主臥 · 窗簾盒內左端",
+        "name": "插座 · 電動窗簾",
+        "use": "Aqara C100",
+        "notes": "・窗簾盒內，給 C100 馬達插電"
+      },
+      {
+        "id": "sock-curtain-kid",
+        "code": "S-55",
+        "kind": "socket",
+        "gang": 1,
+        "x": 276.5,
+        "y": 146.9,
+        "mount": "ceiling",
+        "room": "kid",
+        "place": "小孩房 · 窗簾盒內左端",
+        "name": "插座 · 電動窗簾",
+        "use": "Aqara C100",
+        "notes": "・窗簾盒內，給 C100 馬達插電"
+      },
+      {
+        "id": "sock-curtain-guest",
+        "code": "S-56",
+        "kind": "socket",
+        "gang": 1,
+        "x": 417.0,
+        "y": 146.9,
+        "mount": "ceiling",
+        "room": "guest",
+        "place": "客房 · 窗簾盒內右端",
+        "name": "插座 · 電動窗簾",
+        "use": "Aqara C100",
+        "notes": "・窗簾盒內，給 C100 馬達插電"
       }
     ],
     "runs": [
@@ -23051,6 +23107,20 @@
             "name": "Aqara Door & Window Sensor + Motion Sensor P1",
             "verdict": "pick",
             "summary": "P1 S$39；夜燈、出門提醒按「離家」"
+          }
+        ]
+      },
+      {
+        "id": "curtain",
+        "name": "窗簾",
+        "kinds": [],
+        "pick": "客廳、主臥、客房、小孩房：Aqara C100 電動＋蛇形簾",
+        "options": [
+          {
+            "name": "Aqara Curtain Controller C100",
+            "verdict": "pick",
+            "summary": "只做遮光簾；窗簾盒內各留一個插座",
+            "details": "- 客廳、主臥、客房、小孩房：遮光簾（night curtain），蛇形簾\n- 書房：紗簾＋遮光簾（day＋night），不做電動"
           }
         ]
       }

@@ -77,7 +77,7 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | LIV-09 | `kef-speaker-l` | 左喇叭 KEF LS50 Wireless II | 20 × 31.1 |
 | LIV-10 | `kef-speaker-r` | 右主喇叭 KEF LS50 Wireless II | 20 × 31.1 |
 | LIV-11 | `kef-sub` | 重低音 KEF KC62 | 25.6 × 24.8 |
-| LIV-12 | `living-curtain` | 窗簾盒（雙軌） | 560 × 20 |
+| LIV-12 | `living-curtain` | 窗簾盒 · 電動遮光簾 | 560 × 20 |
 | LBL-02 | `robot-vacuum` | 拖地機 Dreame H14 Ultra（含底座） | 35 × 35 |
 | KID-02 | `kid-fan` | 清淨機 Dyson TP09 | 22 × 22 |
 | GST-21 | `guest-purifier` | 清淨機 Electrolux UltimateHome 300 | 23.4 × 23.4 |

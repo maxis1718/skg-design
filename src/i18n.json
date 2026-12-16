@@ -1489,6 +1489,20 @@
   "1 檔": "Step 1",
   "2 檔": "Step 2",
   "3 檔": "Step 3",
-  "伸縮兒童床 · 櫻桃色 · 橡膠木\n寬 90.5（床頭 94.5）；長 145／175／205（床墊 80 × 141／171／201）；床頭高 70": "Extendable kids' bed · cherry · rubberwood\nW90.5 (headboard 94.5); L145/175/205 (mattress 80 × 141/171/201); headboard H70"
+  "伸縮兒童床 · 櫻桃色 · 橡膠木\n寬 90.5（床頭 94.5）；長 145／175／205（床墊 80 × 141／171／201）；床頭高 70": "Extendable kids' bed · cherry · rubberwood\nW90.5 (headboard 94.5); L145/175/205 (mattress 80 × 141/171/201); headboard H70",
+  "客廳 · 窗簾盒內右端": "Living · inside curtain pocket, right end",
+  "主臥 · 窗簾盒內左端": "Master · inside curtain pocket, left end",
+  "小孩房 · 窗簾盒內左端": "Kid room · inside curtain pocket, left end",
+  "客房 · 窗簾盒內右端": "Guest room · inside curtain pocket, right end",
+  "插座 · 電動窗簾": "Socket · motorised curtain",
+  "Aqara C100": "Aqara C100",
+  "・窗簾盒內，給 C100 馬達插電": "・Inside curtain pocket, powers the C100 motor",
+  "窗簾盒 · 電動遮光簾": "Curtain pocket · motorised blackout",
+  "Aqara C100 電動＋蛇形簾（S-fold），只做遮光簾；窗簾盒內留插座": "Aqara C100 motor + S-fold curtain, blackout only; socket inside the pocket",
+  "窗簾": "Curtains",
+  "客廳、主臥、客房、小孩房：Aqara C100 電動＋蛇形簾": "Living, master, guest, kid: Aqara C100 motor + S-fold",
+  "Aqara Curtain Controller C100": "Aqara Curtain Controller C100",
+  "只做遮光簾；窗簾盒內各留一個插座": "Blackout only; one socket inside each curtain pocket",
+  "- 客廳、主臥、客房、小孩房：遮光簾（night curtain），蛇形簾\n- 書房：紗簾＋遮光簾（day＋night），不做電動": "- Living, master, guest, kid: blackout (night) curtain, S-fold\n- Study: sheer + blackout (day + night), manual"
  }
 }
