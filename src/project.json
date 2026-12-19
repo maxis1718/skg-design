@@ -22093,7 +22093,8 @@
         "notes": "・附開關",
         "room": "bath1",
         "use": "吹風機、刮鬍刀、牙刷",
-        "gang": 2
+        "gang": 2,
+        "hidden": true
       },
       {
         "id": "hub",
@@ -22279,7 +22280,8 @@
         "place": "電器櫃 · 電鍋層（大同電鍋）後方",
         "name": "插座 · 電器櫃電鍋層",
         "use": "電器",
-        "notes": "・大同電鍋"
+        "notes": "・大同電鍋",
+        "hidden": true
       },
       {
         "id": "sock-tower-39-a",
@@ -22292,7 +22294,8 @@
         "place": "電器櫃 · 電子鍋層（象印）後方",
         "name": "插座 · 電器櫃電子鍋層",
         "use": "電器",
-        "notes": "・象印電子鍋"
+        "notes": "・象印電子鍋",
+        "hidden": true
       },
       {
         "id": "sock-tower-40-a",
@@ -22305,7 +22308,8 @@
         "place": "電器櫃 · 微波爐層後方",
         "name": "插座 · 電器櫃微波爐層",
         "use": "電器",
-        "notes": "・微波爐"
+        "notes": "・微波爐",
+        "hidden": true
       },
       {
         "id": "sock-purifier-1",
@@ -22500,7 +22504,8 @@
         "notes": "・附開關",
         "room": "bath2",
         "use": "吹風機",
-        "gang": 2
+        "gang": 2,
+        "hidden": true
       },
       {
         "id": "sock-tv-l",
@@ -22514,7 +22519,8 @@
         "notes": "・電視、充電",
         "use": "電視櫃",
         "gang": 2,
-        "plates": 2
+        "plates": 2,
+        "hidden": true
       },
       {
         "id": "sock-console-l",
@@ -22528,7 +22534,8 @@
         "notes": "・PS5 Pro、Switch 2、Hub M3、5 口交換器；其一帶 USB-A／C",
         "use": "電視櫃",
         "gang": 2,
-        "plates": 2
+        "plates": 2,
+        "hidden": true
       },
       {
         "id": "ceil-bfan",
@@ -22594,7 +22601,8 @@
         "place": "弱電箱 · 箱內",
         "name": "插座 · 弱電箱（現有）",
         "use": "網路設備",
-        "notes": "・光纖 ONT、UCG Ultra、TL-SG1005P，留一孔"
+        "notes": "・光纖 ONT、UCG Ultra、TL-SG1005P，留一孔",
+        "hidden": true
       },
       {
         "id": "sock-master-foot",
@@ -22697,7 +22705,9 @@
         "place": "客廳 · 窗簾盒內右端",
         "name": "插座 · 電動窗簾",
         "use": "Aqara C100",
-        "notes": "・窗簾盒內，給 C100 馬達插電"
+        "notes": "・窗簾盒內，給 C100 馬達插電",
+        "hidden": true,
+        "tone": "curtain"
       },
       {
         "id": "sock-curtain-master",
@@ -22711,7 +22721,9 @@
         "place": "主臥 · 窗簾盒內左端",
         "name": "插座 · 電動窗簾",
         "use": "Aqara C100",
-        "notes": "・窗簾盒內，給 C100 馬達插電"
+        "notes": "・窗簾盒內，給 C100 馬達插電",
+        "hidden": true,
+        "tone": "curtain"
       },
       {
         "id": "sock-curtain-kid",
@@ -22725,7 +22737,9 @@
         "place": "小孩房 · 窗簾盒內左端",
         "name": "插座 · 電動窗簾",
         "use": "Aqara C100",
-        "notes": "・窗簾盒內，給 C100 馬達插電"
+        "notes": "・窗簾盒內，給 C100 馬達插電",
+        "hidden": true,
+        "tone": "curtain"
       },
       {
         "id": "sock-curtain-guest",
@@ -22739,7 +22753,9 @@
         "place": "客房 · 窗簾盒內右端",
         "name": "插座 · 電動窗簾",
         "use": "Aqara C100",
-        "notes": "・窗簾盒內，給 C100 馬達插電"
+        "notes": "・窗簾盒內，給 C100 馬達插電",
+        "hidden": true,
+        "tone": "curtain"
       }
     ],
     "runs": [

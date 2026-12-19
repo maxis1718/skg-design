@@ -150,7 +150,8 @@ const powerRoom=p=>project.rooms.find(r=>inPoly(p.x,p.y,r.polygon_pt))?.id||p.ro
 function powerGlyph(p){
   const g=svgEl('g',{class:'power-mark','data-power':p.id,'data-kind':p.kind,'data-layer':layerOf(p.kind),transform:`translate(${p.x} ${p.y})`,tabindex:'0',role:'button','aria-label':`${p.name}${t('，')}${p.place}`});
   const O='#d9731c',B='#2f68a6',C='#24443b',V='#6a4f97';
-  if(p.kind==='socket'){g.append(svgEl('circle',{r:2.6,fill:'#fff',stroke:O,'stroke-width':.75,...(p.existing?{'stroke-dasharray':'.9 .55'}:{})}),svgEl('path',{d:(p.gang||1)>1?'M-.85 -1v2M.85 -1v2':'M0 -1.15v2.3',stroke:O,'stroke-width':(p.gang||1)>1?.55:.7}));const b=socketBadge(p);if(b)g.append(svgEl('text',{class:'pm-gang',x:2.1,y:-1.7},b));}
+  // p.hidden: inside a cabinet / curtain pocket, not visible → dashed ring; p.tone==='curtain': curtain-motor socket → blue.
+  if(p.kind==='socket'){const SC=p.tone==='curtain'?B:O;g.append(svgEl('circle',{r:2.6,fill:'#fff',stroke:SC,'stroke-width':.75,...(p.existing||p.hidden?{'stroke-dasharray':'.9 .55'}:{})}),svgEl('path',{d:(p.gang||1)>1?'M-.85 -1v2M.85 -1v2':'M0 -1.15v2.3',stroke:SC,'stroke-width':(p.gang||1)>1?.55:.7}));const b=socketBadge(p);if(b)g.append(svgEl('text',{class:'pm-gang',x:2.1,y:-1.7},b));}
   else if(p.kind==='ceiling-power'){g.append(svgEl('circle',{r:2.2,fill:O}),svgEl('circle',{r:.75,fill:'#fff'}));}
   else if(p.kind==='camera'){g.append(svgEl('circle',{r:2.8,fill:C}),svgEl('circle',{r:1.15,fill:'#fff'}),svgEl('circle',{r:.5,fill:C}));}
   else if(p.kind==='ap'){g.append(svgEl('circle',{r:4.4,fill:'#fff',stroke:B,'stroke-width':.95}),svgEl('circle',{r:2,fill:'none',stroke:B,'stroke-width':.65}),svgEl('circle',{r:.75,fill:B}));}// R144: AP ≈ 1.33× the other marks
@@ -196,7 +197,7 @@ function renderPowerLayer(){
   const chip=(k,v,cls='')=>`<span><i class="pk pk-${k}${cls}"></i>${esc(t(v))}</span>`;
   if(smart)lg.innerHTML=Object.entries(POWER_KINDS).filter(([k])=>smartKinds(true).has(k)).map(([k,v])=>chip(k,v)).join('');
   else{// R144: one legend group per layer that is on
-    const pw=[chip('socket','單孔插座',' pk-single'),chip('socket','2 = 雙孔',' pk-twin'),...(powerPoints().some(p=>p.existing&&p.kind==='socket')?[chip('socket','現有插座',' pk-existing')]:[]),chip('ceiling-power',POWER_KINDS['ceiling-power']),chip('scene',POWER_KINDS.scene)];
+    const pw=[chip('socket','單孔插座',' pk-single'),chip('socket','2 = 雙孔',' pk-twin'),...(powerPoints().some(p=>p.existing&&p.kind==='socket')?[chip('socket','現有插座',' pk-existing')]:[]),...(powerPoints().some(p=>p.hidden&&p.tone!=='curtain')?[chip('socket','櫃內（看不到）',' pk-existing')]:[]),...(powerPoints().some(p=>p.tone==='curtain')?[chip('socket','窗簾插座',' pk-existing pk-curtain')]:[]),chip('ceiling-power',POWER_KINDS['ceiling-power']),chip('scene',POWER_KINDS.scene)];
     const apIcon=`<span><svg class="pk-apsvg" viewBox="-5 -5 10 10" width="11" height="11"><circle r="4.4" fill="#fff" stroke="#2f68a6" stroke-width=".95"/><circle r="2" fill="none" stroke="#2f68a6" stroke-width=".65"/><circle r=".75" fill="#2f68a6"/></svg>${esc(t(POWER_KINDS.ap))}</span>`;
     const nt=[apIcon,chip('hub',POWER_KINDS.hub),chip('camera',POWER_KINDS.camera),chip('run','網路線')];
     const grp=(icon,name,cs)=>`<span class="lg-group"><b>${icon} ${esc(t(name))}</b>${cs.join('')}</span>`;
