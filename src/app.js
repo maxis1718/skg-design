@@ -151,9 +151,8 @@ function powerGlyph(p){
   const g=svgEl('g',{class:'power-mark','data-power':p.id,'data-kind':p.kind,'data-layer':layerOf(p.kind),transform:`translate(${p.x} ${p.y})`,tabindex:'0',role:'button','aria-label':`${p.name}${t('，')}${p.place}`});
   const O='#d9731c',B='#2f68a6',C='#24443b',V='#6a4f97';
   // p.hidden: inside a cabinet / curtain pocket, not visible → dashed ring; p.tone==='curtain': curtain-motor socket → blue.
-  // p.usb: to be swapped for a USB (Type-C) socket → green ring around it.
-  if(p.kind==='socket'&&p.usb)g.append(svgEl('circle',{r:4.1,fill:'none',stroke:'#2f9e57','stroke-width':.8}));
-  if(p.kind==='socket'){const SC=p.tone==='curtain'?B:O;g.append(svgEl('circle',{r:2.6,fill:'#fff',stroke:SC,'stroke-width':.75,...(p.existing||p.hidden?{'stroke-dasharray':'.9 .55'}:{})}),svgEl('path',{d:(p.gang||1)>1?'M-.85 -1v2M.85 -1v2':'M0 -1.15v2.3',stroke:SC,'stroke-width':(p.gang||1)>1?.55:.7}));const b=socketBadge(p);if(b)g.append(svgEl('text',{class:'pm-gang',x:2.1,y:-1.7},b));}
+  // p.usb: to be swapped for a USB (Type-C) socket → drawn green; p.tone==='curtain' → blue.
+  if(p.kind==='socket'){const SC=p.usb?'#2f9e57':p.tone==='curtain'?B:O;g.append(svgEl('circle',{r:2.6,fill:'#fff',stroke:SC,'stroke-width':.75,...(p.existing||p.hidden?{'stroke-dasharray':'.9 .55'}:{})}),svgEl('path',{d:(p.gang||1)>1?'M-.85 -1v2M.85 -1v2':'M0 -1.15v2.3',stroke:SC,'stroke-width':(p.gang||1)>1?.55:.7}));const b=socketBadge(p);if(b)g.append(svgEl('text',{class:'pm-gang',x:2.1,y:-1.7},b));}
   else if(p.kind==='ceiling-power'){g.append(svgEl('circle',{r:2.2,fill:O}),svgEl('circle',{r:.75,fill:'#fff'}));}
   else if(p.kind==='camera'){g.append(svgEl('circle',{r:2.8,fill:C}),svgEl('circle',{r:1.15,fill:'#fff'}),svgEl('circle',{r:.5,fill:C}));}
   else if(p.kind==='ap'){g.append(svgEl('circle',{r:4.4,fill:'#fff',stroke:B,'stroke-width':.95}),svgEl('circle',{r:2,fill:'none',stroke:B,'stroke-width':.65}),svgEl('circle',{r:.75,fill:B}));}// R144: AP ≈ 1.33× the other marks
