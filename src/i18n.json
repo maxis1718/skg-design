@@ -596,7 +596,6 @@
   "床尾走道": "Bed-foot aisle",
   "整面鏡櫃": "Full-width mirror cabinet",
   "書椅": "Desk chair",
-  "椅背到床": "Chair back to bed",
   "臉盆": "Basin",
   "衣櫃到床": "Wardrobe to bed",
   "鏡 30 × 45 · 掛鉤 ×3 離地 160": "Mirror 30 × 45 · 3 hooks at 160",
@@ -1511,6 +1510,7 @@
   "49 × 54 · 四腳無輪、無扶手": "49 × 54 · four legs, no castors, no arms",
   "活動書桌 70 × 50": "Freestanding desk 70 × 50",
   "書桌 70 × 50": "Desk 70 × 50",
-  "桌邊到床": "Desk edge to bed"
+  "椅背到床（坐著）": "Chair back to bed (seated)",
+  "椅子收進桌下到床": "Chair tucked in, to bed"
  }
 }
