@@ -586,20 +586,17 @@
   "HITACHI R-HW620RS 68.5 × 73.8 × 183.3\n格淨寬 77.6，頂距 7.2": "HITACHI R-HW620RS 68.5 × 73.8 × 183.3\nBay clear 77.6, 7.2 above",
   "167.5 × 65 岩板，面 90\n主機櫃 59.5＋抽屜櫃 51.5 × 2": "167.5 × 65 sintered stone, top 90\nPurifier cab. 59.5 + drawer units 51.5 × 2",
   "120 × 60 · 原有": "120 × 60 · existing",
-  "70 × 40 · 活動書桌": "70 × 40 · loose desk",
   "90 × 60 · 外抽 ×3＋高門": "90 × 60 · 3 drawers + full-height doors",
   "90 × 60 · 落地門": "90 × 60 · full-height doors",
   "IKEA NYMÅNE＋SOLHETTA GU10 2700K": "IKEA NYMÅNE + SOLHETTA GU10 2700K",
   "OSIM uLove 3 Well-Being Chair（OS-8218）": "OSIM uLove 3 Well-Being Chair (OS-8218)",
   "右衣櫃": "R wardrobe",
-  "四腳無輪、無扶手": "4 legs, no castors, no arms",
   "尺寸與位置待定": "Size & position TBC",
   "左衣櫃": "L wardrobe",
   "床尾走道": "Bed-foot aisle",
   "整面鏡櫃": "Full-width mirror cabinet",
   "書椅": "Desk chair",
   "椅背到床": "Chair back to bed",
-  "活動書桌 70 × 40": "Loose desk 70 × 40",
   "臉盆": "Basin",
   "衣櫃到床": "Wardrobe to bed",
   "鏡 30 × 45 · 掛鉤 ×3 離地 160": "Mirror 30 × 45 · 3 hooks at 160",
@@ -1509,6 +1506,11 @@
   "現在": "Now",
   "電力圖": "Power plan",
   "1 = 單孔": "1 = single",
-  "×2 = 兩個並排": "×2 = two side by side"
+  "×2 = 兩個並排": "×2 = two side by side",
+  "70 × 50 · 活動書桌": "70 × 50 · freestanding desk",
+  "49 × 54 · 四腳無輪、無扶手": "49 × 54 · four legs, no castors, no arms",
+  "活動書桌 70 × 50": "Freestanding desk 70 × 50",
+  "書桌 70 × 50": "Desk 70 × 50",
+  "桌邊到床": "Desk edge to bed"
  }
 }
