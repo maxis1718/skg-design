@@ -151,6 +151,8 @@ function powerGlyph(p){
   const g=svgEl('g',{class:'power-mark','data-power':p.id,'data-kind':p.kind,'data-layer':layerOf(p.kind),transform:`translate(${p.x} ${p.y})`,tabindex:'0',role:'button','aria-label':`${p.name}${t('，')}${p.place}`});
   const O='#d9731c',B='#2f68a6',C='#24443b',V='#6a4f97';
   // p.hidden: inside a cabinet / curtain pocket, not visible → dashed ring; p.tone==='curtain': curtain-motor socket → blue.
+  // p.usb: to be swapped for a USB (Type-C) socket → green ring around it.
+  if(p.kind==='socket'&&p.usb)g.append(svgEl('circle',{r:4.1,fill:'none',stroke:'#2f9e57','stroke-width':.8}));
   if(p.kind==='socket'){const SC=p.tone==='curtain'?B:O;g.append(svgEl('circle',{r:2.6,fill:'#fff',stroke:SC,'stroke-width':.75,...(p.existing||p.hidden?{'stroke-dasharray':'.9 .55'}:{})}),svgEl('path',{d:(p.gang||1)>1?'M-.85 -1v2M.85 -1v2':'M0 -1.15v2.3',stroke:SC,'stroke-width':(p.gang||1)>1?.55:.7}));const b=socketBadge(p);if(b)g.append(svgEl('text',{class:'pm-gang',x:2.1,y:-1.7},b));}
   else if(p.kind==='ceiling-power'){g.append(svgEl('circle',{r:2.2,fill:O}),svgEl('circle',{r:.75,fill:'#fff'}));}
   else if(p.kind==='camera'){g.append(svgEl('circle',{r:2.8,fill:C}),svgEl('circle',{r:1.15,fill:'#fff'}),svgEl('circle',{r:.5,fill:C}));}
@@ -620,7 +622,7 @@ function setLang(next){
 function goLabel(g){if(g.label)return t(g.label);if(g.point){const pp=powerPoint(g.point);if(pp)return `${pp.code}`;}const r=room(g.room);let n=r?r.name:g.room;const v=g.kitchen?kitchenVersions().find(x=>x.id===g.kitchen):g.guest?guestVersions().find(x=>x.id===g.guest):null;return v?`${n} · ${shortV(v.name)}`:n;}
 // R174: the model after 「：」 (up to 「（」) is bold.
 function briefText(x){const m=/^(.*?[：:]\s?)([^（(]+)(.*)$/.exec(x);return m?`${esc(m[1])}<strong>${esc(m[2].trim())}</strong>${m[3]?(m[3][0]==='('?' ':'')+esc(m[3]):''}`:esc(x);}
-function renderBrief(){const ol=$('#brief-list');if(!ol)return;ol.innerHTML=(project.briefing||[]).map((b,i)=>`<li><span>${briefText(b.text)}</span><span class="brief-go">${(b.go||[]).map((g,j)=>g.photo?`<button type="button" class="tool brief-photo" data-photo="${esc(g.photo)}"><span class="fin-ico">${IMG_SVG}</span>${esc(t('照片'))}</button>`:`<button type="button" class="tool" data-brief="${i}:${j}">${esc(goLabel(g))} →</button>`).join('')}</span></li>`).join('');}
+function renderBrief(){const ol=$('#brief-list');if(!ol)return;ol.innerHTML=(project.briefing||[]).map((b,i)=>`<li><span>${briefText(b.text)}</span><span class="brief-go">${(b.go||[]).map((g,j)=>g.photo?`<button type="button" class="tool brief-photo" data-photo="${esc(g.photo)}"><span class="fin-ico">${IMG_SVG}</span>${esc(t('照片'))}</button>`:g.usb?`<button type="button" class="tool" data-usb-list>${esc(t('清單'))}</button>`:`<button type="button" class="tool" data-brief="${i}:${j}">${esc(goLabel(g))} →</button>`).join('')}</span></li>`).join('');}
 function syncHdr(){for(const[pn,bn]of[['#brief-panel','#brief-btn'],['#todo-panel','#todo-btn'],['#size-panel','#size-btn']]){const p=$(pn),b=$(bn);if(p&&b){b.setAttribute('aria-expanded',String(!p.hidden));b.classList.toggle('active',!p.hidden);}}}
 function toggleBrief(open){const p=$('#brief-panel'),b=$('#brief-btn');if(!p)return;open=open??p.hidden;if(open){renderBrief();$('#todo-panel')&&($('#todo-panel').hidden=true);$('#size-panel')&&($('#size-panel').hidden=true);}p.hidden=!open;b.setAttribute('aria-expanded',String(open));syncHdr();}
 // R45: go.object selects that object after room/scheme (hash #object-…) and its elevation (first view) is scrolled into view.
@@ -630,7 +632,10 @@ function jumpBrief(i,j){const g=project.briefing?.[i]?.go?.[j];if(!g)return;togg
  if(g.object&&object(g.object)){delete elevView[g.object];selectObject(g.object);}else{selectRoom(g.room);const id=elevId();if(id&&elevView[id]){delete elevView[id];refreshElevation();}}
  const target=$('#elevation')||$('#main-panel');target?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});}
 $('#brief-btn')?.addEventListener('click',()=>toggleBrief());$('#brief-close')?.addEventListener('click',()=>toggleBrief(false));
-$('#brief-list')?.addEventListener('click',e=>{const b=e.target.closest('[data-brief]');if(b){const[i,j]=b.dataset.brief.split(':').map(Number);jumpBrief(i,j);}});
+// go.usb: list of sockets flagged p.usb (swap for USB-C sockets) in #usb-dialog.
+function openUsbList(){const ps=powerPoints().filter(p=>p.usb),rn=p=>{const r=room(powerRoom(p));return r?r.name:'';};$('#usb-body').innerHTML=`<table class="usb-table"><thead><tr><th>${esc(t('房間'))}</th><th>${esc(t('位置'))}</th><th>${esc(t('現在'))}</th></tr></thead><tbody>${ps.map(p=>`<tr><td>${esc(t(rn(p)))}</td><td>${esc(t(p.place))}</td><td>${esc(t((p.gang||1)>1?'雙孔':'單孔'))}${(p.plates||1)>1?` ×${p.plates}`:''}</td></tr>`).join('')}</tbody></table>`;$('#usb-dialog').showModal();}
+$('#close-usb')?.addEventListener('click',()=>$('#usb-dialog').close());$('#usb-dialog')?.addEventListener('click',e=>{if(e.target===$('#usb-dialog'))e.target.close();});
+$('#brief-list')?.addEventListener('click',e=>{if(e.target.closest('[data-usb-list]')){openUsbList();return;}const b=e.target.closest('[data-brief]');if(b){const[i,j]=b.dataset.brief.split(':').map(Number);jumpBrief(i,j);}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#brief-panel').hidden)toggleBrief(false);if(e.key==='Escape'&&!$('#todo-panel').hidden)toggleTodoPanel(false);});
 // R73 ☑ all open todos across rooms (things the owner must go see / choose), grouped by room in tab order.
 function allOpenTodos(){return (project.todos||[]).filter(x=>x.status!=='done').sort(byPrio);}

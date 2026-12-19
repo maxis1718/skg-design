@@ -881,8 +881,8 @@
   "客廳陽台 · 曬衣架中間上方": "Balcony 1 · above the middle of the drying rack",
   "沙發背到餐椅背": "Sofa back to dining-chair backs",
   "2 = 雙孔": "2 = double",
-  "單孔": "single",
-  "雙孔": "double",
+  "單孔": "Single",
+  "雙孔": "Double",
   "現有": "existing",
   "現有插座": "Existing socket",
   "，現有": ", existing",
@@ -1505,6 +1505,13 @@
   "只做遮光簾；窗簾盒內各留一個插座": "Blackout only; one socket inside each curtain pocket",
   "- 客廳、主臥、客房、小孩房：遮光簾（night curtain），蛇形簾\n- 書房：紗簾＋遮光簾（day＋night），不做電動": "- Living, master, guest, kid: blackout (night) curtain, S-fold\n- Study: sheer + blackout (day + night), manual",
   "櫃內（看不到）": "Inside cabinet (hidden)",
-  "窗簾插座": "Curtain socket"
+  "窗簾插座": "Curtain socket",
+  "📌 插座：換成帶 USB（優先 Type-C）": "📌 Sockets: swap to USB (Type-C preferred)",
+  "清單": "List",
+  "換成帶 USB 的插座": "Swap to USB sockets",
+  "優先只有 Type-C；圖上綠圈": "Type-C only preferred; green rings on the plan",
+  "房間": "Room",
+  "現在": "Now",
+  "電力圖": "Power plan"
  }
 }

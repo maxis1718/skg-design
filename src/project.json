@@ -22049,7 +22049,8 @@
         "gang": 2,
         "onlyMaster": [
           "master-a"
-        ]
+        ],
+        "usb": true
       },
       {
         "id": "sock-bed-s",
@@ -22065,7 +22066,8 @@
         "gang": 2,
         "onlyMaster": [
           "master-a"
-        ]
+        ],
+        "usb": true
       },
       {
         "id": "sock-mbalcony",
@@ -22413,7 +22415,8 @@
         "name": "插座 · 書桌下",
         "notes": "・書桌",
         "use": "書桌",
-        "gang": 2
+        "gang": 2,
+        "usb": true
       },
       {
         "id": "sock-guest-bed-a",
@@ -22477,7 +22480,8 @@
         "place": "小孩房 · 日後床頭 · 靠窗角（靠主臥那面牆）",
         "name": "插座 · 小孩房床頭",
         "use": "夜燈",
-        "notes": "・夜燈；窗簾下"
+        "notes": "・夜燈；窗簾下",
+        "usb": true
       },
       {
         "id": "sock-helper-bed",
@@ -22520,7 +22524,8 @@
         "use": "電視櫃",
         "gang": 2,
         "plates": 2,
-        "hidden": true
+        "hidden": true,
+        "usb": true
       },
       {
         "id": "sock-console-l",
@@ -22535,7 +22540,8 @@
         "use": "電視櫃",
         "gang": 2,
         "plates": 2,
-        "hidden": true
+        "hidden": true,
+        "usb": true
       },
       {
         "id": "ceil-bfan",
@@ -22678,7 +22684,8 @@
         "name": "插座 · 書房靠窗（電腦桌那側，現有）",
         "place": "書房 · 進門右前方、靠窗",
         "notes": "・按摩椅；電腦桌用延長線",
-        "use": "按摩椅、電腦桌"
+        "use": "按摩椅、電腦桌",
+        "usb": true
       },
       {
         "id": "sock-study-win-e",
@@ -23143,6 +23150,18 @@
     ]
   },
   "briefing": [
+    {
+      "text": "📌 插座：換成帶 USB（優先 Type-C）",
+      "go": [
+        {
+          "usb": true
+        },
+        {
+          "layer": "power",
+          "label": "電力圖"
+        }
+      ]
+    },
     {
       "text": "📌 油漆：Nippon Paint Wall Arte NP N 1865 P",
       "go": [
