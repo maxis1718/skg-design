@@ -632,7 +632,6 @@
   "電視櫃改 60｜10｜70｜10｜60：中格翻轉推入門藏 PS5 Pro（玩時門收進櫃內、0 外伸），兩側 10 立柱走線；備選 B 橫推門。": "TV console now 60 | 10 | 70 | 10 | 60: centre flipper door hides the PS5 Pro (door parks inside while playing, zero projection), 10 columns either side carry cables; alternative B sliding door.",
   "衛浴 2 拉門改 laminate 實心平開門，向浴室內開": "Bath 2 sliding door changed to a laminate solid swing door, opening into the bathroom",
   "空氣清淨機 Electrolux UltimateHome 300": "Air purifier Electrolux UltimateHome 300",
-  "窗簾盒（雙軌）": "Curtain box (double track)",
   "打開": "Open",
   "客廳：電視櫃 225 四格（兩端抽屜、中間兩扇橫推門、圓角 R 7.5、頂板線槽）；北端離玻璃 50；補窗簾盒 20 雙軌；標鋼琴角斜向走道 106。": "Living: TV console 225 in four sections (end drawers, two middle sliding doors, R 7.5 rounded ends, cable trough in the top); north end 50 from the glass; 20 double-track curtain pocket drawn; 106 diagonal walkway from the piano corner.",
   "全屋油漆 Nippon Paint Wall Arte NP N 1865 P；主臥改貼壁布（型號待提供）。": "Whole-home paint Nippon Paint Wall Arte NP N 1865 P; master bedroom in wall fabric (model to come).",
@@ -715,7 +714,6 @@
   "放洗衣精、洗衣球、烘衣紙": "Detergent, pods, dryer sheets",
   "Xiaomi TV S Pro Mini LED 75 2026（暫定）＋Vogel's TVM 5605 壁掛": "Xiaomi TV S Pro Mini LED 75 2026 (tentative) + Vogel's TVM 5605 wall mount",
   "背離牆 8": "8 off wall",
-  "紗簾靠玻璃、遮光在內；手動，離地 1": "Sheer on glass side, blackout inside; manual, 1 off floor",
   "兒童椅 Stokke Tripp Trapp 46 × 49 × 79": "Child chair Stokke Tripp Trapp 46 × 49 × 79",
   "中心距電視那端牆 120，在陽台深度中線": "CL 120 from TV-end wall, on balcony depth centreline",
   "KEF LS50 Wireless II × 2＋KEF S2 Floor Stand；KEF KC62": "KEF LS50 Wireless II × 2 + KEF S2 Floor Stand; KEF KC62",
@@ -900,7 +898,6 @@
   "電器櫃 · 微波爐層後方": "Appliance tower · back of the microwave tier",
   "插座 · 電器櫃微波爐層": "Socket · tower microwave tier",
   "小孩房靠窗天花角 · 清淨機那側": "Kid's room ceiling corner by the window · purifier side",
-  "單孔插座": "Single socket",
   "廚房爐邊只留一個雙孔、電器櫃每格一個單孔；刪鋼琴左端與電視牆備用插座；書房按摩椅改頭朝左；小孩房攝影機移到窗邊背光側；單孔插座改用單槽符號": "Kitchen: one dual by the hob, one single per appliance-tower bay; removed piano-left and TV-wall spare sockets; study massage chair turned head-left; kid-room camera moved to window side (no backlight); single sockets now drawn with one slot",
   "190 × 60 · 正中最上層放 Wi-Fi AP-01": "190 × 60 · Wi-Fi AP-01 on the top shelf, centre",
   "客廳 Wi‑Fi 移進走道 190 櫃，改用 UniFi Express 7 兼主機；網路改最小配置（Express 7＋2 台 U7 Lite＋8 埠 PoE 交換器）；加家電專用 2.4 GHz 網路與設定清單；小孩房攝影機改 Aqara G350；Apple TV 有線當家居中樞": "Living Wi‑Fi moved into the walkway 190 cabinet as a UniFi Express 7 (also the gateway); minimal network (Express 7 + 2 × U7 Lite + 8-port PoE switch); dedicated 2.4 GHz IoT SSID with settings checklist; kid-room camera now Aqara G350; wired Apple TV as home hub",
@@ -1495,13 +1492,11 @@
   "小孩房 · 窗簾盒內左端": "Kid room · inside curtain pocket, left end",
   "客房 · 窗簾盒內右端": "Guest room · inside curtain pocket, right end",
   "插座 · 電動窗簾": "Socket · motorised curtain",
-  "Aqara C100": "Aqara C100",
   "・窗簾盒內，給 C100 馬達插電": "・Inside curtain pocket, powers the C100 motor",
   "窗簾盒 · 電動遮光簾": "Curtain pocket · motorised blackout",
   "Aqara C100 電動＋蛇形簾（S-fold），只做遮光簾；窗簾盒內留插座": "Aqara C100 motor + S-fold curtain, blackout only; socket inside the pocket",
   "窗簾": "Curtains",
   "客廳、主臥、客房、小孩房：Aqara C100 電動＋蛇形簾": "Living, master, guest, kid: Aqara C100 motor + S-fold",
-  "Aqara Curtain Controller C100": "Aqara Curtain Controller C100",
   "只做遮光簾；窗簾盒內各留一個插座": "Blackout only; one socket inside each curtain pocket",
   "- 客廳、主臥、客房、小孩房：遮光簾（night curtain），蛇形簾\n- 書房：紗簾＋遮光簾（day＋night），不做電動": "- Living, master, guest, kid: blackout (night) curtain, S-fold\n- Study: sheer + blackout (day + night), manual",
   "櫃內（看不到）": "Inside cabinet (hidden)",
@@ -1512,6 +1507,8 @@
   "優先只有 Type-C；圖上綠圈": "Type-C only preferred; green rings on the plan",
   "房間": "Room",
   "現在": "Now",
-  "電力圖": "Power plan"
+  "電力圖": "Power plan",
+  "1 = 單孔": "1 = single",
+  "×2 = 兩個並排": "×2 = two side by side"
  }
 }
