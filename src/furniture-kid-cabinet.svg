@@ -1,6 +1,15 @@
-<g data-object="kid-cabinet" class="furnishing-group">
+<g data-kid-plan="kid-a"><g data-object="kid-cabinet" class="furnishing-group">
 <path class="furnishing" d="M333.08 154.81H344.28V200.93H333.08Z" fill="none" stroke="currentColor" stroke-width="0.36" stroke-linejoin="round"/>
 <path class="furnishing" d="M333.08 167.19H344.28M333.08 183.38H344.28" fill="none" stroke="currentColor" stroke-width="0.2"/>
 <path class="furnishing" d="M334.28 155.61V166.39" fill="none" stroke="currentColor" stroke-width="0.14" stroke-dasharray="1 .6"/>
 <path class="furnishing" d="M333.98 183.98V200.33" fill="none" stroke="currentColor" stroke-width="0.14"/>
+</g></g>
+<g data-kid-plan="kid-b" hidden><g data-object="kid-cabinet" class="furnishing-group">
+<path class="furnishing" d="M333.08 149.01H344.28V207.52H333.08Z" fill="none" stroke="currentColor" stroke-width="0.36" stroke-linejoin="round"/>
+<path class="furnishing" d="M333.08 161.40H344.28M333.08 177.59H344.28M333.08 195.05H344.28" fill="none" stroke="currentColor" stroke-width="0.2"/>
+<path class="furnishing" d="M334.28 149.81V160.60" fill="none" stroke="currentColor" stroke-width="0.14" stroke-dasharray="1 .6"/>
+<path class="furnishing" d="M334.28 195.85V206.72" fill="none" stroke="currentColor" stroke-width="0.14" stroke-dasharray="1 .6"/>
+<path class="furnishing" d="M333.98 178.19V194.45" fill="none" stroke="currentColor" stroke-width="0.14"/>
 </g>
+<g class="clash" pointer-events="none"><path d="M333.08 204.33H344.28V207.52H333.08Z" fill="#d64545" fill-opacity=".12" stroke="#d64545" stroke-width=".35" stroke-dasharray="1.2 .7"/><text x="332.08" y="206.92" font-size="2.6" fill="#c0392b" stroke="none" text-anchor="end">撞門 11.3</text></g>
+<g data-object="kid-fan" class="furnishing-group"><g class="furnishing" fill="none" stroke="currentColor" stroke-width="0.18"><path d="M274.56 205.16H280.80V211.40H274.56Z"/><circle cx="277.68" cy="208.28" r="2.2" stroke-width="0.12"/></g></g></g>

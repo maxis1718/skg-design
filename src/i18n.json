@@ -1472,7 +1472,6 @@
   "切換小孩房方案": "Switch kid-room scheme",
   "伸縮": "Length",
   "90.5 × 145／175／205 · 伸縮兒童床 3 檔，靠窗": "90.5 × 145/175/205 · 3-step extendable kids' bed, by the window",
-  "伸縮兒童床 90.5 × 145–205": "Extendable kids' bed 90.5 × 145–205",
   "伸縮兒童床 90.5 × 145–205，靠窗": "Extendable kids' bed 90.5 × 145–205, by the window",
   "1 檔": "Step 1",
   "2 檔": "Step 2",
@@ -1509,6 +1508,10 @@
   "椅子收進桌下到床": "Chair tucked in, to bed",
   "小孩房收納櫃": "Kid-room storage cabinet",
   "162.7 × 39.5 · 抽屜格 43.7＋開放層板 57.1＋門片格；進門右邊靠牆，避開門片": "162.7 × 39.5 · drawer bay 43.7 + open shelves 57.1 + door bay; on the right wall past the door swing",
-  "162.7 × 39.5 · 進門右邊靠牆": "162.7 × 39.5 · right wall as you enter"
+  "162.7 × 39.5 · 進門右邊靠牆": "162.7 × 39.5 · right wall as you enter",
+  "櫃 162.7": "Cabinet 162.7",
+  "櫃 206.4": "Cabinet 206.4",
+  "206.4 × 39.5 · 兩側抽屜格＋開放層板＋門片格；離窗牆 15 留窗簾，靠門端撞門片 11.3": "206.4 × 39.5 · drawer bays both ends + open shelves + door bay; 15 off the window wall for the curtain, overlaps the door swing by 11.3",
+  "206.4 × 39.5 · 進門右邊靠牆，撞門 11.3": "206.4 × 39.5 · right wall, overlaps door by 11.3"
  }
 }
