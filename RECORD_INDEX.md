@@ -84,6 +84,7 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | LBL-04 | `balcony-fan` | 陽台吊扇（帶燈） | 112 × 112 |
 | KID-03 | `kid-bed` | 言言的床 | 145 × 90.5 |
 | KID-20 | `kid-cabinet` | 小孩房收納櫃 | 162.7 × 39.5 |
+| KID-21 | `kid-kitchen` | 兒童廚房 A | 94 × 30 |
 
 All actual W/D/H/brand/model fields are initially null. Keep source geometry and semantic dimension values synchronized. Full measurement provenance is under `reference/`.
 

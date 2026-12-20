@@ -1509,9 +1509,19 @@
   "小孩房收納櫃": "Kid-room storage cabinet",
   "162.7 × 39.5 · 抽屜格 43.7＋開放層板 57.1＋門片格；進門右邊靠牆，避開門片": "162.7 × 39.5 · drawer bay 43.7 + open shelves 57.1 + door bay; on the right wall past the door swing",
   "162.7 × 39.5 · 進門右邊靠牆": "162.7 × 39.5 · right wall as you enter",
-  "櫃 162.7": "Cabinet 162.7",
-  "櫃 206.4": "Cabinet 206.4",
-  "206.4 × 39.5 · 兩側抽屜格＋開放層板＋門片格；離窗牆 15 留窗簾，靠門端撞門片 11.3": "206.4 × 39.5 · drawer bays both ends + open shelves + door bay; 15 off the window wall for the curtain, overlaps the door swing by 11.3",
-  "206.4 × 39.5 · 進門右邊靠牆，撞門 11.3": "206.4 × 39.5 · right wall, overlaps door by 11.3"
+  "71.5 × 29.5 · 左牆，床跟衣櫃中間": "71.5 × 29.5 · left wall, between bed and wardrobe",
+  "71.5 × 29.5 · 背靠左牆，床跟衣櫃中間": "71.5 × 29.5 · back to the left wall, between bed and wardrobe",
+  "79 × 30 · 左牆，床跟衣櫃中間": "79 × 30 · left wall, between bed and wardrobe",
+  "79 × 30 · 背靠左牆，床跟衣櫃中間": "79 × 30 · back to the left wall, between bed and wardrobe",
+  "94 × 30 · 左牆，床跟衣櫃中間": "94 × 30 · left wall, between bed and wardrobe",
+  "94 × 30 · 背靠左牆，床跟衣櫃中間": "94 × 30 · back to the left wall, between bed and wardrobe",
+  "兒童廚房": "Play kitchen",
+  "兒童廚房 A": "Play kitchen A",
+  "兒童廚房 B": "Play kitchen B",
+  "兒童廚房 C": "Play kitchen C",
+  "廚房 71.5 × 29.5": "Kitchen 71.5 × 29.5",
+  "廚房 79 × 30": "Kitchen 79 × 30",
+  "廚房 94 × 30": "Kitchen 94 × 30",
+  "方案 C": "Scheme C"
  }
 }
