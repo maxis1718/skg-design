@@ -1470,11 +1470,6 @@
   "上層抽屜＋內抽": "Top drawer + inner drawer",
   "2 個抽屜；上層裡面再套淺內抽，放鍋鏟、刀具": "2 drawers; the top one has a shallow inner drawer for utensils and knives",
   "切換小孩房方案": "Switch kid-room scheme",
-  "130 × 132–212 · 伸縮成長床，靠窗": "130 × 132–212 · extendable kids' bed, by the window",
-  "伸縮成長床 130 × 132–212": "Extendable bed 130 × 132–212",
-  "長伴成長床 · 雲夢雪粒白＋雙短護欄\n寬 130；長 132，拉出 212；床頭高 100": "Extendable kids' bed · cloud headboard, snow white + 2 short guards\nW130; L132, extends to 212; headboard H100",
-  "伸縮成長床 130 × 132–212，靠窗": "Extendable bed 130 × 132–212, by the window",
-  "展開": "Extended",
   "伸縮": "Length",
   "90.5 × 145／175／205 · 伸縮兒童床 3 檔，靠窗": "90.5 × 145/175/205 · 3-step extendable kids' bed, by the window",
   "伸縮兒童床 90.5 × 145–205": "Extendable kids' bed 90.5 × 145–205",
@@ -1511,6 +1506,9 @@
   "活動書桌 70 × 50": "Freestanding desk 70 × 50",
   "書桌 70 × 50": "Desk 70 × 50",
   "椅背到床（坐著）": "Chair back to bed (seated)",
-  "椅子收進桌下到床": "Chair tucked in, to bed"
+  "椅子收進桌下到床": "Chair tucked in, to bed",
+  "小孩房收納櫃": "Kid-room storage cabinet",
+  "162.7 × 39.5 · 抽屜格 43.7＋開放層板 57.1＋門片格；進門右邊靠牆，避開門片": "162.7 × 39.5 · drawer bay 43.7 + open shelves 57.1 + door bay; on the right wall past the door swing",
+  "162.7 × 39.5 · 進門右邊靠牆": "162.7 × 39.5 · right wall as you enter"
  }
 }

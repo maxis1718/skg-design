@@ -44,7 +44,7 @@ const MASTER_KEYS={a:'master-a'};
 selectedVersions.master=MASTER_KEYS[(new URLSearchParams(location.search).get('master')||'').toLowerCase()]||MASTER_KEYS.a;
 // TV console (R149): decided three bays 220 = console-3 (base data + elevations['tv-console']); the four-bay 230 scheme deleted. No selector; any old ?console= value is dropped from the URL.
 // Kid room schemes: A = kid-a (3-step extendable bed 90.5 × 145/175/205), B = kid-b (extendable cloud bed 130 × 132/212). Stages may carry objectOverrides. ?kid=a|b. Plan geometry toggles via [data-kid-plan].
-const KID_KEYS={a:'kid-a',b:'kid-b'};
+const KID_KEYS={a:'kid-a'};
 selectedVersions.kid=KID_KEYS[(new URLSearchParams(location.search).get('kid')||'').toLowerCase()]||KID_KEYS.a;selectedVersions.kidStage=new URLSearchParams(location.search).get('kidstage')||'';
 const LIVING_KEYS={a:'console-3'};
 selectedVersions.living=LIVING_KEYS.a;
@@ -351,7 +351,7 @@ function renderKidVersion(){
  const v=kidVersion(),seg=$('#kid-version');if(!v||!seg){$('#kid-version-group')&&($('#kid-version-group').hidden=true);return;}
  seg.setAttribute('aria-label',t('切換小孩房方案'));
  seg.innerHTML=kidVersions().map(x=>`<button type="button" class="tool ${x.id===v.id?'active':''}" data-kid-version="${esc(x.id)}" aria-pressed="${x.id===v.id}" title="${esc(x.name)}">${esc(shortV(x.name))}</button>`).join('');
- $('#kid-version-group').hidden=roomId!=='kid'||kidVersions().length<2;
+ $('#kid-version-group').hidden=roomId!=='kid'||(kidVersions().length<2&&!v.stages?.length);seg.hidden=kidVersions().length<2;
  $$('[data-kid-plan]').forEach(g=>g.toggleAttribute('hidden',g.dataset.kidPlan!==v.layout));
  // v.stages [{id,name}]: sub-states inside a scheme (e.g. extendable bed lengths), drawn as [data-kid-stage] groups; ?kidstage=<id>.
  const st=$('#kid-stage');if(st){const ss=v.stages||[],cur=ss.find(x=>x.id===selectedVersions.kidStage)||ss[0];st.hidden=!ss.length||roomId!=='kid';st.innerHTML=ss.map(x=>`<button type="button" class="tool ${x===cur?'active':''}" data-kid-stage-btn="${esc(x.id)}" aria-pressed="${x===cur}">${esc(x.name)}</button>`).join('');$$('[data-kid-stage]').forEach(g=>g.toggleAttribute('hidden',!cur||g.dataset.kidStage!==cur.id));}
