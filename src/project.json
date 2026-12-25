@@ -23580,6 +23580,14 @@
     {
       "text": "📌 熱水器開關：Aqara H1 20A × 2",
       "go": []
+    },
+    {
+      "text": "📌 Aqara 開關與插座清單",
+      "go": [
+        {
+          "href": "pages/switches.html"
+        }
+      ]
     }
   ],
   "todos": [

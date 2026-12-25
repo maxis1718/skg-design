@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKG 開關與插座清單</title>
+<meta name="claude:search" content="新家的 Aqara 智慧開關與 13A Double + Type C 插座採購清單。上方是各型號數量總計，下方逐一列出每個位置，用示意圖畫出 D1 開關面板每一鍵控制什麼，以及插座規格。手機友善的一行一項清單。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf8f4,#16140f);--card:light-dark(#fff,#211e18);--ink:light-dark(#1c1a16,#f2ede3);--mute:light-dark(#6f685c,#a8a092);--line:light-dark(#e6e0d4,#3a352c);--gold:light-dark(#a8834a,#d4b07a);--plate:light-dark(#ece6da,#2d2922);--wire:light-dark(#1c1a16,#f2ede3);--scene:light-dark(#a8834a,#d4b07a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:32px;line-height:1.1;margin:8px 0 4px}
+h2{font-size:20px;margin:32px 0 12px}
+.sub{color:var(--mute);font-size:14px;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<style>
+.sum{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:20px}
+.sum div{display:flex;justify-content:space-between;align-items:baseline;padding:12px 16px;border-top:1px solid var(--line)}
+.sum div:first-child{border-top:0}
+.sum b{font-size:24px;color:var(--gold)}
+.sum small{color:var(--mute);font-size:13px;display:block}
+.sum .hd{background:var(--plate);font-weight:700;font-size:14px}
+</style>
+<h1>開關與插座清單</h1>
+<div class="sum" id="sum"></div>
+
+<style>
+.item{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.plate{flex:none;width:96px;aspect-ratio:1;background:var(--plate);border-radius:10px;display:flex;gap:3px;padding:6px;box-shadow:inset 0 0 0 1px var(--line)}
+.plate.s100{flex-direction:column}
+.plate .scr{flex:1.4;background:#111;border-radius:6px}
+.plate .row{flex:1;display:flex;gap:3px}
+.k{flex:1;border-radius:5px;display:flex;align-items:flex-end;justify-content:center;font-size:13px;font-weight:700;padding-bottom:4px}
+.k.w{background:#f4efe6;box-shadow:inset 0 0 0 1px #d8d0c2}
+.k.w::after{content:"";width:3px;height:3px;border-radius:50%;background:#1f6fff}
+.k.s{background:transparent;border:2px solid var(--scene);color:var(--scene)}
+.k.u{background:transparent;border:2px dashed var(--mute);color:var(--mute)}
+.k.h{background:#b83a2e;color:#fff;align-items:center;padding:0}
+.info{flex:1}
+.info h3{margin:0;font-size:17px}
+.tag{display:inline-block;font-size:13px;color:var(--mute);margin-bottom:6px}
+.info ol{margin:0;padding-left:20px;font-size:14px}
+.info li span{font-size:13px;color:var(--mute)}
+.note{font-size:13px;color:var(--gold);margin-top:6px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-bottom:12px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+</style>
+<h2>Aqara 開關</h2>
+<div class="legend"><span><i style="background:#f4efe6;box-shadow:inset 0 0 0 1px #d8d0c2;position:relative"><em style="position:absolute;left:5.5px;bottom:2px;width:3px;height:3px;border-radius:50%;background:#1f6fff"></em></i>接線</span><span><i style="border:2px solid var(--scene)"></i>場景</span></div>
+<div id="sw"></div>
+
+<style>
+.sock{flex:none;width:96px;aspect-ratio:1;background:var(--plate);border-radius:10px;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:8px;box-shadow:inset 0 0 0 1px var(--line);position:relative}
+.sock.champ{background:#d9c4a0}
+.out{background:var(--card);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
+.out i{width:4px;height:9px;background:var(--mute);border-radius:1px}
+.out .t{display:flex;gap:5px}
+.usb{grid-column:1/3;display:flex;justify-content:center;gap:6px}
+.usb b{width:16px;height:6px;border-radius:3px;background:var(--wire)}
+.qty{font-size:24px;font-weight:700;color:var(--gold);flex:none;align-self:center}
+</style>
+<p class="sub" style="margin-top:4px">非 Aqara：廚房一般 2 gang，香檳色（Patrick 處理，不計入）</p>
+<h2>13A Double + Type C</h2>
+<div id="so"></div>
+</main>
+
+<script>
+{
+const W='w',S='s',U='u';
+const sw=[
+ {at:'玄關（進門）',t:'D1 - 3G',k:[[W,'鞋櫃底下 LED'],[W,'客廳櫥櫃底下 LED'],[S,'場景']]},
+ {at:'鋼琴旁',t:'D1 - 2G',k:[[W,'鋼琴上方燈'],[W,'側邊洗牆燈']]},
+ {at:'餐廳往 walkway（最左）',t:'S100',k:[[W,'走道燈 1'],[W,'走道燈 2'],[S,'場景']]},
+ {at:'餐廳往 walkway（S100 右側）',t:'D1 - 3G',k:[[W,'客廳燈'],[W,'feature wall 燈'],[W,'客廳風扇']]},
+ {at:'餐廳往 walkway（最右）',t:'D1 - 2G',k:[[W,'餐廳燈 1'],[W,'餐廳燈 2']]},
+ {at:'餐廳（同一排）',t:'D1 - 2G',k:[[W,'陽台風扇'],[W,'陽台曬衣架']]},
+ {at:'電視牆（面對左側）',t:'D1 - 2G',k:[[W,'TV console'],[W,'feature wall']]},
+ {at:'walkway（Common bath）',t:'Heater',k:[['h','Common bath 熱水器']]},
+ {at:'walkway（Common bath）',t:'D1 - 2G',k:[[W,'walkway LED'],[W,'Common bath 燈']]},
+ {at:'客房',t:'D1 - 2G',k:[[S,'窗簾'],[W,'track light']]},
+ {at:'小孩房',t:'D1 - 2G',k:[[W,'track light'],[S,'場景']]},
+ {at:'書房',t:'D1 - 2G',k:[[W,'track light'],[S,'場景']]},
+ {at:'主臥',t:'D1 - 3G',k:[[W,'浴室外面的燈'],[W,'主臥 track light'],[S,'場景']]},
+ {at:'主臥',t:'Heater',k:[['h','主浴熱水器']]},
+ {at:'主浴門口',t:'D1 - 3G',k:[[W,'鏡櫃底下 LED'],[W,'浴室中間上方燈'],[W,'淋浴燈']]}
+];
+const so=[
+ {at:'客房',q:1,c:'有',col:'香檳色'},
+ {at:'書房',q:1,c:'有',col:'香檳色'},
+ {at:'主臥',q:2,c:'有',col:'未說'},
+ {at:'TV console 內',q:2,c:'有',col:'未說'},
+ {at:'TV console 外',q:2,c:'有',col:'未說'}
+];
+const lab={w:'接線',s:'場景',u:'待確認'};
+const cnt=t=>sw.filter(s=>s.t===t&&!s.x).length;
+const keys=s=>s.k.map(k=>`<div class="k ${k[0]}">${k[0]==='h'?'20A':''}</div>`).join('');
+const plate=s=>s.t==='S100'
+ ?`<div class="plate s100"><div class="scr"></div><div class="row">${keys(s)}</div></div>`
+ :`<div class="plate">${keys(s)}</div>`;
+let wire=0,scene=0;sw.forEach(s=>{if(!s.x)s.k.forEach(k=>{if(k[0]==='w')wire++;if(k[0]==='s')scene++})});
+const sq=so.reduce((a,b)=>a+b.q,0);
+document.getElementById('sum').innerHTML=
+ `<div class="hd"><span>項目</span><span>數量</span></div>`+
+ [['D1 - 3G',cnt('D1 - 3G')],['D1 - 2G',cnt('D1 - 2G')],['S100',cnt('S100')],['Heater',cnt('Heater')],['13A Double + Type C',sq]]
+ .map(r=>`<div><span>${r[0]}${r[2]?`<small>${r[2]}</small>`:''}</span><b>${r[1]}</b></div>`).join('');
+document.getElementById('sw').innerHTML=sw.map(s=>`<div class="item">${plate(s)}<div class="info"><h3>${s.at}</h3><span class="tag">${s.t}</span><ol style="list-style:none;padding:0">${s.k.map((k,i)=>`<li>${s.k.length>1?`<span>${(s.k.length===2?['左','右']:['左','中','右'])[i]}</span> `:''}${k[1]}</li>`).join('')}</ol>${s.n?`<div class="note">${s.n}</div>`:''}</div></div>`).join('');
+const sock=o=>`<div class="sock${o.col==='香檳色'?' champ':''}"><div class="out"><div class="t"><i></i><i></i></div><i></i></div><div class="out"><div class="t"><i></i><i></i></div><i></i></div>${o.c==='有'?'<div class="usb"><b></b><b></b></div>':''}</div>`;
+document.getElementById('so').innerHTML=so.map(o=>`<div class="item"><div class="info"><h3>${o.at}</h3><span class="tag">13A Double + Type C</span><ol style="list-style:none;padding:0"><li>顏色：${o.col}</li></ol></div><div class="qty">×${o.q}</div></div>`).join('');
+}
+</script>
+</body>
+</html>
