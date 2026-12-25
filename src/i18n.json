@@ -1525,10 +1525,13 @@
   "廚房 94 × 30": "Kitchen 94 × 30",
   "方案 C": "Scheme C",
   "切換書房方案": "Switch study scheme",
-  "一張桌 100 × 50": "One desk 100 × 50",
-  "兩張桌 90 × 60": "Two desks 90 × 60",
-  "兩張桌 90 × 60 並排靠牆": "Two 90 × 60 desks side by side on the wall",
   "書房書桌 ×2": "Study desks ×2",
-  "兩張 90 × 60 並排靠牆，各配一張椅子": "Two 90 × 60 desks side by side on the wall, one chair each"
+  "一張大桌 160 × 70": "One desk 160 × 70",
+  "一張大桌兩人並坐": "One large desk, two people side by side",
+  "一張 160 × 70，兩台螢幕、兩人並坐，每人 80 寬": "One 160 × 70 desk, two monitors, two people side by side, 80 each",
+  "書房書桌": "Study desk",
+  "兩張桌 73 × 60": "Two desks 73 × 60",
+  "兩張 73 × 60 並排靠牆": "Two 73 × 60 desks side by side on the wall",
+  "兩張 73 × 60 並排靠牆，各一台螢幕、一張椅子": "Two 73 × 60 desks side by side on the wall, one monitor and chair each"
  }
 }
