@@ -63,7 +63,6 @@ h2{font-size:20px;margin:32px 0 12px}
 <div class="legend"><span><i style="background:#f4efe6;box-shadow:inset 0 0 0 1px #d8d0c2;position:relative"><em style="position:absolute;left:5.5px;bottom:2px;width:3px;height:3px;border-radius:50%;background:#1f6fff"></em></i><span id="lw"></span></span><span><i style="border:2px solid var(--scene)"></i><span id="ls"></span></span></div>
 <div id="sw"></div>
 <style>.qty{font-size:24px;font-weight:700;color:var(--gold);flex:none;align-self:center}</style>
-<p class="sub" style="margin-top:4px" id="kit"></p>
 <h2>13A Double + Type C</h2>
 <div id="so"></div>
 </main>
@@ -99,7 +98,6 @@ const so=[
  {at:['TV console 外','Outside TV console'],q:2,col:['白','White']}
 ];
 const T={ttl:['開關與插座清單','Switch & socket list'],item:['項目','Item'],qty:['數量','Qty'],w:['接線','Wired'],s:['場景','Scene'],col:['顏色','Colour'],
- kit:['非 Aqara：廚房一般 2 gang，香檳色（Patrick 處理，不計入）','Not Aqara: kitchen standard 2-gang, champagne (by Patrick, not counted)'],
  pos2:[['左','右'],['L','R']],pos3:[['左','中','右'],['L','M','R']]};
 const $=i=>document.getElementById(i),cnt=t=>sw.filter(s=>s.t===t).length;
 const keys=s=>s.k.map(k=>`<div class="k ${k[0]}">${k[0]==='h'?'20A':''}</div>`).join('');
@@ -107,7 +105,7 @@ const plate=s=>s.t==='S100'?`<div class="plate s100"><div class="scr"></div><div
 function draw(){
  const x=L==='en'?1:0,tr=k=>T[k][x];
  document.documentElement.lang=L==='en'?'en':'zh-Hant';document.title=tr('ttl');
- $('ttl').textContent=tr('ttl');$('lw').textContent=tr('w');$('ls').textContent=tr('s');$('kit').textContent=tr('kit');
+ $('ttl').textContent=tr('ttl');$('lw').textContent=tr('w');$('ls').textContent=tr('s');
  document.querySelectorAll('.lang a').forEach(a=>a.classList.toggle('on',a.dataset.l===L));
  $('sum').innerHTML=`<div class="hd"><span>${tr('item')}</span><span>${tr('qty')}</span></div>`+
   [['D1 - 3G',cnt('D1 - 3G')],['D1 - 2G',cnt('D1 - 2G')],['S100',cnt('S100')],['Heater',cnt('Heater')],['13A Double + Type C',so.reduce((a,b)=>a+b.q,0)]]
