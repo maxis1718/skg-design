@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SKG 開關與插座清單</title>
-<meta name="claude:search" content="新家的 Aqara 智慧開關與 13A Double + Type C 插座採購清單。上方是各型號數量總計，下方逐一列出每個位置，用示意圖畫出 D1 開關面板每一鍵控制什麼，以及插座規格。手機友善的一行一項清單。">
+<title>SKG 開關與插座清單 · Switch & socket list</title>
+<meta name="claude:search" content="新家的 Aqara 智慧開關與 13A Double + Type C 插座採購清單。上方是各型號數量總計，下方逐一列出每個位置，用示意圖畫出 D1 開關面板每一鍵控制什麼，以及插座規格。手機友善的一行一項清單，可切換中文與英文。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -29,7 +29,13 @@ h2{font-size:20px;margin:32px 0 12px}
 .sum small{color:var(--mute);font-size:13px;display:block}
 .sum .hd{background:var(--plate);font-weight:700;font-size:14px}
 </style>
-<h1>開關與插座清單</h1>
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.lang a{padding:8px 14px;font-size:14px;color:var(--mute);text-decoration:none;min-height:36px}
+.lang a.on{background:var(--ink);color:var(--bg)}
+</style>
+<div class="top"><h1 id="ttl"></h1><nav class="lang"><a href="?lang=zh#zh" data-l="zh">中文</a><a href="?lang=en#en" data-l="en">EN</a></nav></div>
 <div class="sum" id="sum"></div>
 
 <style>
@@ -53,67 +59,66 @@ h2{font-size:20px;margin:32px 0 12px}
 .legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-bottom:12px}
 .legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px}
 </style>
-<h2>Aqara 開關</h2>
-<div class="legend"><span><i style="background:#f4efe6;box-shadow:inset 0 0 0 1px #d8d0c2;position:relative"><em style="position:absolute;left:5.5px;bottom:2px;width:3px;height:3px;border-radius:50%;background:#1f6fff"></em></i>接線</span><span><i style="border:2px solid var(--scene)"></i>場景</span></div>
+<h2>Aqara</h2>
+<div class="legend"><span><i style="background:#f4efe6;box-shadow:inset 0 0 0 1px #d8d0c2;position:relative"><em style="position:absolute;left:5.5px;bottom:2px;width:3px;height:3px;border-radius:50%;background:#1f6fff"></em></i><span id="lw"></span></span><span><i style="border:2px solid var(--scene)"></i><span id="ls"></span></span></div>
 <div id="sw"></div>
-
-<style>
-.sock{flex:none;width:96px;aspect-ratio:1;background:var(--plate);border-radius:10px;display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:8px;box-shadow:inset 0 0 0 1px var(--line);position:relative}
-.sock.champ{background:#d9c4a0}
-.out{background:var(--card);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
-.out i{width:4px;height:9px;background:var(--mute);border-radius:1px}
-.out .t{display:flex;gap:5px}
-.usb{grid-column:1/3;display:flex;justify-content:center;gap:6px}
-.usb b{width:16px;height:6px;border-radius:3px;background:var(--wire)}
-.qty{font-size:24px;font-weight:700;color:var(--gold);flex:none;align-self:center}
-</style>
-<p class="sub" style="margin-top:4px">非 Aqara：廚房一般 2 gang，香檳色（Patrick 處理，不計入）</p>
+<style>.qty{font-size:24px;font-weight:700;color:var(--gold);flex:none;align-self:center}</style>
+<p class="sub" style="margin-top:4px" id="kit"></p>
 <h2>13A Double + Type C</h2>
 <div id="so"></div>
 </main>
 
 <script>
 {
-const W='w',S='s',U='u';
+const q=new URLSearchParams(location.search).get('lang'),h=location.hash.slice(1);
+let L=(q||h)==='en'?'en':'zh';
+const W='w',S='s';
+// [zh, en]
 const sw=[
- {at:'玄關（進門）',t:'D1 - 3G',k:[[W,'鞋櫃底下 LED'],[W,'客廳櫥櫃底下 LED'],[S,'場景']]},
- {at:'鋼琴旁',t:'D1 - 2G',k:[[W,'鋼琴上方燈'],[W,'側邊洗牆燈']]},
- {at:'餐廳往 walkway（最左）',t:'S100',k:[[W,'走道燈 1'],[W,'走道燈 2'],[S,'場景']]},
- {at:'餐廳往 walkway（S100 右側）',t:'D1 - 3G',k:[[W,'客廳燈'],[W,'feature wall 燈'],[W,'客廳風扇']]},
- {at:'餐廳往 walkway（最右）',t:'D1 - 2G',k:[[W,'餐廳燈 1'],[W,'餐廳燈 2']]},
- {at:'餐廳（同一排）',t:'D1 - 2G',k:[[W,'陽台風扇'],[W,'陽台曬衣架']]},
- {at:'電視牆（面對左側）',t:'D1 - 2G',k:[[W,'TV console'],[W,'feature wall']]},
- {at:'walkway（Common bath）',t:'Heater',k:[['h','Common bath 熱水器']]},
- {at:'walkway（Common bath）',t:'D1 - 2G',k:[[W,'walkway LED'],[W,'Common bath 燈']]},
- {at:'客房',t:'D1 - 2G',k:[[S,'窗簾'],[W,'track light']]},
- {at:'小孩房',t:'D1 - 2G',k:[[W,'track light'],[S,'場景']]},
- {at:'書房',t:'D1 - 2G',k:[[W,'track light'],[S,'場景']]},
- {at:'主臥',t:'D1 - 3G',k:[[W,'浴室外面的燈'],[W,'主臥 track light'],[S,'場景']]},
- {at:'主臥',t:'Heater',k:[['h','主浴熱水器']]},
- {at:'主浴門口',t:'D1 - 3G',k:[[W,'鏡櫃底下 LED'],[W,'浴室中間上方燈'],[W,'淋浴燈']]}
+ {at:['玄關（進門）','Entrance'],t:'D1 - 3G',k:[[W,'鞋櫃底下 LED','Shoe cabinet under-LED'],[W,'客廳櫥櫃底下 LED','Living cabinet under-LED'],[S,'場景','Scene']]},
+ {at:['鋼琴旁','By the piano'],t:'D1 - 2G',k:[[W,'鋼琴上方燈','Light above piano'],[W,'側邊洗牆燈','Side wall washer']]},
+ {at:['餐廳往 walkway（最左）','Dining → walkway (far left)'],t:'S100',k:[[W,'走道燈 1','Walkway light 1'],[W,'走道燈 2','Walkway light 2'],[S,'場景','Scene']]},
+ {at:['餐廳往 walkway（S100 右側）','Dining → walkway (right of S100)'],t:'D1 - 3G',k:[[W,'客廳燈','Living light'],[W,'feature wall 燈','Feature wall light'],[W,'客廳風扇','Living ceiling fan']]},
+ {at:['餐廳往 walkway（最右）','Dining → walkway (far right)'],t:'D1 - 2G',k:[[W,'餐廳燈 1','Dining light 1'],[W,'餐廳燈 2','Dining light 2']]},
+ {at:['餐廳（同一排）','Dining (same row)'],t:'D1 - 2G',k:[[W,'陽台風扇','Balcony fan'],[W,'陽台曬衣架','Balcony drying rack']]},
+ {at:['電視牆（面對左側）','Feature wall (left side)'],t:'D1 - 2G',k:[[W,'TV console','TV console'],[W,'feature wall','Feature wall']]},
+ {at:['walkway（Common bath）','Walkway (common bath)'],t:'Heater',k:[['h','Common bath 熱水器','Common bath water heater']]},
+ {at:['walkway（Common bath）','Walkway (common bath)'],t:'D1 - 2G',k:[[W,'walkway LED','Walkway LED'],[W,'Common bath 燈','Common bath light']]},
+ {at:['客房','Guest room'],t:'D1 - 2G',k:[[S,'窗簾','Curtain'],[W,'track light','Track light']]},
+ {at:['小孩房','Kid room'],t:'D1 - 2G',k:[[W,'track light','Track light'],[S,'場景','Scene']]},
+ {at:['書房','Study'],t:'D1 - 2G',k:[[W,'track light','Track light'],[S,'場景','Scene']]},
+ {at:['主臥','Master bedroom'],t:'D1 - 3G',k:[[W,'浴室外面的燈','Light outside master bath'],[W,'主臥 track light','Master track light'],[S,'場景','Scene']]},
+ {at:['主臥','Master bedroom'],t:'Heater',k:[['h','主浴熱水器','Master bath water heater']]},
+ {at:['主浴門口','Master bath entrance'],t:'D1 - 3G',k:[[W,'鏡櫃底下 LED','Mirror cabinet under-LED'],[W,'浴室中間上方燈','Bath centre ceiling light'],[W,'淋浴燈','Shower light']]}
 ];
 const so=[
- {at:'客房',q:1,c:'有',col:'香檳色'},
- {at:'書房',q:1,c:'有',col:'香檳色'},
- {at:'主臥',q:2,c:'有',col:'未說'},
- {at:'TV console 內',q:2,c:'有',col:'未說'},
- {at:'TV console 外',q:2,c:'有',col:'未說'}
+ {at:['客房','Guest room'],q:1,col:['香檳色','Champagne']},
+ {at:['書房','Study'],q:1,col:['香檳色','Champagne']},
+ {at:['主臥','Master bedroom'],q:2,col:['未定','TBC']},
+ {at:['TV console 內','Inside TV console'],q:2,col:['未定','TBC']},
+ {at:['TV console 外','Outside TV console'],q:2,col:['未定','TBC']}
 ];
-const lab={w:'接線',s:'場景',u:'待確認'};
-const cnt=t=>sw.filter(s=>s.t===t&&!s.x).length;
+const T={ttl:['開關與插座清單','Switch & socket list'],item:['項目','Item'],qty:['數量','Qty'],w:['接線','Wired'],s:['場景','Scene'],col:['顏色','Colour'],
+ kit:['非 Aqara：廚房一般 2 gang，香檳色（Patrick 處理，不計入）','Not Aqara: kitchen standard 2-gang, champagne (by Patrick, not counted)'],
+ pos2:[['左','右'],['L','R']],pos3:[['左','中','右'],['L','M','R']]};
+const $=i=>document.getElementById(i),cnt=t=>sw.filter(s=>s.t===t).length;
 const keys=s=>s.k.map(k=>`<div class="k ${k[0]}">${k[0]==='h'?'20A':''}</div>`).join('');
-const plate=s=>s.t==='S100'
- ?`<div class="plate s100"><div class="scr"></div><div class="row">${keys(s)}</div></div>`
- :`<div class="plate">${keys(s)}</div>`;
-let wire=0,scene=0;sw.forEach(s=>{if(!s.x)s.k.forEach(k=>{if(k[0]==='w')wire++;if(k[0]==='s')scene++})});
-const sq=so.reduce((a,b)=>a+b.q,0);
-document.getElementById('sum').innerHTML=
- `<div class="hd"><span>項目</span><span>數量</span></div>`+
- [['D1 - 3G',cnt('D1 - 3G')],['D1 - 2G',cnt('D1 - 2G')],['S100',cnt('S100')],['Heater',cnt('Heater')],['13A Double + Type C',sq]]
- .map(r=>`<div><span>${r[0]}${r[2]?`<small>${r[2]}</small>`:''}</span><b>${r[1]}</b></div>`).join('');
-document.getElementById('sw').innerHTML=sw.map(s=>`<div class="item">${plate(s)}<div class="info"><h3>${s.at}</h3><span class="tag">${s.t}</span><ol style="list-style:none;padding:0">${s.k.map((k,i)=>`<li>${s.k.length>1?`<span>${(s.k.length===2?['左','右']:['左','中','右'])[i]}</span> `:''}${k[1]}</li>`).join('')}</ol>${s.n?`<div class="note">${s.n}</div>`:''}</div></div>`).join('');
-const sock=o=>`<div class="sock${o.col==='香檳色'?' champ':''}"><div class="out"><div class="t"><i></i><i></i></div><i></i></div><div class="out"><div class="t"><i></i><i></i></div><i></i></div>${o.c==='有'?'<div class="usb"><b></b><b></b></div>':''}</div>`;
-document.getElementById('so').innerHTML=so.map(o=>`<div class="item"><div class="info"><h3>${o.at}</h3><span class="tag">13A Double + Type C</span><ol style="list-style:none;padding:0"><li>顏色：${o.col}</li></ol></div><div class="qty">×${o.q}</div></div>`).join('');
+const plate=s=>s.t==='S100'?`<div class="plate s100"><div class="scr"></div><div class="row">${keys(s)}</div></div>`:`<div class="plate">${keys(s)}</div>`;
+function draw(){
+ const x=L==='en'?1:0,tr=k=>T[k][x];
+ document.documentElement.lang=L==='en'?'en':'zh-Hant';document.title=tr('ttl');
+ $('ttl').textContent=tr('ttl');$('lw').textContent=tr('w');$('ls').textContent=tr('s');$('kit').textContent=tr('kit');
+ document.querySelectorAll('.lang a').forEach(a=>a.classList.toggle('on',a.dataset.l===L));
+ $('sum').innerHTML=`<div class="hd"><span>${tr('item')}</span><span>${tr('qty')}</span></div>`+
+  [['D1 - 3G',cnt('D1 - 3G')],['D1 - 2G',cnt('D1 - 2G')],['S100',cnt('S100')],['Heater',cnt('Heater')],['13A Double + Type C',so.reduce((a,b)=>a+b.q,0)]]
+  .map(r=>`<div><span>${r[0]}</span><b>${r[1]}</b></div>`).join('');
+ $('sw').innerHTML=sw.map(s=>{const pos=s.k.length===2?T.pos2[x]:T.pos3[x];return `<div class="item">${plate(s)}<div class="info"><h3>${s.at[x]}</h3><span class="tag">${s.t}</span><ol style="list-style:none;padding:0">${s.k.map((k,i)=>`<li>${s.k.length>1?`<span>${pos[i]}</span> `:''}${k[1+x]}</li>`).join('')}</ol></div></div>`}).join('');
+ $('so').innerHTML=so.map(o=>`<div class="item"><div class="info"><h3>${o.at[x]}</h3><span class="tag">13A Double + Type C</span><ol style="list-style:none;padding:0"><li>${tr('col')}: ${o.col[x]}</li></ol></div><div class="qty">×${o.q}</div></div>`).join('');
+}
+document.querySelector('.lang').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();L=a.dataset.l;
+ try{const u=new URL(location.href);u.searchParams.set('lang',L);u.hash=L;history.replaceState(null,'',u)}catch(_){location.hash=L}draw();});
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if(v==='en'||v==='zh'){L=v;draw();}});
+draw();
 }
 </script>
 </body>
