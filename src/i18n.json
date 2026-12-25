@@ -1528,10 +1528,10 @@
   "書房書桌 ×2": "Study desks ×2",
   "一張大桌 160 × 70": "One desk 160 × 70",
   "一張大桌兩人並坐": "One large desk, two people side by side",
-  "一張 160 × 70，兩台螢幕、兩人並坐，每人 80 寬": "One 160 × 70 desk, two monitors, two people side by side, 80 each",
   "書房書桌": "Study desk",
   "兩張桌 73 × 60": "Two desks 73 × 60",
   "兩張 73 × 60 並排靠牆": "Two 73 × 60 desks side by side on the wall",
-  "兩張 73 × 60 並排靠牆，各一台螢幕、一張椅子": "Two 73 × 60 desks side by side on the wall, one monitor and chair each"
+  "一張 160 × 70，兩台螢幕、兩人並坐，每人 80 寬；離門牆 15，讓拉門門片停靠": "One 160 × 70 desk, two monitors, two people side by side, 80 each; 15 off the door wall for the parked slider panel",
+  "兩張 73 × 60 並排靠牆，各一台螢幕、一張椅子；離門牆 15，讓拉門門片停靠": "Two 73 × 60 desks side by side on the wall, one monitor and chair each; 15 off the door wall for the parked slider panel"
  }
 }
