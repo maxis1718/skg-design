@@ -46,8 +46,8 @@ selectedVersions.master=MASTER_KEYS[(new URLSearchParams(location.search).get('m
 // Kid room schemes: A = kid-a (3-step extendable bed 90.5 × 145/175/205), B = kid-b (extendable cloud bed 130 × 132/212). Stages may carry objectOverrides. ?kid=a|b. Plan geometry toggles via [data-kid-plan].
 const KID_KEYS={a:'kid-a',b:'kid-b',c:'kid-c'};
 selectedVersions.kid=KID_KEYS[(new URLSearchParams(location.search).get('kid')||'').toLowerCase()]||KID_KEYS.a;selectedVersions.kidStage=new URLSearchParams(location.search).get('kidstage')||'';
-// Study schemes: A = one desk 100 × 50, B = two desks 90 × 60 side by side on the same wall. ?study=b. Plan geometry toggles via [data-study-plan].
-const STUDY_KEYS={a:'study-a',b:'study-b'};
+// Study schemes: A = one desk 73 × 60, B = two 73 × 60 side by side, C = one 160 × 70 for two. ?study=b. Plan geometry toggles via [data-study-plan].
+const STUDY_KEYS={a:'study-a',b:'study-b',c:'study-c'};
 selectedVersions.study=STUDY_KEYS[(new URLSearchParams(location.search).get('study')||'').toLowerCase()]||STUDY_KEYS.a;
 const LIVING_KEYS={a:'console-3'};
 selectedVersions.living=LIVING_KEYS.a;
