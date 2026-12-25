@@ -13,10 +13,10 @@
 <!-- R129: study desk moved to the wall opposite the door side (mirrored about the room centre), office chair faces it; massage chair by the window. R132: chair turned — backrest 10 off the desk wall (head left), reclines towards the side wall. -->
 <g data-study-plan="study-a">
 <!-- desk front edge on the slider pelmet line (封板 boxes in the slider) -->
-<path class="furnishing" d="M273.36 269.23H290.37V289.92H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
-<path class="furnishing" d="M275.36 270.93H276.49V288.22H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
-<path class="furnishing" d="M292.91 272.49H304.81Q305.95 272.49 305.95 273.63V285.53Q305.95 286.67 304.81 286.67H292.91Q291.77 286.67 291.77 285.53V273.63Q291.77 272.49 292.91 272.49Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M304.81 273.63V285.53" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<path class="furnishing" d="M273.36 269.23H290.37V291.91H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.36 271.92H276.49V289.21H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M292.91 273.48H304.81Q305.95 273.48 305.95 274.62V286.52Q305.95 287.66 304.81 287.66H292.91Q291.77 287.66 291.77 286.52V274.62Q291.77 273.48 292.91 273.48Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M304.81 274.62V286.52" fill="none" stroke="currentColor" stroke-width="0.12"/>
 </g>
 <g data-study-plan="study-c" hidden>
 <!-- desk front edge on the slider pelmet line (封板 boxes in the slider) -->
@@ -30,14 +30,14 @@
 </g>
 <g data-study-plan="study-b" hidden>
 <!-- desk front edge on the slider pelmet line (封板 boxes in the slider) -->
-<path class="furnishing" d="M273.36 269.23H290.37V289.92H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
-<path class="furnishing" d="M275.36 270.93H276.49V288.22H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
-<path class="furnishing" d="M292.91 272.49H304.81Q305.95 272.49 305.95 273.63V285.53Q305.95 286.67 304.81 286.67H292.91Q291.77 286.67 291.77 285.53V273.63Q291.77 272.49 292.91 272.49Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M304.81 273.63V285.53" fill="none" stroke="currentColor" stroke-width="0.12"/>
-<path class="furnishing" d="M273.36 289.92H290.37V310.62H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
-<path class="furnishing" d="M275.36 291.63H276.49V308.92H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
-<path class="furnishing" d="M292.91 293.18H304.81Q305.95 293.18 305.95 294.32V306.22Q305.95 307.36 304.81 307.36H292.91Q291.77 307.36 291.77 306.22V294.32Q291.77 293.18 292.91 293.18Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M304.81 294.32V306.22" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<path class="furnishing" d="M273.36 269.23H290.37V291.91H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.36 271.92H276.49V289.21H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M292.91 273.48H304.81Q305.95 273.48 305.95 274.62V286.52Q305.95 287.66 304.81 287.66H292.91Q291.77 287.66 291.77 286.52V274.62Q291.77 273.48 292.91 273.48Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M304.81 274.62V286.52" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<path class="furnishing" d="M273.36 291.91H290.37V314.58H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.36 294.60H276.49V311.89H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M292.91 296.16H304.81Q305.95 296.16 305.95 297.30V309.20Q305.95 310.34 304.81 310.34H292.91Q291.77 310.34 291.77 309.20V297.30Q291.77 296.16 292.91 296.16Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M304.81 297.30V309.20" fill="none" stroke="currentColor" stroke-width="0.12"/>
 </g>
 <path data-layout="lb-study-curtain-track" class="furnishing" d="M273.93 346.62H343.66" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round" stroke-dasharray="2 0.8"/>
 <g data-layout="guest-purifier" class="furnishing" fill="none" stroke="currentColor" stroke-width="0.18"><path d="M351.34 149.3H357.97V155.93H351.34Z"/><circle cx="354.65" cy="152.62" r="2.2" stroke-width="0.12"/></g>
