@@ -12,25 +12,25 @@
 <path data-layout="lb-massage-chair-recline" class="furnishing" d="M312.2 323.09H328.64V344.63H312.2" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round" stroke-dasharray="1 0.8"/>
 <!-- R129: study desk moved to the wall opposite the door side (mirrored about the room centre), office chair faces it; massage chair by the window. R132: chair turned — backrest 10 off the desk wall (head left), reclines towards the side wall. -->
 <g data-study-plan="study-a">
-<!-- desk starts 15 off the door wall: the slider panel parks along that wall (≈3–7 off the wall face, plus handle) -->
-<path class="furnishing" d="M273.36 270.93H293.20V316.29H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
-<path class="furnishing" d="M275.36 273.62H276.49V290.92H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
-<path class="furnishing" d="M295.74 275.18H307.64Q308.78 275.18 308.78 276.32V288.22Q308.78 289.36 307.64 289.36H295.74Q294.60 289.36 294.60 288.22V276.32Q294.60 275.18 295.74 275.18Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M307.64 276.32V288.22" fill="none" stroke="currentColor" stroke-width="0.12"/>
-<path class="furnishing" d="M275.36 296.30H276.49V313.59H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
-<path class="furnishing" d="M295.74 297.86H307.64Q308.78 297.86 308.78 299.00V310.90Q308.78 312.04 307.64 312.04H295.74Q294.60 312.04 294.60 310.90V299.00Q294.60 297.86 295.74 297.86Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M307.64 299.00V310.90" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<!-- desk front edge on the slider pelmet line (封板 boxes in the slider) -->
+<path class="furnishing" d="M273.36 269.23H293.20V314.59H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.36 271.92H276.49V289.22H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M295.74 273.48H307.64Q308.78 273.48 308.78 274.62V286.52Q308.78 287.66 307.64 287.66H295.74Q294.60 287.66 294.60 286.52V274.62Q294.60 273.48 295.74 273.48Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M307.64 274.62V286.52" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<path class="furnishing" d="M275.36 294.60H276.49V311.89H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M295.74 296.16H307.64Q308.78 296.16 308.78 297.30V309.20Q308.78 310.34 307.64 310.34H295.74Q294.60 310.34 294.60 309.20V297.30Q294.60 296.16 295.74 296.16Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M307.64 297.30V309.20" fill="none" stroke="currentColor" stroke-width="0.12"/>
 </g>
 <g data-study-plan="study-b" hidden>
-<!-- desk starts 15 off the door wall: the slider panel parks along that wall (≈3–7 off the wall face, plus handle) -->
-<path class="furnishing" d="M273.36 270.93H290.37V291.62H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
-<path class="furnishing" d="M275.36 272.63H276.49V289.92H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
-<path class="furnishing" d="M292.91 274.19H304.81Q305.95 274.19 305.95 275.33V287.23Q305.95 288.37 304.81 288.37H292.91Q291.77 288.37 291.77 287.23V275.33Q291.77 274.19 292.91 274.19Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M304.81 275.33V287.23" fill="none" stroke="currentColor" stroke-width="0.12"/>
-<path class="furnishing" d="M273.36 291.62H290.37V312.32H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
-<path class="furnishing" d="M275.36 293.33H276.49V310.62H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
-<path class="furnishing" d="M292.91 294.88H304.81Q305.95 294.88 305.95 296.02V307.92Q305.95 309.06 304.81 309.06H292.91Q291.77 309.06 291.77 307.92V296.02Q291.77 294.88 292.91 294.88Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M304.81 296.02V307.92" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<!-- desk front edge on the slider pelmet line (封板 boxes in the slider) -->
+<path class="furnishing" d="M273.36 269.23H290.37V289.92H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.36 270.93H276.49V288.22H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M292.91 272.49H304.81Q305.95 272.49 305.95 273.63V285.53Q305.95 286.67 304.81 286.67H292.91Q291.77 286.67 291.77 285.53V273.63Q291.77 272.49 292.91 272.49Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M304.81 273.63V285.53" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<path class="furnishing" d="M273.36 289.92H290.37V310.62H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.36 291.63H276.49V308.92H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M292.91 293.18H304.81Q305.95 293.18 305.95 294.32V306.22Q305.95 307.36 304.81 307.36H292.91Q291.77 307.36 291.77 306.22V294.32Q291.77 293.18 292.91 293.18Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M304.81 294.32V306.22" fill="none" stroke="currentColor" stroke-width="0.12"/>
 </g>
 <path data-layout="lb-study-curtain-track" class="furnishing" d="M273.93 346.62H343.66" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round" stroke-dasharray="2 0.8"/>
 <g data-layout="guest-purifier" class="furnishing" fill="none" stroke="currentColor" stroke-width="0.18"><path d="M351.34 149.3H357.97V155.93H351.34Z"/><circle cx="354.65" cy="152.62" r="2.2" stroke-width="0.12"/></g>
