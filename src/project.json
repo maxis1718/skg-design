@@ -23755,6 +23755,20 @@
           "href": "pages/switches.html"
         }
       ]
+    },
+    {
+      "text": "📌 電視櫃：喇叭走線開孔",
+      "go": [
+        {
+          "href": "pages/tv-console-cables.html",
+          "label": "圖"
+        },
+        {
+          "object": "tv-console",
+          "room": "living",
+          "label": "電視櫃"
+        }
+      ]
     }
   ],
   "todos": [
