@@ -12,11 +12,15 @@
 <path data-layout="lb-massage-chair-recline" class="furnishing" d="M312.2 323.09H328.64V344.63H312.2" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round" stroke-dasharray="1 0.8"/>
 <!-- R129: study desk moved to the wall opposite the door side (mirrored about the room centre), office chair faces it; massage chair by the window. R132: chair turned — backrest 10 off the desk wall (head left), reclines towards the side wall. -->
 <g data-study-plan="study-a">
-<!-- desk front edge on the slider pelmet line (封板 boxes in the slider) -->
-<path class="furnishing" d="M273.36 269.23H290.37V291.91H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
-<path class="furnishing" d="M275.36 271.92H276.49V289.21H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
-<path class="furnishing" d="M292.91 273.48H304.81Q305.95 273.48 305.95 274.62V286.52Q305.95 287.66 304.81 287.66H292.91Q291.77 287.66 291.77 286.52V274.62Q291.77 273.48 292.91 273.48Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M304.81 274.62V286.52" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<!-- desk front edge on the slider pelmet line (封板 boxes in the slider); two separate desks, 5 apart -->
+<path class="furnishing" d="M273.36 269.23H290.37V289.92H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.36 270.93H276.49V288.22H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M292.91 272.49H304.81Q305.95 272.49 305.95 273.63V285.53Q305.95 286.67 304.81 286.67H292.91Q291.77 286.67 291.77 285.53V273.63Q291.77 272.49 292.91 272.49Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M304.81 273.63V285.53" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<path class="furnishing" d="M273.36 291.34H290.37V312.03H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.36 293.04H276.49V310.33H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M292.91 294.60H304.81Q305.95 294.60 305.95 295.74V307.64Q305.95 308.78 304.81 308.78H292.91Q291.77 308.78 291.77 307.64V295.74Q291.77 294.60 292.91 294.60Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M304.81 295.74V307.64" fill="none" stroke="currentColor" stroke-width="0.12"/>
 </g>
 <g data-study-plan="study-c" hidden>
 <!-- desk front edge on the slider pelmet line (封板 boxes in the slider) -->
@@ -30,14 +34,14 @@
 </g>
 <g data-study-plan="study-b" hidden>
 <!-- desk front edge on the slider pelmet line (封板 boxes in the slider); two separate desks, 5 apart -->
-<path class="furnishing" d="M273.36 269.23H290.37V289.92H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
-<path class="furnishing" d="M275.36 270.93H276.49V288.22H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
-<path class="furnishing" d="M292.91 272.49H304.81Q305.95 272.49 305.95 273.63V285.53Q305.95 286.67 304.81 286.67H292.91Q291.77 286.67 291.77 285.53V273.63Q291.77 272.49 292.91 272.49Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M304.81 273.63V285.53" fill="none" stroke="currentColor" stroke-width="0.12"/>
-<path class="furnishing" d="M273.36 291.34H290.37V312.03H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
-<path class="furnishing" d="M275.36 293.04H276.49V310.33H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
-<path class="furnishing" d="M292.91 294.60H304.81Q305.95 294.60 305.95 295.74V307.64Q305.95 308.78 304.81 308.78H292.91Q291.77 308.78 291.77 307.64V295.74Q291.77 294.60 292.91 294.60Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
-<path class="furnishing" d="M304.81 295.74V307.64" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<path class="furnishing" d="M273.36 269.23H290.37V291.91H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.36 271.92H276.49V289.21H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M292.91 273.48H304.81Q305.95 273.48 305.95 274.62V286.52Q305.95 287.66 304.81 287.66H292.91Q291.77 287.66 291.77 286.52V274.62Q291.77 273.48 292.91 273.48Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M304.81 274.62V286.52" fill="none" stroke="currentColor" stroke-width="0.12"/>
+<path class="furnishing" d="M273.36 293.32H290.37V316.00H273.36Z" fill="none" stroke="currentColor" stroke-width="0.24" stroke-linejoin="round"/>
+<path class="furnishing" d="M275.36 296.02H276.49V313.31H275.36Z" fill="none" stroke="currentColor" stroke-width="0.18"/>
+<path class="furnishing" d="M292.91 297.57H304.81Q305.95 297.57 305.95 298.71V310.61Q305.95 311.75 304.81 311.75H292.91Q291.77 311.75 291.77 310.61V298.71Q291.77 297.57 292.91 297.57Z" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round"/>
+<path class="furnishing" d="M304.81 298.71V310.61" fill="none" stroke="currentColor" stroke-width="0.12"/>
 </g>
 <path data-layout="lb-study-curtain-track" class="furnishing" d="M273.93 346.62H343.66" fill="none" stroke="currentColor" stroke-width="0.12" stroke-linejoin="round" stroke-dasharray="2 0.8"/>
 <g data-layout="guest-purifier" class="furnishing" fill="none" stroke="currentColor" stroke-width="0.18"><path d="M351.34 149.3H357.97V155.93H351.34Z"/><circle cx="354.65" cy="152.62" r="2.2" stroke-width="0.12"/></g>
