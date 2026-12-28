@@ -2452,6 +2452,59 @@
       ]
     },
     {
+      "id": "master-crib",
+      "code": "MST-05",
+      "room_id": "master",
+      "name": "床邊床 · 言言",
+      "label": "Co-sleeper",
+      "bounds_pt": [
+        185.52,
+        246.87,
+        233.71,
+        263.8
+      ],
+      "plan_horizontal_cm": 170,
+      "plan_vertical_cm": 60,
+      "nominal_width_cm": 170,
+      "nominal_depth_cm": 60,
+      "height_cm": null,
+      "status": "user-design",
+      "uncertainty_cm": null,
+      "notes": "Co-sleeper 60 x 170 for the owner's child, long side against the bed's south side from the head end (x 0-170 from the west wall), south edge on the wardrobe-zone line y263.8 (room depth 274.7 scaled = pocket 15 + bed 200 + crib 59.7). Not on the north side: there the bed would sit on the wardrobe line and cover the Bath 1 passage mouth (x 100-230) up to x220, leaving 10. Here the mouth stays open x170-230 = 60.",
+      "source_note": "言言的床 60 × 170",
+      "dimensions": {
+        "w": {
+          "cm": 170,
+          "status": "design"
+        },
+        "d": {
+          "cm": 60,
+          "status": "design"
+        }
+      },
+      "actual": {
+        "w": 170,
+        "d": 60,
+        "h": null,
+        "brand": null,
+        "model": null
+      },
+      "clearances": [
+        {
+          "line": [
+            233.71,
+            255.3,
+            250.68,
+            255.3
+          ],
+          "label": "60"
+        }
+      ],
+      "onlyMaster": [
+        "master-b"
+      ]
+    },
+    {
       "id": "bath1-mirror-cabinet",
       "code": "BTH-01",
       "room_id": "bath1",
@@ -5312,6 +5365,72 @@
             {
               "label": "床尾走道",
               "value": "70"
+            }
+          ],
+          "build": []
+        }
+      },
+      {
+        "id": "master-b",
+        "name": "方案 B",
+        "layout": "master-b",
+        "tagline": "加言言的床邊床",
+        "objectOverrides": {
+          "master-bed": {
+            "clearances": [
+              {
+                "line": [
+                  247.88,
+                  218.52,
+                  267.72,
+                  218.52
+                ],
+                "label": "70"
+              }
+            ],
+            "bounds_pt": [
+              185.52,
+              190.17,
+              247.88,
+              246.87
+            ]
+          }
+        },
+        "plan": {
+          "watch": [
+            "陽台門只能從床尾進，可用玻璃約 35 → 側身進出",
+            "床頭插座 S-03 被床擋、S-04 被言言的床擋 → 選 B 要改位置"
+          ],
+          "items": [
+            {
+              "label": "床",
+              "value": "220 × 200 × 55（含床墊）· 貼窗簾盒",
+              "object": "master-bed"
+            },
+            {
+              "label": "言言的床",
+              "value": "60 × 170",
+              "object": "master-crib"
+            },
+            {
+              "label": "左衣櫃",
+              "value": "90 × 60 · 落地門",
+              "object": "master-wardrobe-left"
+            },
+            {
+              "label": "右衣櫃",
+              "value": "90 × 60 · 外抽 ×3＋高門",
+              "object": "master-wardrobe-right"
+            }
+          ],
+          "clearances": [
+            {
+              "label": "床尾走道",
+              "value": "70"
+            },
+            {
+              "label": "言言的床到右衣櫃",
+              "value": "60 · 衛浴 1 入口"
             }
           ],
           "build": []
