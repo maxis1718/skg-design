@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SKG 喇叭線材 · Speaker cables</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#faf8f4,#16140f);--card:light-dark(#fff,#211e18);--ink:light-dark(#1c1a16,#f2ede3);--mute:light-dark(#6f685c,#a8a092);--line:light-dark(#e6e0d4,#3a352c);--gold:light-dark(#8a6630,#d4b07a)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans TC",system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:20px 16px 48px}h1{font-size:28px;line-height:1.2;margin:4px 0}h2{font-size:18px;margin:28px 0 10px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex:none}
+.lang a{padding:8px 14px;font-size:14px;color:var(--mute);text-decoration:none;min-height:36px}.lang a.on{background:var(--ink);color:var(--bg)}
+.c{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--k);border-radius:12px;padding:12px 14px;margin-bottom:10px}
+.c div{flex:1}.c h3{margin:0;font-size:17px}.c p{margin:2px 0 0;font-size:14px;color:var(--mute)}
+.c b{flex:none;font-size:22px;color:var(--gold);text-align:right}
+</style></head><body><main>
+<div class="top"><h1 id="ttl"></h1><nav class="lang"><a href="?lang=zh" data-l="zh">中文</a><a href="?lang=en" data-l="en">EN</a></nav></div>
+<div id="out"></div></main>
+<script>
+const D={zh:{ttl:'喇叭線材',g:[
+['先買，預留在電視櫃',[
+['#6a5fd0','電視 → 右喇叭','UGREEN 8K HDMI 2.1','要有 ARC 或 eARC，不要光纖；電視接 HDMI 2','5 m'],
+['#d85a30','右喇叭 → 左喇叭','UGREEN Cat7 Round Braided','一定要有屏蔽（F/FTP）；量到 4.5 m 以內買 5 m，超過買 10 m','5 或 10 m'],
+['#12805d','交換器 → 右喇叭','UGREEN Cat7 Round Braided','Cat6 也可以','5 m']]],
+['之後再買',[
+['#b07a10','右喇叭 → KC62','RCA 重低音線','單頭對單頭','2 m']]]]},
+en:{ttl:'Speaker cables',g:[
+['Buy first, run inside the TV console',[
+['#6a5fd0','TV → right speaker','UGREEN 8K HDMI 2.1','Must have ARC or eARC, not fibre; plug into HDMI 2 on the TV','5 m'],
+['#d85a30','Right speaker → left speaker','UGREEN Cat7 Round Braided','Must be shielded (F/FTP). Up to 4.5 m measured: buy 5 m. Longer: buy 10 m','5 or 10 m'],
+['#12805d','Network switch → right speaker','UGREEN Cat7 Round Braided','Cat6 is fine too','5 m']]],
+['Buy later',[
+['#b07a10','Right speaker → KC62','RCA subwoofer cable','Single plug each end','2 m']]]]}};
+let L=new URLSearchParams(location.search).get('lang')==='en'?'en':'zh';
+function draw(){const d=D[L];document.documentElement.lang=L==='en'?'en':'zh-Hant';document.title='SKG '+d.ttl;ttl.textContent=d.ttl;
+out.innerHTML=d.g.map(([h,r])=>`<h2>${h}</h2>`+r.map(([k,a,p,n,l])=>`<div class="c" style="--k:${k}"><div><h3>${a}</h3><p>${p}</p><p>${n}</p></div><b>${l}</b></div>`).join('')).join('');
+document.querySelectorAll('.lang a').forEach(a=>a.classList.toggle('on',a.dataset.l===L))}
+document.querySelector('.lang').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();L=a.dataset.l;try{history.replaceState(null,'','?lang='+L)}catch(_){}draw()});
+draw();
+</script></body></html>

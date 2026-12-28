@@ -23879,6 +23879,10 @@
           "label": "圖"
         },
         {
+          "href": "pages/speaker-cables.html",
+          "label": "線材"
+        },
+        {
           "object": "tv-console",
           "room": "living",
           "label": "電視櫃"
