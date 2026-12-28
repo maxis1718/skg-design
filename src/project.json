@@ -2501,7 +2501,7 @@
         }
       ],
       "onlyMaster": [
-        "master-b"
+        "master-a"
       ]
     },
     {
@@ -5281,99 +5281,6 @@
         "id": "master-a",
         "name": "方案 A",
         "layout": "master-a",
-        "objectOverrides": {
-          "master-bed": {
-            "bounds_pt": [
-              185.52,
-              194.42,
-              247.88,
-              251.12
-            ],
-            "notes": "Scheme A (R139): no co-sleeper; bed 220 x 200 moved 15 cm away from the balcony (y194.42-251.12): balcony side 30 incl. the 15 curtain pocket, wardrobe side 45, bed-foot corner to the right-wardrobe corner 46 (Bath 1 route), foot aisle 70. Wardrobe fronts face the passage, unaffected.",
-            "clearances": [
-              {
-                "line": [
-                  216.0,
-                  185.92,
-                  216.0,
-                  194.42
-                ],
-                "label": "30"
-              },
-              {
-                "line": [
-                  200.0,
-                  251.12,
-                  200.0,
-                  263.8
-                ],
-                "label": "45"
-              },
-              {
-                "line": [
-                  247.88,
-                  251.12,
-                  250.68,
-                  263.8
-                ],
-                "label": "46"
-              },
-              {
-                "line": [
-                  247.88,
-                  222.77,
-                  267.72,
-                  222.77
-                ],
-                "label": "70"
-              }
-            ]
-          }
-        },
-        "plan": {
-          "watch": [],
-          "items": [
-            {
-              "label": "床",
-              "value": "220 × 200 × 55（含床墊）· 離陽台牆 30",
-              "object": "master-bed"
-            },
-            {
-              "label": "左衣櫃",
-              "value": "90 × 60 · 落地門",
-              "object": "master-wardrobe-left"
-            },
-            {
-              "label": "右衣櫃",
-              "value": "90 × 60 · 外抽 ×3＋高門",
-              "object": "master-wardrobe-right"
-            }
-          ],
-          "clearances": [
-            {
-              "label": "陽台側（含窗簾 15）",
-              "value": "30"
-            },
-            {
-              "label": "衣櫃側",
-              "value": "45"
-            },
-            {
-              "label": "床尾角到右衣櫃角",
-              "value": "46 · 衛浴 1 入口"
-            },
-            {
-              "label": "床尾走道",
-              "value": "70"
-            }
-          ],
-          "build": []
-        }
-      },
-      {
-        "id": "master-b",
-        "name": "方案 B",
-        "layout": "master-b",
         "tagline": "加言言的床邊床",
         "objectOverrides": {
           "master-bed": {
@@ -5399,7 +5306,7 @@
         "plan": {
           "watch": [
             "陽台門只能從床尾進，可用玻璃約 35 → 側身進出",
-            "床頭插座 S-03 被床擋、S-04 被言言的床擋 → 選 B 要改位置"
+            "床頭插座 S-03 被床擋、S-04 被言言的床擋 → 要移到床頭板上方"
           ],
           "items": [
             {
@@ -5431,6 +5338,101 @@
             {
               "label": "言言的床到右衣櫃",
               "value": "60 · 衛浴 1 入口"
+            }
+          ],
+          "build": []
+        }
+      },
+      {
+        "id": "master-b",
+        "name": "方案 B",
+        "layout": "master-b",
+        "objectOverrides": {
+          "master-bed": {
+            "bounds_pt": [
+              185.52,
+              191.587,
+              247.88,
+              248.287
+            ],
+            "notes": "Scheme B: no co-sleeper; bed 220 x 200, 5 cm off the curtain pocket (y191.587-248.287): balcony side 20 incl. the 15 pocket, wardrobe side 55, bed-foot corner to the right-wardrobe corner 56 (Bath 1 route), foot aisle 70.",
+            "clearances": [
+              {
+                "line": [
+                  254.0,
+                  185.92,
+                  254.0,
+                  191.587
+                ],
+                "label": "20"
+              },
+              {
+                "line": [
+                  200.0,
+                  248.287,
+                  200.0,
+                  263.8
+                ],
+                "label": "55"
+              },
+              {
+                "line": [
+                  247.88,
+                  248.287,
+                  250.68,
+                  263.8
+                ],
+                "label": "56"
+              },
+              {
+                "line": [
+                  247.88,
+                  219.94,
+                  267.72,
+                  219.94
+                ],
+                "label": "70"
+              }
+            ]
+          }
+        },
+        "plan": {
+          "watch": [
+            "床頭插座 S-03 被床擋住 → 要移到床頭板上方"
+          ],
+          "items": [
+            {
+              "label": "床",
+              "value": "220 × 200 × 55（含床墊）· 離陽台牆 20",
+              "object": "master-bed"
+            },
+            {
+              "label": "左衣櫃",
+              "value": "90 × 60 · 落地門",
+              "object": "master-wardrobe-left"
+            },
+            {
+              "label": "右衣櫃",
+              "value": "90 × 60 · 外抽 ×3＋高門",
+              "object": "master-wardrobe-right"
+            }
+          ],
+          "clearances": [
+            {
+              "label": "陽台側（含窗簾 15）",
+              "value": "20"
+            },
+            {
+              "label": "衣櫃側",
+              "value": "55"
+            },
+            {
+              "label": "床尾角到右衣櫃角",
+              "value": "56 · 衛浴 1 入口"
+            },
+            {
+              "label": "床尾走道",
+              "value": "70"
             }
           ],
           "build": []
@@ -22670,9 +22672,6 @@
         "notes": "・床頭充電",
         "use": "床頭充電",
         "gang": 2,
-        "onlyMaster": [
-          "master-a"
-        ],
         "usb": true
       },
       {
@@ -22687,9 +22686,6 @@
         "notes": "・床頭充電、床頭燈條",
         "use": "床頭充電、床頭燈條",
         "gang": 2,
-        "onlyMaster": [
-          "master-a"
-        ],
         "usb": true
       },
       {

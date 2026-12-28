@@ -39,7 +39,7 @@ let selectedVersions={kitchen:KITCHEN_KEYS.a};
 // Guest room (R122): single scheme guest-a; the scheme toolbar hides (<2 versions) and any old ?guest= value falls back to it.
 const GUEST_KEYS={a:'guest-a'};
 selectedVersions.guest=GUEST_KEYS.a;
-// Master-bedroom schemes (R139): A = master-a (default: no co-sleeper, bed 15 further from the balcony, twin sockets both sides @70), B = master-b (bed on the curtain line + co-sleeper, pre-R139 layout). ?master=a|b. Versions may carry objectOverrides / pointOverrides; objects / points tagged onlyMaster [layout] show only in that scheme.
+// Master-bedroom schemes: A = master-a (default: bed on the curtain line + co-sleeper), B = master-b (no co-sleeper, bed 5 off the curtain pocket). ?master=a|b. Versions may carry objectOverrides / pointOverrides; objects / points tagged onlyMaster [layout] show only in that scheme.
 const MASTER_KEYS={a:'master-a',b:'master-b'};
 selectedVersions.master=MASTER_KEYS[(new URLSearchParams(location.search).get('master')||'').toLowerCase()]||MASTER_KEYS.a;
 // TV console (R149): decided three bays 220 = console-3 (base data + elevations['tv-console']); the four-bay 230 scheme deleted. No selector; any old ?console= value is dropped from the URL.

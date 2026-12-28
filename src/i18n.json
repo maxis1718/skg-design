@@ -924,7 +924,6 @@
   "陽台側（含窗簾 15）": "Balcony side (incl. curtain 15)",
   "衣櫃側": "Wardrobe side",
   "床尾角到右衣櫃角": "Bed-foot corner to R wardrobe",
-  "46 · 衛浴 1 入口": "46 · Bath 1 door",
   "主臥床頭牆 · 靠陽台側床外": "Master bed-head wall · balcony side, beside the bed",
   "床頭充電": "Bedside charging",
   "主臥床頭牆 · 靠衣櫃側床外": "Master bed-head wall · wardrobe side, beside the bed",
@@ -1366,7 +1365,6 @@
   "衣櫃到頂＋感應燈": "Full-height wardrobes + sensor lights",
   "清淨機 Dyson TP09": "Purifier Dyson TP09",
   "床＋床墊高 55；床頭兩側插座中心離地 45": "Bed + mattress 55 high; bedside sockets centred 45 AFF",
-  "220 × 200 × 55（含床墊）· 離陽台牆 30": "220 × 200 × 55 (incl. mattress) · 30 off the balcony wall",
   "深 50": "D 50",
   "220 × 50 × 45 · 三格等寬": "220 × 50 × 45 · 3 equal bays",
   "三格 220 × 50 × 45；左格翻門放 PS5 Pro、Switch 2 與網路設備。": "Three bays 220 × 50 × 45; left bay behind a pocket flip door holds PS5 Pro, Switch 2 and network gear.",
@@ -1540,11 +1538,14 @@
   "圖": "Drawing",
   "加言言的床邊床": "With Yanyan's co-sleeper",
   "陽台門只能從床尾進，可用玻璃約 35 → 側身進出": "Balcony door reachable only from the bed foot, ~35 of usable glass → sideways",
-  "床頭插座 S-03 被床擋、S-04 被言言的床擋 → 選 B 要改位置": "Bedside sockets: S-03 blocked by the bed, S-04 by the co-sleeper → move them if B",
   "220 × 200 × 55（含床墊）· 貼窗簾盒": "220 × 200 × 55 (with mattress) · against the curtain pocket",
   "言言的床到右衣櫃": "Co-sleeper to right wardrobe",
   "60 · 衛浴 1 入口": "60 · Bath 1 entry",
   "床邊床 · 言言": "Co-sleeper · Yanyan",
-  "言言的床 60 × 170": "Yanyan's bed 60 × 170"
+  "言言的床 60 × 170": "Yanyan's bed 60 × 170",
+  "220 × 200 × 55（含床墊）· 離陽台牆 20": "220 × 200 × 55 (with mattress) · 20 off the balcony wall",
+  "56 · 衛浴 1 入口": "56 · Bath 1 entry",
+  "床頭插座 S-03 被床擋住 → 要移到床頭板上方": "Bedside socket S-03 is blocked by the bed → move it above the headboard",
+  "床頭插座 S-03 被床擋、S-04 被言言的床擋 → 要移到床頭板上方": "Bedside sockets: S-03 blocked by the bed, S-04 by the co-sleeper → move them above the headboard"
  }
 }
