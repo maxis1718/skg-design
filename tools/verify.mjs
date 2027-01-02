@@ -11,6 +11,7 @@ const missing=[...keys].filter(k=>!(k in d.en));
 if(missing.length){console.error('缺英文（補進 src/i18n.json 的 en）：\n'+JSON.stringify(missing,null,1));process.exit(1);}
 d.en=Object.fromEntries(Object.entries(d.en).filter(([k])=>keys.has(k)));
 if(Object.keys(d.en).length!==before){fs.writeFileSync(dict,JSON.stringify(d,null,1)+'\n');console.log('pruned',before-Object.keys(d.en).length,'unused i18n keys');}
+fs.mkdirSync(path.join(root,'qa'),{recursive:true});
 const py=spawnSync('python3',[path.join(root,'tools/build.py')],{cwd:root,encoding:'utf8'}); // refreshes RECORD_INDEX.md
 if(py.status)console.warn('build.py skipped — RECORD_INDEX.md not refreshed: '+(py.stderr||py.error?.message||'').trim().split('\n').pop());
 for(const s of ['build.mjs','check.mjs']){const r=spawnSync(process.execPath,[path.join(root,'tools',s)],{cwd:root,encoding:'utf8'});
