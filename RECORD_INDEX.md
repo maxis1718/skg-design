@@ -72,7 +72,7 @@ Source: `src/project.json`. Retrieve a single record with `python tools/records.
 | GST-15 | `guest-desk-b` | 客房木作書桌（B） | 60 × 40 |
 | GST-16 | `guest-chair-b` | 客房書椅（B） | 45 × 45 |
 | GST-20 | `guest-bed-b` | 客房床 B | 166 × 209 |
-| LBL-03 | `balcony-cabinet` | 陽台收納櫃 | 105 × 65 |
+| MBL-01 | `balcony-cabinet` | 陽台收納櫃 | 105 × 65 |
 | LBL-01 | `swing-hooks` | 鞦韆 · 天花吊點 ×2 | 50 × 40 |
 | LIV-08 | `air-purifier` | 空氣清淨機 Electrolux UltimateHome 300 | 23.4 × 23.4 |
 | LIV-09 | `kef-speaker-l` | 左喇叭 KEF LS50 Wireless II | 20 × 31.1 |

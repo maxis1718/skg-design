@@ -208,3 +208,4 @@
 - pages/speaker-cables.html (2026-12-28, zh/en via ?lang): KEF cable shopping list. All round cables. Left-right cable length is open until the owner measures it (≤ 4.5 m → 5 m, else 10 m; KEF max 10 m, must be shielded).
 
 - 2026-12-28 master schemes swapped (ids too): A / master-a (default) = bed on the curtain line + co-sleeper; B / master-b = no co-sleeper, bed 20 off the balcony wall. S-03/S-04 show in both; both need a new position above the headboard (owner to confirm).
+- 2027-01-02 balcony-cabinet moved back to the master balcony (MBL-01, outer-left corner, x188.4-206.83 y136.84-166.6).

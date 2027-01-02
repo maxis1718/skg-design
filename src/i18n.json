@@ -302,7 +302,6 @@
   "收合": "Retracted",
   "收納床台": "Storage platform bed",
   "收納格 ×3": "Bays ×3",
-  "收納櫃、曬衣架與鞦韆吊點": "Cabinet, drying rack, swing hooks",
   "收納盒": "Storage box",
   "收納盒層": "Box shelf",
   "收納箱 ×2": "Storage boxes ×2",
@@ -581,7 +580,6 @@
   "收納櫃": "Storage cabinet",
   "拖地機": "Floor washer",
   "鞦韆": "Swing",
-  "曬衣架到櫃門": "Rack to cabinet doors",
   "鞦韆前後擺幅": "Swing arc",
   "HITACHI R-HW620RS 68.5 × 73.8 × 183.3\n格淨寬 77.6，頂距 7.2": "HITACHI R-HW620RS 68.5 × 73.8 × 183.3\nBay clear 77.6, 7.2 above",
   "167.5 × 65 岩板，面 90\n主機櫃 59.5＋抽屜櫃 51.5 × 2": "167.5 × 65 sintered stone, top 90\nPurifier cab. 59.5 + drawer units 51.5 × 2",
@@ -868,8 +866,6 @@
   "書房 · 電腦桌下": "Study · under the desk",
   "進門走道（書椅到側牆）": "Entry aisle (desk chair to side wall)",
   "100 × 50 · 靠門對面那側牆": "100 × 50 · on the wall away from the door",
-  "插座 · 陽台櫃旁（現有）": "Socket · by the balcony cabinet (existing)",
-  "客廳陽台 · 收納櫃與拖地機旁": "Balcony 1 · by the cabinet and mop dock",
   "客廳陽台 · 靠電視牆那端 · 玻璃門旁": "Balcony 1 · TV-wall end · by the glass door",
   "插座 · 陽台電視牆端（現有）": "Socket · balcony TV-wall end (existing)",
   "客廳陽台 · 曬衣架中間上方": "Balcony 1 · above the middle of the drying rack",
@@ -1547,6 +1543,11 @@
   "220 × 200 × 55（含床墊）· 離陽台牆 20": "220 × 200 × 55 (with mattress) · 20 off the balcony wall",
   "56 · 衛浴 1 入口": "56 · Bath 1 entry",
   "床頭插座 S-03 被床擋住 → 要移到床頭板上方": "Bedside socket S-03 is blocked by the bed → move it above the headboard",
-  "床頭插座 S-03 被床擋、S-04 被言言的床擋 → 要移到床頭板上方": "Bedside sockets: S-03 blocked by the bed, S-04 by the co-sleeper → move them above the headboard"
+  "床頭插座 S-03 被床擋、S-04 被言言的床擋 → 要移到床頭板上方": "Bedside sockets: S-03 blocked by the bed, S-04 by the co-sleeper → move them above the headboard",
+  "客廳陽台 · 拖地機旁": "Living balcony · by the floor washer",
+  "插座 · 拖地機（現有）": "Socket · floor washer (existing)",
+  "收納櫃到陽台門那面牆": "Cabinet to the balcony-door wall",
+  "收納櫃正面到對面牆": "Cabinet front to the opposite wall",
+  "曬衣架與鞦韆吊點": "Drying rack and swing hooks"
  }
 }

@@ -1426,15 +1426,10 @@
       "name": "客廳陽台",
       "english": "Balcony 1",
       "number": "10",
-      "focus": "收納櫃、曬衣架與鞦韆吊點",
+      "focus": "曬衣架與鞦韆吊點",
       "plan": {
         "watch": [],
         "items": [
-          {
-            "label": "收納櫃",
-            "value": "105 × 65 × 104.5",
-            "object": "balcony-cabinet"
-          },
           {
             "label": "拖地機",
             "value": "35 × 35 · Dreame H14 Ultra",
@@ -1457,10 +1452,6 @@
           }
         ],
         "clearances": [
-          {
-            "label": "曬衣架到櫃門",
-            "value": "20"
-          },
           {
             "label": "曬衣架到吊扇葉",
             "value": "34"
@@ -1543,11 +1534,26 @@
       "name": "主臥陽台",
       "english": "Balcony 2",
       "number": "11",
-      "focus": "主臥陽台",
+      "focus": "收納櫃",
       "plan": {
         "watch": [],
-        "items": [],
-        "clearances": [],
+        "items": [
+          {
+            "label": "收納櫃",
+            "value": "105 × 65 × 104.5",
+            "object": "balcony-cabinet"
+          }
+        ],
+        "clearances": [
+          {
+            "label": "收納櫃到陽台門那面牆",
+            "value": "53"
+          },
+          {
+            "label": "收納櫃正面到對面牆",
+            "value": "205"
+          }
+        ],
         "build": []
       },
       "research": [
@@ -1774,7 +1780,7 @@
       "height_cm": 6.6,
       "status": "user-design",
       "uncertainty_cm": null,
-      "notes": "YU HOME SMARTLUX LITE ceiling rack, 113 x 40 x 6.6 cm, one-piece hanging frame (no telescopic rods), no fan or heater. R121: long axis E-W (parallel to the glass doors), centred in depth (y144.04, 62 to the outer edge and to the glass wall), cabinet end 20 cm from the cabinet doors, east end 34 cm to the balcony fan blade tips; not over the Dreame dock. Overhead: dashed.",
+      "notes": "YU HOME SMARTLUX LITE ceiling rack, 113 x 40 x 6.6 cm, one-piece hanging frame (no telescopic rods), no fan or heater. R121: long axis E-W (parallel to the glass doors), centred in depth (y144.04, 62 to the outer edge and to the glass wall), left end 85 cm from the left wall, east end 34 cm to the balcony fan blade tips; not over the Dreame dock. Overhead: dashed.",
       "name": "曬衣架",
       "source_note": "女傭房原有曬衣架，移到這裡",
       "dimensions": {
@@ -3638,15 +3644,15 @@
     },
     {
       "id": "balcony-cabinet",
-      "code": "LBL-03",
-      "room_id": "living-balcony",
+      "code": "MBL-01",
+      "room_id": "master-balcony",
       "name": "陽台收納櫃",
       "label": "Balcony cabinet",
       "bounds_pt": [
-        428.4,
-        120.64,
-        446.83,
-        150.4
+        188.4,
+        136.84,
+        206.83,
+        166.6
       ],
       "dimensions": {
         "w": {
@@ -3667,8 +3673,19 @@
       },
       "status": "user-design",
       "uncertainty_cm": null,
-      "notes": "105 W x 65 D x 104.5 H cabinet moved from the master balcony to the living-balcony NW corner: long side 105 against the west wall x428.4 (N-S, outer edge y120.64 to just north of the Dreame dock y150.44), 65 deep, front facing east.",
-      "source_note": ""
+      "notes": "105 W x 65 D x 104.5 H cabinet in the master-balcony outer-left corner (moved back from the living balcony 2027-01-02): long side 105 on the left wall, front facing right, 53 to the sliding-door wall.",
+      "source_note": "",
+      "clearances": [
+        {
+          "line": [
+            197.6,
+            166.6,
+            197.6,
+            181.6
+          ],
+          "label": "53"
+        }
+      ]
     },
     {
       "id": "swing-hooks",
@@ -22977,9 +22994,9 @@
         "kind": "socket",
         "x": 428.9,
         "y": 155.4,
-        "place": "客廳陽台 · 收納櫃與拖地機旁",
+        "place": "客廳陽台 · 拖地機旁",
         "mount": null,
-        "name": "插座 · 陽台櫃旁（現有）",
+        "name": "插座 · 拖地機（現有）",
         "notes": "・拖地機底座",
         "use": "拖地機 H14 Ultra",
         "gang": 2
